@@ -1,0 +1,541 @@
+<svg id="sunburst" xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 Q4.5 4.2 7.5 4.5 Q4.3 5.2 1 8" fill="none" stroke="#302d28" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect width="100%" height="100%" fill="#f7f1e3"/>
+<circle cx="29" cy="17" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="166" cy="100" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="303" cy="183" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="440" cy="266" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="577" cy="349" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="714" cy="432" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="851" cy="515" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="988" cy="598" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1125" cy="681" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1262" cy="44" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="119" cy="127" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="256" cy="210" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="393" cy="293" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="530" cy="376" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="667" cy="459" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="804" cy="542" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="941" cy="625" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1078" cy="708" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1215" cy="71" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="72" cy="154" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="209" cy="237" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="346" cy="320" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="483" cy="403" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="620" cy="486" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="757" cy="569" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="894" cy="652" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1031" cy="15" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1168" cy="98" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="25" cy="181" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="162" cy="264" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="299" cy="347" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="436" cy="430" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="573" cy="513" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="710" cy="596" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="847" cy="679" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="984" cy="42" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1121" cy="125" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1258" cy="208" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="115" cy="291" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="252" cy="374" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="389" cy="457" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="526" cy="540" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="663" cy="623" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="800" cy="706" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="937" cy="69" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1074" cy="152" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1211" cy="235" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="68" cy="318" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="205" cy="401" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="342" cy="484" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="479" cy="567" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="616" cy="650" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="753" cy="13" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="890" cy="96" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1027" cy="179" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1164" cy="262" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="21" cy="345" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="158" cy="428" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="295" cy="511" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="432" cy="594" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="569" cy="677" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="706" cy="40" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="843" cy="123" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="980" cy="206" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1117" cy="289" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1254" cy="372" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="111" cy="455" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="248" cy="538" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="385" cy="621" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="522" cy="704" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="659" cy="67" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="796" cy="150" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="933" cy="233" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1070" cy="316" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1207" cy="399" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="64" cy="482" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="201" cy="565" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="338" cy="648" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="475" cy="11" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="612" cy="94" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="749" cy="177" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="886" cy="260" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1023" cy="343" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1160" cy="426" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="17" cy="509" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="154" cy="592" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="291" cy="675" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="428" cy="38" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="565" cy="121" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="702" cy="204" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="839" cy="287" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="976" cy="370" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1113" cy="453" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1250" cy="536" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="107" cy="619" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="244" cy="702" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="381" cy="65" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="518" cy="148" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="655" cy="231" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="792" cy="314" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="929" cy="397" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1066" cy="480" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1203" cy="563" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="60" cy="646" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="197" cy="9" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="334" cy="92" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="471" cy="175" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="608" cy="258" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="745" cy="341" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="882" cy="424" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1019" cy="507" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1156" cy="590" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="13" cy="673" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="150" cy="36" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="287" cy="119" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="424" cy="202" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="561" cy="285" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="698" cy="368" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="835" cy="451" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="972" cy="534" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1109" cy="617" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1246" cy="700" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="103" cy="63" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="240" cy="146" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="377" cy="229" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="514" cy="312" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="651" cy="395" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="788" cy="478" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="925" cy="561" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1062" cy="644" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1199" cy="7" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="56" cy="90" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="193" cy="173" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="330" cy="256" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="467" cy="339" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="604" cy="422" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="741" cy="505" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="878" cy="588" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1015" cy="671" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1152" cy="34" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="9" cy="117" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="146" cy="200" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="283" cy="283" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="420" cy="366" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="557" cy="449" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="694" cy="532" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="831" cy="615" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="968" cy="698" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1105" cy="61" r=".65" fill="#c9bea9" opacity=".18"/>
+<circle cx="1242" cy="144" r=".65" fill="#c9bea9" opacity=".18"/>
+<text x="640" y="26" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="22" font-weight="800" fill="#39352d"><tspan x="640" dy="0">THE GREAT SECRET UNLOCK</tspan></text>
+<text x="640" y="46" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11.5" font-weight="500" fill="#71695d"><tspan x="640" dy="0">CIVILIZATION SURVIVAL ADVENTURE  ·  MULTIPLAYER CONCEPT FLOW</tspan></text>
+<path d="M 31 63 Q 143.34 59 249.42000000000002 62 Q 368.76 64 460 63 Q 468 86.64 464 116.61 Q 462 147.69 463 166 Q 333.4 173 222.9 169 Q 112.4 167 29 168 Q 22 141.03 26 113.28 Q 28 82.2 31 63 Z" fill="#dbe7f4" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 31 63 Q 143.34 59 249.42000000000002 62 Q 368.76 64 460 63 Q 468 86.64 464 116.61 Q 462 147.69 463 166 Q 333.4 173 222.9 169 Q 112.4 167 29 168 Q 22 141.03 26 113.28 Q 28 82.2 31 63 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="40" y="78" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="12" font-weight="800" fill="#435d81"><tspan x="40" dy="0">A. ADMIN FLOW</tspan></text>
+<path d="M 45 91 Q 58.790000000000006 87 77.27000000000001 90 Q 98.06 92 109 91 Q 117 96.64 113 106.36 Q 111 116.44 112 119 Q 91.9 126 72.65 122 Q 53.4 120 43 121 Q 36 114.28 40 105.28 Q 42 95.2 45 91 Z" fill="#f8fbff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 45 91 Q 58.790000000000006 87 77.27000000000001 90 Q 98.06 92 109 91 Q 117 96.64 113 106.36 Q 111 116.44 112 119 Q 91.9 126 72.65 122 Q 53.4 120 43 121 Q 36 114.28 40 105.28 Q 42 95.2 45 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="76.5" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="76.5" dy="0">SIGN-IN</tspan></text>
+<path d="M 116 106 Q 119.5 105 121 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 116 106 Q 119.5 105 121 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 130 91 Q 143.79 87 162.27 90 Q 183.06 92 194 91 Q 202 96.64 198 106.36 Q 196 116.44 197 119 Q 176.9 126 157.65 122 Q 138.4 120 128 121 Q 121 114.28 125 105.28 Q 127 95.2 130 91 Z" fill="#f8fbff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 130 91 Q 143.79 87 162.27 90 Q 183.06 92 194 91 Q 202 96.64 198 106.36 Q 196 116.44 197 119 Q 176.9 126 157.65 122 Q 138.4 120 128 121 Q 121 114.28 125 105.28 Q 127 95.2 130 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="161.5" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="161.5" dy="0">CREATE GAME</tspan></text>
+<path d="M 201 106 Q 204.5 105 206 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 201 106 Q 204.5 105 206 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 215 91 Q 228.79 87 247.27 90 Q 268.06 92 279 91 Q 287 96.64 283 106.36 Q 281 116.44 282 119 Q 261.9 126 242.65 122 Q 223.4 120 213 121 Q 206 114.28 210 105.28 Q 212 95.2 215 91 Z" fill="#f8fbff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 215 91 Q 228.79 87 247.27 90 Q 268.06 92 279 91 Q 287 96.64 283 106.36 Q 281 116.44 282 119 Q 261.9 126 242.65 122 Q 223.4 120 213 121 Q 206 114.28 210 105.28 Q 212 95.2 215 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="246.5" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="246.5" dy="0">SETUP</tspan></text>
+<path d="M 286 106 Q 289.5 105 291 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 286 106 Q 289.5 105 291 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 300 91 Q 313.79 87 332.27 90 Q 353.06 92 364 91 Q 372 96.64 368 106.36 Q 366 116.44 367 119 Q 346.9 126 327.65 122 Q 308.4 120 298 121 Q 291 114.28 295 105.28 Q 297 95.2 300 91 Z" fill="#f8fbff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 300 91 Q 313.79 87 332.27 90 Q 353.06 92 364 91 Q 372 96.64 368 106.36 Q 366 116.44 367 119 Q 346.9 126 327.65 122 Q 308.4 120 298 121 Q 291 114.28 295 105.28 Q 297 95.2 300 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="331.5" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="331.5" dy="0">ADD PIN</tspan></text>
+<path d="M 371 106 Q 374.5 105 376 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 371 106 Q 374.5 105 376 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 385 91 Q 398.79 87 417.27 90 Q 438.06 92 449 91 Q 457 96.64 453 106.36 Q 451 116.44 452 119 Q 431.9 126 412.65 122 Q 393.4 120 383 121 Q 376 114.28 380 105.28 Q 382 95.2 385 91 Z" fill="#f8fbff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 385 91 Q 398.79 87 417.27 90 Q 438.06 92 449 91 Q 457 96.64 453 106.36 Q 451 116.44 452 119 Q 431.9 126 412.65 122 Q 393.4 120 383 121 Q 376 114.28 380 105.28 Q 382 95.2 385 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="416.5" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="416.5" dy="0">CONTROL</tspan></text>
+
+<path d="M 821 63 Q 933.34 59 1039.42 62 Q 1158.76 64 1250 63 Q 1258 86.64 1254 116.61 Q 1252 147.69 1253 166 Q 1123.4 173 1012.9 169 Q 902.4 167 819 168 Q 812 141.03 816 113.28 Q 818 82.2 821 63 Z" fill="#e6e0f4" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 821 63 Q 933.34 59 1039.42 62 Q 1158.76 64 1250 63 Q 1258 86.64 1254 116.61 Q 1252 147.69 1253 166 Q 1123.4 173 1012.9 169 Q 902.4 167 819 168 Q 812 141.03 816 113.28 Q 818 82.2 821 63 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="831" y="78" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="12" font-weight="800" fill="#62517e"><tspan x="831" dy="0">B. PLAYER JOINING FLOW</tspan></text>
+<path d="M 835 91 Q 844.2 87 858.6 90 Q 874.8 92 882 91 Q 890 96.64 886 106.36 Q 884 116.44 885 119 Q 870 126 855 122 Q 840 120 833 121 Q 826 114.28 830 105.28 Q 832 95.2 835 91 Z" fill="#fcfaff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 835 91 Q 844.2 87 858.6 90 Q 874.8 92 882 91 Q 890 96.64 886 106.36 Q 884 116.44 885 119 Q 870 126 855 122 Q 840 120 833 121 Q 826 114.28 830 105.28 Q 832 95.2 835 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="858" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="858" dy="0">OPEN</tspan></text>
+<path d="M 889 106 Q 892 105 893 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 889 106 Q 892 105 893 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 902 91 Q 911.2 87 925.6 90 Q 941.8 92 949 91 Q 957 96.64 953 106.36 Q 951 116.44 952 119 Q 937 126 922 122 Q 907 120 900 121 Q 893 114.28 897 105.28 Q 899 95.2 902 91 Z" fill="#fcfaff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 902 91 Q 911.2 87 925.6 90 Q 941.8 92 949 91 Q 957 96.64 953 106.36 Q 951 116.44 952 119 Q 937 126 922 122 Q 907 120 900 121 Q 893 114.28 897 105.28 Q 899 95.2 902 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="925" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="925" dy="0">JOIN</tspan></text>
+<path d="M 956 106 Q 959 105 960 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 956 106 Q 959 105 960 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 969 91 Q 978.2 87 992.6 90 Q 1008.8 92 1016 91 Q 1024 96.64 1020 106.36 Q 1018 116.44 1019 119 Q 1004 126 989 122 Q 974 120 967 121 Q 960 114.28 964 105.28 Q 966 95.2 969 91 Z" fill="#fcfaff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 969 91 Q 978.2 87 992.6 90 Q 1008.8 92 1016 91 Q 1024 96.64 1020 106.36 Q 1018 116.44 1019 119 Q 1004 126 989 122 Q 974 120 967 121 Q 960 114.28 964 105.28 Q 966 95.2 969 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="992" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="992" dy="0">PIN</tspan></text>
+<path d="M 1023 106 Q 1026 105 1027 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 1023 106 Q 1026 105 1027 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 1036 91 Q 1045.2 87 1059.6 90 Q 1075.8 92 1083 91 Q 1091 96.64 1087 106.36 Q 1085 116.44 1086 119 Q 1071 126 1056 122 Q 1041 120 1034 121 Q 1027 114.28 1031 105.28 Q 1033 95.2 1036 91 Z" fill="#fcfaff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1036 91 Q 1045.2 87 1059.6 90 Q 1075.8 92 1083 91 Q 1091 96.64 1087 106.36 Q 1085 116.44 1086 119 Q 1071 126 1056 122 Q 1041 120 1034 121 Q 1027 114.28 1031 105.28 Q 1033 95.2 1036 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="1059" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="1059" dy="0">NAME</tspan></text>
+<path d="M 1090 106 Q 1093 105 1094 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 1090 106 Q 1093 105 1094 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 1103 91 Q 1112.2 87 1126.6 90 Q 1142.8 92 1150 91 Q 1158 96.64 1154 106.36 Q 1152 116.44 1153 119 Q 1138 126 1123 122 Q 1108 120 1101 121 Q 1094 114.28 1098 105.28 Q 1100 95.2 1103 91 Z" fill="#fcfaff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1103 91 Q 1112.2 87 1126.6 90 Q 1142.8 92 1150 91 Q 1158 96.64 1154 106.36 Q 1152 116.44 1153 119 Q 1138 126 1123 122 Q 1108 120 1101 121 Q 1094 114.28 1098 105.28 Q 1100 95.2 1103 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="1126" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="1126" dy="0">WAIT</tspan></text>
+<path d="M 1157 106 Q 1160 105 1161 106" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 1157 106 Q 1160 105 1161 106" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 1170 91 Q 1179.2 87 1193.6 90 Q 1209.8 92 1217 91 Q 1225 96.64 1221 106.36 Q 1219 116.44 1220 119 Q 1205 126 1190 122 Q 1175 120 1168 121 Q 1161 114.28 1165 105.28 Q 1167 95.2 1170 91 Z" fill="#fcfaff" stroke="#302d28" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1170 91 Q 1179.2 87 1193.6 90 Q 1209.8 92 1217 91 Q 1225 96.64 1221 106.36 Q 1219 116.44 1220 119 Q 1205 126 1190 122 Q 1175 120 1168 121 Q 1161 114.28 1165 105.28 Q 1167 95.2 1170 91 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="1193" y="109" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28"><tspan x="1193" dy="0">START</tspan></text>
+
+<path d="M 944 180 Q 1078 176 1190 179 Q 1238 180 1251 180 Q 1257 204 1253 232 Q 1251 265 1252 286 Q 1125 292 1022 288 Q 970 287 941 288 Q 935 260 939 232 Q 941 202 944 180 Z" fill="#fbf8ed" stroke="#302d28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 944 180 Q 1078 176 1190 179 Q 1238 180 1251 180 Q 1257 204 1253 232 Q 1251 265 1252 286 Q 1125 292 1022 288 Q 970 287 941 288 Q 935 260 939 232 Q 941 202 944 180 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="954" y="196" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" fill="#5d574d"><tspan x="954" dy="0">IMPLEMENTATION FLOW</tspan></text>
+<text x="954" y="213" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.7" font-weight="600" fill="#111111"><tspan x="954" dy="0"><tspan font-weight="700">PHASE 1</tspan> · Current idea shown in this wireframe</tspan></text>
+<text x="954" y="229" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.7" font-weight="600" fill="#111111"><tspan x="954" dy="0"><tspan font-weight="700">PHASE 2</tspan> · A second team plays the same challenge in a</tspan><tspan x="978" dy="11">parallel world (another city/country); first team to finish wins.</tspan></text>
+<text x="954" y="256" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.7" font-weight="600" fill="#111111"><tspan x="954" dy="0"><tspan font-weight="700">PHASE 3</tspan> · Teams interact across teams; e.g. steal collected</tspan><tspan x="1003" dy="11">items from another team.</tspan></text>
+<path d="M 432 171 C 480 180 550 183 600 190" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 432 171 C 480 180 550 183 600 190" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 848 171 C 800 180 730 183 680 190" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 848 171 C 800 180 730 183 680 190" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 695 224 Q 700.5 223 704 224" fill="none" stroke="#8296a6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 687.6313972081441 246.5 Q 692.528511525174 247.75 695.4256258422041 251" fill="none" stroke="#d8b95c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 667.5 262.97114317029974 Q 670.75 265.86825748732974 672 270.7653718043597" fill="none" stroke="#8296a6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 640 269 Q 641 272.5 640 278" fill="none" stroke="#d8b95c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 612.5 262.97114317029974 Q 611.25 265.86825748732974 608 270.7653718043597" fill="none" stroke="#8296a6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 592.3686027918559 246.5 Q 589.471488474826 247.75 584.5743741577959 251" fill="none" stroke="#d8b95c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 585 224 Q 581.5 223 576 224" fill="none" stroke="#8296a6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 592.3686027918559 201.5 Q 589.471488474826 198.25 584.5743741577959 197" fill="none" stroke="#d8b95c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 612.5 185.02885682970026 Q 611.25 180.1317425126703 608 177.2346281956403" fill="none" stroke="#8296a6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 640 179 Q 641 173.5 640 170" fill="none" stroke="#d8b95c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 667.5 185.02885682970026 Q 670.75 180.1317425126703 672 177.2346281956403" fill="none" stroke="#8296a6" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 687.6313972081441 201.49999999999997 Q 692.528511525174 198.24999999999997 695.425625842204 196.99999999999997" fill="none" stroke="#d8b95c" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 640 177 C 670 177 691 198 691 224 C 691 251 670 270 640 270 C 610 270 589 251 589 224 C 589 198 610 177 640 177 Z" fill="#fff7d9" stroke="#302d28" stroke-width="2.4"/><path d="M 640 175 C 672 178 693 200 689 226 C 689 252 669 271 638 268 C 608 270 587 250 591 222 C 590 197 611 176 640 175 Z" fill="none" stroke="#9a7042" stroke-width="1" opacity=".6"/>
+<text x="640" y="208" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.4" font-weight="800" fill="#302d28"><tspan x="640" dy="0">MULTIPLAYER</tspan></text>
+<text x="640" y="224" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="800" fill="#302d28"><tspan x="640" dy="0">CIVILIZATION</tspan></text>
+<text x="640" y="240" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.7" font-weight="700" fill="#5f584c"><tspan x="640" dy="0">SESSION · 3–10 PLAYERS</tspan></text>
+<path d="M 615 270 C 536 286 272 283 112 299" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 615 270 C 536 286 272 283 112 299" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 37 308 Q 74.28 304 113.64 307 Q 157.92000000000002 309 188 308 Q 196 333.32 192 365.18 Q 190 398.22 191 418 Q 144.8 425 103.8 421 Q 62.800000000000004 419 35 420 Q 28 391.14 32 361.64 Q 34 328.6 37 308 Z" fill="#e2edf8" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 37 308 Q 74.28 304 113.64 307 Q 157.92000000000002 309 188 308 Q 196 333.32 192 365.18 Q 190 398.22 191 418 Q 144.8 425 103.8 421 Q 62.800000000000004 419 35 420 Q 28 391.14 32 361.64 Q 34 328.6 37 308 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="41" y="322" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="800" fill="#5d574d"><tspan x="41" dy="0">STAGE 1</tspan></text><text x="41" y="342" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.3" font-weight="800" fill="#302d28"><tspan x="41" dy="0">BIRTH OF</tspan><tspan x="41" dy="12.360000000000001">CIVILIZATION</tspan></text><g><path d="M 136 372 L 148 362 L 160 372 L 159 386 L 138 386 Z" fill="#f3dfb9" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 138 373 L 148 362 L 159 373" fill="none" stroke="#302d28" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 146 386 L 146 377 L 152 377 L 152 386" fill="none" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="167" cy="374" r="3" fill="#f0c98b" stroke="#302d28" stroke-width="1.5"/><path d="M 167 377 L 167 386" fill="none" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="175" cy="379" r="3" fill="#cbdff0" stroke="#302d28" stroke-width="1.5"/></g>
+<text x="41" y="407" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="600" fill="#000000"><tspan x="41" dy="0">Form a civilization together.</tspan></text><path d="M 195 365 Q 200 364 205 365" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 195 365 Q 200 364 205 365" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 213 308 Q 250.28 304 289.64 307 Q 333.92 309 364 308 Q 372 333.32 368 365.18 Q 366 398.22 367 418 Q 320.8 425 279.8 421 Q 238.8 419 211 420 Q 204 391.14 208 361.64 Q 210 328.6 213 308 Z" fill="#e2f0df" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 213 308 Q 250.28 304 289.64 307 Q 333.92 309 364 308 Q 372 333.32 368 365.18 Q 366 398.22 367 418 Q 320.8 425 279.8 421 Q 238.8 419 211 420 Q 204 391.14 208 361.64 Q 210 328.6 213 308 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="217" y="322" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="800" fill="#5d574d"><tspan x="217" dy="0">STAGE 2</tspan></text><text x="217" y="342" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.3" font-weight="800" fill="#302d28"><tspan x="217" dy="0">SURVIVAL &amp;</tspan><tspan x="217" dy="12.360000000000001">RESOURCE GATHER</tspan></text><text x="217" y="372" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="7.3" font-weight="600" fill="#000000"><tspan x="217" dy="0">3 lives each</tspan><tspan x="217" dy="8">At 0 lives, player is dead</tspan><tspan x="217" dy="8">Team searches without</tspan><tspan x="217" dy="8">their clue, or shares</tspan><tspan x="217" dy="8">lives with them.</tspan></text><g><path d="M 316 382 L 323 367 L 330 382 Z" fill="#b9d4a8" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 323 381 L 323 388" fill="none" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 337 384 Q 343 375 350 383 L 347 387 L 339 387 Z" fill="#c9c2b7" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="339" cy="370" r="2.3" fill="#df8b83" stroke="#a84c43" stroke-width="1.5"/><circle cx="346" cy="368" r="2.3" fill="#e6a37f" stroke="#a84c43" stroke-width="1.5"/><path d="M 355 366 C 350 373 352 377 355 377 C 360 376 359 371 355 366 Z" fill="#c8e4ee" stroke="#648b9b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="217" y="414" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="7.8" font-weight="600" fill="#000000"><tspan x="217" dy="0">Gather resources to survive.</tspan></text><path d="M 371 365 Q 376 364 381 365" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 371 365 Q 376 364 381 365" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 389 308 Q 426.28 304 465.64 307 Q 509.92 309 540 308 Q 548 333.32 544 365.18 Q 542 398.22 543 418 Q 496.8 425 455.8 421 Q 414.8 419 387 420 Q 380 391.14 384 361.64 Q 386 328.6 389 308 Z" fill="#f8e5cf" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 389 308 Q 426.28 304 465.64 307 Q 509.92 309 540 308 Q 548 333.32 544 365.18 Q 542 398.22 543 418 Q 496.8 425 455.8 421 Q 414.8 419 387 420 Q 380 391.14 384 361.64 Q 386 328.6 389 308 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="393" y="322" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="800" fill="#5d574d"><tspan x="393" dy="0">STAGE 3</tspan></text><text x="393" y="342" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.3" font-weight="800" fill="#302d28"><tspan x="393" dy="0">CIVILIZATION</tspan><tspan x="393" dy="12.360000000000001">BUILDING</tspan></text><g><path d="M 490 374 L 503 363 L 516 374 L 515 387 L 491 387 Z" fill="#f4d9af" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 498 387 L 498 378 L 505 378 L 505 387" fill="none" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 523 369 L 536 369 L 536 387 L 523 387 Z" fill="#dbe7f4" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 529.5 373 L 529.5 383 M 525 378 L 534 378" fill="none" stroke="#9c5550" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="393" y="407" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="600" fill="#000000"><tspan x="393" dy="0">Build and grow the civilization.</tspan></text><path d="M 547 365 Q 552 364 557 365" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 547 365 Q 552 364 557 365" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 565 308 Q 602.28 304 641.64 307 Q 685.92 309 716 308 Q 724 333.32 720 365.18 Q 718 398.22 719 418 Q 672.8 425 631.8 421 Q 590.8 419 563 420 Q 556 391.14 560 361.64 Q 562 328.6 565 308 Z" fill="#eee3f7" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 565 308 Q 602.28 304 641.64 307 Q 685.92 309 716 308 Q 724 333.32 720 365.18 Q 718 398.22 719 418 Q 672.8 425 631.8 421 Q 590.8 419 563 420 Q 556 391.14 560 361.64 Q 562 328.6 565 308 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="569" y="322" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="800" fill="#5d574d"><tspan x="569" dy="0">STAGE 4</tspan></text><text x="569" y="342" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.3" font-weight="800" fill="#302d28"><tspan x="569" dy="0">RIDDLE &amp; PUZZLE</tspan><tspan x="569" dy="12.360000000000001">UNLOCK</tspan></text><g><path d="M 667 365 Q 673 360 680 365 L 679 372 Q 686 369 686 376 Q 686 382 679 380 L 679 387 L 667 387 Z" fill="#e5d8ee" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 692 366 Q 698 362 703 366 Q 707 370 702 374 L 698 377 L 698 379" fill="none" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="698" cy="385" r="1.5" fill="#302d28" stroke="#302d28" stroke-width="1"/></g>
+<text x="569" y="407" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="600" fill="#000000"><tspan x="569" dy="0">Solve puzzles to unlock clues.</tspan></text><path d="M 723 365 Q 728 364 733 365" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 723 365 Q 728 364 733 365" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 741 308 Q 778.28 304 817.64 307 Q 861.92 309 892 308 Q 900 333.32 896 365.18 Q 894 398.22 895 418 Q 848.8 425 807.8 421 Q 766.8 419 739 420 Q 732 391.14 736 361.64 Q 738 328.6 741 308 Z" fill="#f8efc9" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 741 308 Q 778.28 304 817.64 307 Q 861.92 309 892 308 Q 900 333.32 896 365.18 Q 894 398.22 895 418 Q 848.8 425 807.8 421 Q 766.8 419 739 420 Q 732 391.14 736 361.64 Q 738 328.6 741 308 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="745" y="322" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="800" fill="#5d574d"><tspan x="745" dy="0">STAGE 5</tspan></text><text x="745" y="342" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.3" font-weight="800" fill="#302d28"><tspan x="745" dy="0">FRAGMENTED CLUES</tspan><tspan x="745" dy="12.360000000000001">COLLABORATION</tspan></text><g><path d="M 842 366 L 858 362 L 861 379 L 845 384 Z" fill="#f5e5ae" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 862 361 L 878 365 L 874 381 L 860 376 Z" fill="#dce9f4" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 850 381 L 865 377 L 871 388 L 854 390 Z" fill="#e5d8ee" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="745" y="407" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="600" fill="#000000"><tspan x="745" dy="0">Combine clues as a team.</tspan></text><path d="M 899 365 Q 904 364 909 365" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 899 365 Q 904 364 909 365" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 917 308 Q 954.28 304 993.64 307 Q 1037.92 309 1068 308 Q 1076 333.32 1072 365.18 Q 1070 398.22 1071 418 Q 1024.8 425 983.8 421 Q 942.8 419 915 420 Q 908 391.14 912 361.64 Q 914 328.6 917 308 Z" fill="#e1edf2" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 917 308 Q 954.28 304 993.64 307 Q 1037.92 309 1068 308 Q 1076 333.32 1072 365.18 Q 1070 398.22 1071 418 Q 1024.8 425 983.8 421 Q 942.8 419 915 420 Q 908 391.14 912 361.64 Q 914 328.6 917 308 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="921" y="322" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="800" fill="#5d574d"><tspan x="921" dy="0">STAGE 6</tspan></text><text x="921" y="342" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.3" font-weight="800" fill="#302d28"><tspan x="921" dy="0">EXPLORE FINAL</tspan><tspan x="921" dy="12.360000000000001">LOCATION</tspan></text><g><path d="M 1018 364 L 1031 360 L 1045 364 L 1058 359 L 1058 384 L 1045 388 L 1031 384 L 1018 388 Z" fill="#e5edcf" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1031 360 L 1031 384 M 1045 364 L 1045 388" fill="none" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1024 378 Q 1035 370 1047 374" fill="none" stroke="#9a7042" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="1048" cy="373" r="3" fill="#e5a051" stroke="#8e6336" stroke-width="1.5"/></g>
+<text x="921" y="407" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="600" fill="#000000"><tspan x="921" dy="0">Explore to find the final place.</tspan></text><path d="M 1075 365 Q 1080 364 1085 365" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 1075 365 Q 1080 364 1085 365" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 1093 308 Q 1130.28 304 1169.64 307 Q 1213.92 309 1244 308 Q 1252 333.32 1248 365.18 Q 1246 398.22 1247 418 Q 1200.8 425 1159.8 421 Q 1118.8 419 1091 420 Q 1084 391.14 1088 361.64 Q 1090 328.6 1093 308 Z" fill="#f8e2cf" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1093 308 Q 1130.28 304 1169.64 307 Q 1213.92 309 1244 308 Q 1252 333.32 1248 365.18 Q 1246 398.22 1247 418 Q 1200.8 425 1159.8 421 Q 1118.8 419 1091 420 Q 1084 391.14 1088 361.64 Q 1090 328.6 1093 308 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/><text x="1097" y="322" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="800" fill="#5d574d"><tspan x="1097" dy="0">STAGE 7</tspan></text><text x="1097" y="342" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.3" font-weight="800" fill="#302d28"><tspan x="1097" dy="0">FINAL SECRET</tspan><tspan x="1097" dy="12.360000000000001">UNLOCK</tspan></text><g><path d="M 1194 369 L 1216 360 L 1238 369 Z" fill="#efd18a" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1197 371 L 1235 371 L 1232 387 L 1200 387 Z" fill="#efdfbd" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1206 373 L 1206 384 M 1216 373 L 1216 384 M 1226 373 L 1226 384" fill="none" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1212 387 L 1212 379 Q 1216 374 1220 379 L 1220 387 Z" fill="#e7b54f" stroke="#8e6336" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1097" y="407" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="600" fill="#000000"><tspan x="1097" dy="0">Unlock the final secret.</tspan></text><path d="M 31 553 Q 237.84 549 427.92 552 Q 641.76 554 810 553 Q 818 586 814 626.5 Q 812 668.5 813 695 Q 578.4 702 380.40000000000003 698 Q 182.4 696 29 697 Q 22 659.5 26 622 Q 28 580 31 553 Z" fill="#fbf8ed" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 31 553 Q 237.84 549 427.92 552 Q 641.76 554 810 553 Q 818 586 814 626.5 Q 812 668.5 813 695 Q 578.4 702 380.40000000000003 698 Q 182.4 696 29 697 Q 22 659.5 26 622 Q 28 580 31 553 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="42" y="569" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="12" font-weight="800" fill="#435d81"><tspan x="42" dy="0">MAP BLINK · CLUES + EXPLORATION</tspan></text>
+<path d="M 42 590 L 67 582 L 91 590 L 115 583 L 143 590 L 143 656 L 116 649 L 91 657 L 66 650 L 42 657 Z" fill="#edf1d9" stroke="#302d28" stroke-width="1.7" stroke-linejoin="round"/><path d="M 67 582 L 66 650 M 91 590 L 91 657 M 116 583 L 116 649" fill="none" stroke="#7d786c" stroke-width="1.2"/><path d="M 49 638 C 64 622 72 634 86 616 S 112 619 133 599" fill="none" stroke="#9a7042" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="57" cy="615" r="4.2" fill="#4c83c3" stroke="#302d28" stroke-width="1"/><path d="M 57 619 l -2 5 l 4 -2 Z" fill="#4c83c3" stroke="#302d28" stroke-width=".7"/>
+<circle cx="82" cy="629" r="4.2" fill="#5c9c69" stroke="#302d28" stroke-width="1"/><path d="M 82 633 l -2 5 l 4 -2 Z" fill="#5c9c69" stroke="#302d28" stroke-width=".7"/>
+<circle cx="110" cy="608" r="4.2" fill="#e69c42" stroke="#302d28" stroke-width="1"/><path d="M 110 612 l -2 5 l 4 -2 Z" fill="#e69c42" stroke="#302d28" stroke-width=".7"/>
+<circle cx="128" cy="637" r="4.2" fill="#cf625e" stroke="#302d28" stroke-width="1"/><path d="M 128 641 l -2 5 l 4 -2 Z" fill="#cf625e" stroke="#302d28" stroke-width=".7"/>
+<circle cx="190" cy="593" r="5" fill="#4c83c3" stroke="#302d28" stroke-width=".8"/>
+<text x="201" y="596" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28"><tspan x="201" dy="0">BLUE · COME HERE!</tspan></text>
+<circle cx="190" cy="611" r="5" fill="#5c9c69" stroke="#302d28" stroke-width=".8"/>
+<text x="201" y="614" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28"><tspan x="201" dy="0">GREEN · FOUND SOMETHING!</tspan></text>
+<circle cx="190" cy="629" r="5" fill="#e69c42" stroke="#302d28" stroke-width=".8"/>
+<text x="201" y="632" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28"><tspan x="201" dy="0">ORANGE · NEED RESOURCES!</tspan></text>
+<circle cx="190" cy="647" r="5" fill="#cf625e" stroke="#302d28" stroke-width=".8"/>
+<text x="201" y="650" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28"><tspan x="201" dy="0">RED · HELP ME!</tspan></text>
+<text x="180" y="672" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="7.7" font-weight="500" fill="#59544b"><tspan x="180" dy="0">Select + click · live to team · sender shown · auto-clears</tspan></text>
+<path d="M 440 582 Q 531.01 578 618.13 581 Q 716.14 583 790 582 Q 798 604.2 794 632.55 Q 792 661.95 793 679 Q 687.1 686 596.35 682 Q 505.6 680 438 681 Q 431 655.65 435 629.4 Q 437 600 440 582 Z" fill="#f4e8bd" stroke="#302d28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 440 582 Q 531.01 578 618.13 581 Q 716.14 583 790 582 Q 798 604.2 794 632.55 Q 792 661.95 793 679 Q 687.1 686 596.35 682 Q 505.6 680 438 681 Q 431 655.65 435 629.4 Q 437 600 440 582 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="449" y="598" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" fill="#7d6333"><tspan x="449" dy="0">SHARED CLUE BOARD</tspan></text>
+<g><path d="M 448 620 L 464 616 L 467 633 L 451 638 Z" fill="#f5e5ae" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 468 615 L 484 619 L 480 635 L 466 630 Z" fill="#dce9f4" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 456 635 L 471 631 L 477 642 L 460 644 Z" fill="#e5d8ee" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="505" y="620" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9" font-weight="500" fill="#4f493e"><tspan x="505" dy="0">Collect + combine clues</tspan></text>
+<text x="505" y="662" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="700" fill="#675f52"><tspan x="505" dy="0">No text chat · initial POC</tspan></text>
+<path d="M 817 425 C 817 464 817 503 817 538 M 993 425 C 993 464 993 503 993 538 M 817 538 Q 905 540 993 538" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M 905 538 C 820 543 660 545 400 548" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 905 538 C 820 543 660 545 400 548" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+
+<path d="M 843 553 Q 949.4 549 1050.2 552 Q 1163.6 554 1250 553 Q 1258 586 1254 626.5 Q 1252 668.5 1253 695 Q 1130 702 1025 698 Q 920 696 841 697 Q 834 659.5 838 622 Q 840 580 843 553 Z" fill="#fbf8ed" stroke="#302d28" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 843 553 Q 949.4 549 1050.2 552 Q 1163.6 554 1250 553 Q 1258 586 1254 626.5 Q 1252 668.5 1253 695 Q 1130 702 1025 698 Q 920 696 841 697 Q 834 659.5 838 622 Q 840 580 843 553 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="850" y="569" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="12" font-weight="800" fill="#5d574d"><tspan x="850" dy="0">D. GAME OUTCOME</tspan></text>
+<path d="M 1170 425 C 1160 470 1040 545 950 581" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 1170 520 C 1160 541 1040 545 950 581" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 1170 425 C 1170 485 1150 554 1145 581" fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/><path d="M 1170 520 C 1170 546 1150 554 1145 581" transform="translate(1,-1)" fill="none" stroke="#302d28" stroke-width=".7" opacity=".35" stroke-linecap="round"/>
+<path d="M 857 588 Q 901.3 584 946.9 587 Q 998.2 589 1034 588 Q 1042 609.24 1038 636.51 Q 1036 664.79 1037 681 Q 983 688 935.5 684 Q 888 682 855 683 Q 848 658.73 852 633.48 Q 854 605.2 857 588 Z" fill="#e1f0d7" stroke="#302d28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 857 588 Q 901.3 584 946.9 587 Q 998.2 589 1034 588 Q 1042 609.24 1038 636.51 Q 1036 664.79 1037 681 Q 983 688 935.5 684 Q 888 682 855 683 Q 848 658.73 852 633.48 Q 854 605.2 857 588 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="862" y="603" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" fill="#4d7744"><tspan x="862" dy="0">TEAM VICTORY</tspan></text>
+<text x="862" y="621" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="500" fill="#302d28"><tspan x="862" dy="0">Correct word · secret unlocked</tspan><tspan x="862" dy="10.2">Celebration · team results</tspan></text>
+<path d="M 1005 600 l 4 -8 l 4 8 l 8 -2 l -5 7 l 5 6 l -8 -1 l -4 8 l -4 -8 l -8 1 l 5 -6 l -5 -7 Z" fill="#f5d578" stroke="#8e7135" stroke-width="1"/>
+<path d="M 1057 588 Q 1101.3 584 1146.9 587 Q 1198.2 589 1234 588 Q 1242 609.24 1238 636.51 Q 1236 664.79 1237 681 Q 1183 688 1135.5 684 Q 1088 682 1055 683 Q 1048 658.73 1052 633.48 Q 1054 605.2 1057 588 Z" fill="#f7dddd" stroke="#302d28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 1057 588 Q 1101.3 584 1146.9 587 Q 1198.2 589 1234 588 Q 1242 609.24 1238 636.51 Q 1236 664.79 1237 681 Q 1183 688 1135.5 684 Q 1088 682 1055 683 Q 1048 658.73 1052 633.48 Q 1054 605.2 1057 588 Z" transform="translate(1.4,-1.1)" fill="none" stroke="#766d5e" stroke-width=".8" opacity=".36" stroke-linecap="round"/>
+<text x="1062" y="603" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" fill="#965b56"><tspan x="1062" dy="0">TEAM FAILURE</tspan></text>
+<text x="1062" y="621" text-anchor="start" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.5" font-weight="500" fill="#302d28"><tspan x="1062" dy="0">Timer expires · secret locked</tspan><tspan x="1062" dy="10.2">Failure screen · team results</tspan></text>
+<path d="M 1210 595 Q 1225 589 1233 600 Q 1237 614 1226 620 Q 1214 623 1208 613 Q 1204 603 1210 595 Z" fill="#fff8ef" stroke="#9c6259" stroke-width="1.4"/><path d="M 1214 601 L 1228 614 M 1228 601 L 1214 614" stroke="#9c6259" stroke-width="1.5" stroke-linecap="round"/>
+<text x="640" y="710" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9" font-weight="700" fill="#746c5f"><tspan x="640" dy="0">ONE SHARED CIVILIZATION  ·  NO SOLO MODE  ·  FIRST VALID SECRET WORD ENDS THE GAME</tspan></text>
+<text x="640" y="536" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="800" fill="#746c5f">SELECT ANY STAGE TO VIEW DETAILED PLAYER GAMEPLAY</text>
+<style>
+  .stage-hit { fill: transparent; stroke: transparent; cursor: pointer; }
+  .stage-link:hover .stage-hit { fill: #ffffff; fill-opacity: .18; }
+  .stage-link:focus .stage-hit { fill: #ffffff; fill-opacity: .22; stroke: #302d28; stroke-width: 2; stroke-dasharray: 7 5; outline: none; }
+  #noscript-stage-detail-dialog, .fallback-detail-content { display: none; }
+  #sunburst:not(.script-enabled) #stage-1:target ~ #noscript-stage-detail-dialog { display: inline; }
+  #sunburst:not(.script-enabled) #stage-2:target ~ #noscript-stage-detail-dialog { display: inline; }
+  #sunburst:not(.script-enabled) #stage-3:target ~ #noscript-stage-detail-dialog { display: inline; }
+  #sunburst:not(.script-enabled) #stage-4:target ~ #noscript-stage-detail-dialog { display: inline; }
+  #sunburst:not(.script-enabled) #stage-5:target ~ #noscript-stage-detail-dialog { display: inline; }
+  #sunburst:not(.script-enabled) #stage-6:target ~ #noscript-stage-detail-dialog { display: inline; }
+  #sunburst:not(.script-enabled) #stage-7:target ~ #noscript-stage-detail-dialog { display: inline; }
+  #sunburst:not(.script-enabled) #stage-1:target ~ #noscript-stage-detail-dialog #fallback-detail-1,
+  #sunburst:not(.script-enabled) #stage-2:target ~ #noscript-stage-detail-dialog #fallback-detail-2,
+  #sunburst:not(.script-enabled) #stage-3:target ~ #noscript-stage-detail-dialog #fallback-detail-3,
+  #sunburst:not(.script-enabled) #stage-4:target ~ #noscript-stage-detail-dialog #fallback-detail-4,
+  #sunburst:not(.script-enabled) #stage-5:target ~ #noscript-stage-detail-dialog #fallback-detail-5,
+  #sunburst:not(.script-enabled) #stage-6:target ~ #noscript-stage-detail-dialog #fallback-detail-6,
+  #sunburst:not(.script-enabled) #stage-7:target ~ #noscript-stage-detail-dialog #fallback-detail-7 { display: inline; }
+  .detail-button { cursor: pointer; }
+  .detail-button:focus { outline: none; }
+  .detail-button:focus rect { stroke: #435d81; stroke-width: 3; }
+  .detail-button:hover rect { fill: #efe5d0; }
+</style>
+<a id="stage-1" class="stage-link" data-stage="0" href="#stage-1" tabindex="0" role="button" aria-label="Open Stage 1: Birth of Civilization"><rect class="stage-hit" x="29" y="303" width="168" height="124" pointer-events="all"/></a>
+<a id="stage-2" class="stage-link" data-stage="1" href="#stage-2" tabindex="0" role="button" aria-label="Open Stage 2: Survival and Resource Collection"><rect class="stage-hit" x="205" y="303" width="168" height="124" pointer-events="all"/></a>
+<a id="stage-3" class="stage-link" data-stage="2" href="#stage-3" tabindex="0" role="button" aria-label="Open Stage 3: Civilization Building"><rect class="stage-hit" x="381" y="303" width="168" height="124" pointer-events="all"/></a>
+<a id="stage-4" class="stage-link" data-stage="3" href="#stage-4" tabindex="0" role="button" aria-label="Open Stage 4: Riddle and Puzzle Unlock"><rect class="stage-hit" x="557" y="303" width="168" height="124" pointer-events="all"/></a>
+<a id="stage-5" class="stage-link" data-stage="4" href="#stage-5" tabindex="0" role="button" aria-label="Open Stage 5: Clue Collaboration and Map Blink"><rect class="stage-hit" x="733" y="303" width="168" height="124" pointer-events="all"/></a>
+<a id="stage-6" class="stage-link" data-stage="5" href="#stage-6" tabindex="0" role="button" aria-label="Open Stage 6: Explore Final Location"><rect class="stage-hit" x="909" y="303" width="168" height="124" pointer-events="all"/></a>
+<a id="stage-7" class="stage-link" data-stage="6" href="#stage-7" tabindex="0" role="button" aria-label="Open Stage 7: Final Secret Unlock"><rect class="stage-hit" x="1085" y="303" width="168" height="124" pointer-events="all"/></a>
+<script><![CDATA[
+(function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg";
+  var stages = [
+    { title: "STAGE 1 · BIRTH OF CIVILIZATION", color: "#e2edf8", accent: "#8ea6bd", groups: [
+      { label: "ARRIVE TOGETHER", lines: ["All players enter the same", "shared civilization.", "Meet teammates and explore", "the shared world."] },
+      { label: "LEARN THE WORLD", lines: ["Learn the environment and", "available resources.", "Start with limited food,", "water, wood and stone."] },
+      { label: "MAKE IT YOURS", lines: ["Your unique colour marks your", "character, map and ID.", "Establish the initial camp", "together."] }
+    ] },
+    { title: "STAGE 2 · SURVIVAL & RESOURCE COLLECTION", color: "#e2f0df", accent: "#88a481", groups: [
+      { label: "TAKE A ROLE", lines: ["Take your assigned building", "role.", "Gather food and water for", "energy and task materials."] },
+      { label: "STAY ALIVE", lines: ["Manage energy; food and", "water sustain you.", "Start with 3 lives; at 0", "energy, a player dies."] },
+      { label: "RECOVER TOGETHER", lines: ["A teammate may donate 1", "available life.", "Buildings, clues and progress", "persist after death."] }
+    ] },
+    { title: "STAGE 3 · CIVILIZATION BUILDING", color: "#f8e5cf", accent: "#bd9972", groups: [
+      { label: "BUILD YOUR PART", lines: ["Gather materials for your", "assigned build.", "Construct your assigned", "building."] },
+      { label: "HELP THE TEAM", lines: ["After your task, help", "teammates finish building."] },
+      { label: "UNLOCK WHAT’S NEXT", lines: ["House = shelter; hospital =", "recovery; energy facility =", "energy recovery.", "When all required buildings", "are built, puzzles unlock and", "blink at those locations."] }
+    ] },
+    { title: "STAGE 4 · RIDDLE & PUZZLE UNLOCK", color: "#eee3f7", accent: "#a79ab9", groups: [
+      { label: "UNLOCK & EXPLORE", lines: ["All buildings complete:", "puzzles unlock.", "Markers blink at built", "locations.", "Explore and interact with", "each object."] },
+      { label: "SOLVE TOGETHER", lines: ["Solve your puzzle.", "Ask teammates if you get", "stuck."] },
+      { label: "EARN CLUES", lines: ["Puzzle types: riddle, word,", "number, image or sequence.", "Correct answers reward", "clue fragments."] }
+    ] },
+    { title: "STAGE 5 · CLUE COLLABORATION + MAP BLINK", color: "#f8efc9", accent: "#b49e5e", groups: [
+      { label: "EARN FRAGMENTS", lines: ["Solved puzzles reward", "fragmented clues."] },
+      { label: "SIGNAL THE TEAM", lines: ["Choose a marker and map", "spot; it blinks live to the", "team.", "Marker shows sender colour", "and ID, then auto-clears."] },
+      { label: "SHARE DISCOVERIES", lines: ["A separate clue board shows", "each player’s finds."] }
+    ] },
+    { title: "STAGE 6 · EXPLORE FINAL LOCATION", color: "#e1edf2", accent: "#8ba7b1", groups: [
+      { label: "READ & EXPLORE", lines: ["Read combined clues on the", "shared board.", "Explore the shared", "civilization map."] },
+      { label: "FIND THE LANDMARK", lines: ["Use revealed clues to reach", "the hidden-word landmark.", "The map never reveals the", "final location."] },
+      { label: "REACH THE ANSWER", lines: ["Follow clues and physically", "reach the entrance.", "The tree shows the secret", "word in jumbled letters;", "arrange them to find the", "final word."] }
+    ] },
+    { title: "STAGE 7 · FINAL SECRET UNLOCK", color: "#f8e2cf", accent: "#bd8c76", groups: [
+      { label: "CLAIM THE ATTEMPT", lines: ["The first player at the", "entrance interacts.", "Only they submit the final", "secret word first."] },
+      { label: "RETRY OR HAND OFF", lines: ["Server validates; the same", "player may retry.", "Others wait; timeout or", "disconnect allows takeover."] },
+      { label: "WIN TOGETHER", lines: ["A correct answer immediately", "unlocks the vault.", "Victory belongs to the", "whole team."] }
+    ] }
+  ];
+  var svg = document.documentElement;
+  svg.setAttribute("class", ((svg.getAttribute("class") || "") + " script-enabled").trim());
+  var dialog, titleNode, numberNode, detailsNode, counterNode, previousButton, nextButton, closeButton;
+  var activeStage = 0;
+  var returnFocus = null;
+
+  function make(name, attrs, parent) {
+    var node = document.createElementNS(NS, name);
+    Object.keys(attrs || {}).forEach(function (key) { node.setAttribute(key, attrs[key]); });
+    if (parent) parent.appendChild(node);
+    return node;
+  }
+  function addText(parent, x, y, value, attrs) {
+    var node = make("text", Object.assign({ x: x, y: y, "font-family": "Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif", fill: "#302d28" }, attrs || {}), parent);
+    node.textContent = value;
+    return node;
+  }
+  function setButtonAction(button, action) {
+    button.addEventListener("click", function (event) { event.stopPropagation(); action(); });
+    button.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); event.stopPropagation(); action(); }
+    });
+  }
+  function makeButton(parent, x, y, width, label, ariaLabel, action) {
+    var group = make("g", { class: "detail-button", role: "button", tabindex: "0", "aria-label": ariaLabel }, parent);
+    make("rect", { x: x, y: y, width: width, height: 40, rx: 12, fill: "#f7f1e3", stroke: "#766d5e", "stroke-width": 1.4 }, group);
+    addText(group, x + width / 2, y + 25, label, { "text-anchor": "middle", "font-size": 13, "font-weight": 800, "pointer-events": "none" });
+    setButtonAction(group, action);
+    return group;
+  }
+  function buildDialog() {
+    dialog = make("g", { id: "stage-detail-dialog", role: "dialog", "aria-modal": "true", "aria-label": "Stage gameplay details", style: "display:none" }, svg);
+    var backdrop = make("rect", { x: 0, y: 0, width: 1280, height: 720, fill: "#211f1a", "fill-opacity": ".58" }, dialog);
+    backdrop.addEventListener("click", closeDialog);
+    make("rect", { x: 140, y: 68, width: 1000, height: 584, rx: 22, fill: "#fffaf0", stroke: "#302d28", "stroke-width": 2.2 }, dialog);
+    make("rect", { x: 148, y: 76, width: 984, height: 568, rx: 17, fill: "none", stroke: "#9a7042", "stroke-width": 1, opacity: ".45" }, dialog);
+    make("circle", { cx: 194, cy: 128, r: 24, fill: "#fff", stroke: "#302d28", "stroke-width": 1.6 }, dialog);
+    numberNode = addText(dialog, 194, 136, "1", { "text-anchor": "middle", "font-size": 21, "font-weight": 800 });
+    titleNode = addText(dialog, 232, 126, "", { "font-size": 22, "font-weight": 800 });
+    addText(dialog, 232, 151, "PLAYER GAMEPLAY · 3 KEY BEATS", { "font-size": 11, "font-weight": 700, fill: "#746c5f", "letter-spacing": ".7" });
+    make("path", { d: "M 180 178 H 1100", stroke: "#c9bea9", "stroke-width": 1.2 }, dialog);
+    detailsNode = make("g", { id: "stage-detail-list" }, dialog);
+    make("path", { d: "M 180 558 H 1100", stroke: "#c9bea9", "stroke-width": 1.2 }, dialog);
+    previousButton = makeButton(dialog, 190, 586, 155, "←  PREVIOUS", "Show previous stage", function () { showStage(activeStage - 1); });
+    counterNode = addText(dialog, 640, 611, "", { "text-anchor": "middle", "font-size": 13, "font-weight": 800, fill: "#746c5f" });
+    nextButton = makeButton(dialog, 935, 586, 155, "NEXT  →", "Show next stage", function () { showStage(activeStage + 1); });
+    var closeGroup = make("g", { class: "detail-button", role: "button", tabindex: "0", "aria-label": "Close stage details" }, dialog);
+    make("circle", { cx: 1090, cy: 104, r: 17, fill: "#f7f1e3", stroke: "#766d5e", "stroke-width": 1.3 }, closeGroup);
+    make("path", { d: "M 1084 98 L 1096 110 M 1096 98 L 1084 110", fill: "none", stroke: "#302d28", "stroke-width": 1.8, "stroke-linecap": "round", "pointer-events": "none" }, closeGroup);
+    closeButton = closeGroup;
+    setButtonAction(closeGroup, closeDialog);
+  }
+  function showStage(index) {
+    activeStage = (index + stages.length) % stages.length;
+    var stage = stages[activeStage];
+    titleNode.textContent = stage.title;
+    titleNode.setAttribute("font-size", stage.title.length > 38 ? "19" : "22");
+    numberNode.textContent = String(activeStage + 1);
+    counterNode.textContent = "STAGE " + (activeStage + 1) + " OF " + stages.length + "  ·  ESC TO CLOSE";
+    dialog.setAttribute("aria-label", stage.title + " gameplay details");
+    while (detailsNode.firstChild) detailsNode.removeChild(detailsNode.firstChild);
+    var cardX = [180, 494, 808];
+    stage.groups.forEach(function (group, i) {
+      var x = cardX[i];
+      make("rect", { x: x, y: 203, width: 292, height: 330, rx: 16, fill: "#fffdf7", stroke: stage.accent, "stroke-width": 1.5 }, detailsNode);
+      make("circle", { cx: x + 27, cy: 238, r: 14, fill: stage.color, stroke: stage.accent, "stroke-width": 1.2 }, detailsNode);
+      addText(detailsNode, x + 27, 243, String(i + 1), { "text-anchor": "middle", "font-size": 12, "font-weight": 800 });
+      addText(detailsNode, x + 49, 243, group.label, { "font-size": 14, "font-weight": 800 });
+      group.lines.forEach(function (line, lineIndex) {
+        addText(detailsNode, x + 20, 282 + lineIndex * 24, line, { "font-size": 15, "font-weight": 600 });
+      });
+    });
+    var prevRect = previousButton.querySelector("rect");
+    var nextRect = nextButton.querySelector("rect");
+    prevRect.setAttribute("fill", stage.color);
+    nextRect.setAttribute("fill", stage.color);
+    dialog.style.display = "inline";
+    closeButton.focus();
+  }
+  function closeDialog() {
+    if (!dialog || dialog.style.display === "none") return;
+    dialog.style.display = "none";
+    if (returnFocus && typeof returnFocus.focus === "function") returnFocus.focus();
+  }
+  buildDialog();
+  Array.prototype.forEach.call(svg.querySelectorAll(".stage-link"), function (target) {
+    var index = Number(target.getAttribute("data-stage"));
+    target.addEventListener("click", function () { returnFocus = target; showStage(index); });
+    target.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault(); returnFocus = target; showStage(index); closeButton.focus();
+      }
+    });
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeDialog();
+  });
+})();
+]]></script>
+<g id="noscript-stage-detail-dialog" role="dialog" aria-modal="true" aria-label="Stage gameplay details">
+  <a href="#sunburst" class="fallback-dismiss" aria-label="Close stage details"><rect x="0" y="0" width="1280" height="720" fill="#211f1a" fill-opacity=".58"/></a>
+  <rect x="140" y="68" width="1000" height="584" rx="22" fill="#fffaf0" stroke="#302d28" stroke-width="2.2"/>
+  <rect x="148" y="76" width="984" height="568" rx="17" fill="none" stroke="#9a7042" stroke-width="1" opacity=".45"/>
+  <path d="M 180 178 H 1100 M 180 558 H 1100" fill="none" stroke="#c9bea9" stroke-width="1.2"/>
+  <g id="fallback-detail-1" class="fallback-detail-content">
+    <circle cx="194" cy="128" r="24" fill="#fff" stroke="#8ea6bd" stroke-width="1.6"/><text x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="800" fill="#302d28">1</text>
+    <text x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="22" font-weight="800" fill="#302d28">STAGE 1 · BIRTH OF CIVILIZATION</text><text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+    <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="16" font-weight="600" fill="#302d28">
+      <circle cx="202" cy="219" r="13" fill="#fff" stroke="#8ea6bd" stroke-width="1.5"/><text x="202" y="224" text-anchor="middle" font-size="12" font-weight="800">1</text><text x="232" y="229">All players enter the same shared civilization.</text>
+      <circle cx="202" cy="271" r="13" fill="#fff" stroke="#8ea6bd" stroke-width="1.5"/><text x="202" y="276" text-anchor="middle" font-size="12" font-weight="800">2</text><text x="232" y="281">Meet teammates; explore the shared world.</text>
+      <circle cx="202" cy="323" r="13" fill="#fff" stroke="#8ea6bd" stroke-width="1.5"/><text x="202" y="328" text-anchor="middle" font-size="12" font-weight="800">3</text><text x="232" y="333">Learn the environment and available resources.</text>
+      <circle cx="202" cy="375" r="13" fill="#fff" stroke="#8ea6bd" stroke-width="1.5"/><text x="202" y="380" text-anchor="middle" font-size="12" font-weight="800">4</text><text x="232" y="385">Start with limited food, water, wood and stone.</text>
+      <circle cx="202" cy="427" r="13" fill="#fff" stroke="#8ea6bd" stroke-width="1.5"/><text x="202" y="432" text-anchor="middle" font-size="12" font-weight="800">5</text><text x="232" y="437">Unique colour marks your character, map and ID.</text>
+      <circle cx="202" cy="479" r="13" fill="#fff" stroke="#8ea6bd" stroke-width="1.5"/><text x="202" y="484" text-anchor="middle" font-size="12" font-weight="800">6</text><text x="232" y="489">Establish the initial camp together.</text>
+    </g>
+    <a class="detail-button" href="#stage-7" aria-label="Show previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#e2edf8" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">←  PREVIOUS</text></a>
+    <text x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#746c5f">STAGE 1 OF 7</text>
+    <a class="detail-button" href="#stage-2" aria-label="Show next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#e2edf8" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">NEXT  →</text></a>
+    <a class="detail-button" href="#sunburst" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 L1096 110 M1096 98 L1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+  </g>
+  <g id="fallback-detail-2" class="fallback-detail-content">
+    <circle cx="194" cy="128" r="24" fill="#fff" stroke="#88a481" stroke-width="1.6"/><text x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="800" fill="#302d28">2</text>
+    <text x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="19" font-weight="800" fill="#302d28">STAGE 2 · SURVIVAL &amp; RESOURCE COLLECTION</text><text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+    <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="16" font-weight="600" fill="#302d28">
+      <circle cx="202" cy="219" r="13" fill="#fff" stroke="#88a481" stroke-width="1.5"/><text x="202" y="224" text-anchor="middle" font-size="12" font-weight="800">1</text><text x="232" y="229">Take your assigned building role.</text>
+      <circle cx="202" cy="271" r="13" fill="#fff" stroke="#88a481" stroke-width="1.5"/><text x="202" y="276" text-anchor="middle" font-size="12" font-weight="800">2</text><text x="232" y="281">Gather food/water for energy + task materials.</text>
+      <circle cx="202" cy="323" r="13" fill="#fff" stroke="#88a481" stroke-width="1.5"/><text x="202" y="328" text-anchor="middle" font-size="12" font-weight="800">3</text><text x="232" y="333">Manage energy; food and water sustain you.</text>
+      <circle cx="202" cy="375" r="13" fill="#fff" stroke="#88a481" stroke-width="1.5"/><text x="202" y="380" text-anchor="middle" font-size="12" font-weight="800">4</text><text x="232" y="385">Start with 3 lives; 0 energy means death.</text>
+      <circle cx="202" cy="427" r="13" fill="#fff" stroke="#88a481" stroke-width="1.5"/><text x="202" y="432" text-anchor="middle" font-size="12" font-weight="800">5</text><text x="232" y="437">A teammate may donate 1 available life.</text>
+      <circle cx="202" cy="479" r="13" fill="#fff" stroke="#88a481" stroke-width="1.5"/><text x="202" y="484" text-anchor="middle" font-size="12" font-weight="800">6</text><text x="232" y="489">Buildings, clues and progress persist after death.</text>
+    </g>
+    <a class="detail-button" href="#stage-1" aria-label="Show previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#e2f0df" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">←  PREVIOUS</text></a>
+    <text x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#746c5f">STAGE 2 OF 7</text>
+    <a class="detail-button" href="#stage-3" aria-label="Show next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#e2f0df" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">NEXT  →</text></a>
+    <a class="detail-button" href="#sunburst" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 L1096 110 M1096 98 L1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+  </g>
+  <g id="fallback-detail-3" class="fallback-detail-content">
+    <circle cx="194" cy="128" r="24" fill="#fff" stroke="#bd9972" stroke-width="1.6"/><text x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="800" fill="#302d28">3</text>
+    <text x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="22" font-weight="800" fill="#302d28">STAGE 3 · CIVILIZATION BUILDING</text><text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+    <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="16" font-weight="600" fill="#302d28">
+      <circle cx="202" cy="219" r="13" fill="#fff" stroke="#bd9972" stroke-width="1.5"/><text x="202" y="224" text-anchor="middle" font-size="12" font-weight="800">1</text><text x="232" y="229">Gather materials for your assigned build.</text>
+      <circle cx="202" cy="271" r="13" fill="#fff" stroke="#bd9972" stroke-width="1.5"/><text x="202" y="276" text-anchor="middle" font-size="12" font-weight="800">2</text><text x="232" y="281">Construct your assigned building.</text>
+      <circle cx="202" cy="323" r="13" fill="#fff" stroke="#bd9972" stroke-width="1.5"/><text x="202" y="328" text-anchor="middle" font-size="12" font-weight="800">3</text><text x="232" y="333">After your task, help teammates finish building.</text>
+      <circle cx="202" cy="375" r="13" fill="#fff" stroke="#bd9972" stroke-width="1.5"/><text x="202" y="380" text-anchor="middle" font-size="12" font-weight="800">4</text><text x="232" y="385">House = shelter · Hospital = recovery.</text>
+      <circle cx="202" cy="427" r="13" fill="#fff" stroke="#bd9972" stroke-width="1.5"/><text x="202" y="432" text-anchor="middle" font-size="12" font-weight="800">5</text><text x="232" y="437">Energy facility = energy recovery.</text>
+      <circle cx="202" cy="479" r="13" fill="#fff" stroke="#bd9972" stroke-width="1.5"/><text x="202" y="484" text-anchor="middle" font-size="12" font-weight="800">6</text><text x="232" y="489">After all required buildings are built, puzzles unlock and blink at those locations.</text>
+    </g>
+    <a class="detail-button" href="#stage-2" aria-label="Show previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#f8e5cf" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">←  PREVIOUS</text></a>
+    <text x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#746c5f">STAGE 3 OF 7</text>
+    <a class="detail-button" href="#stage-4" aria-label="Show next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#f8e5cf" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">NEXT  →</text></a>
+    <a class="detail-button" href="#sunburst" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 L1096 110 M1096 98 L1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+  </g>
+  <g id="fallback-detail-4" class="fallback-detail-content">
+    <circle cx="194" cy="128" r="24" fill="#fff" stroke="#a79ab9" stroke-width="1.6"/><text x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="800" fill="#302d28">4</text>
+    <text x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="22" font-weight="800" fill="#302d28">STAGE 4 · RIDDLE &amp; PUZZLE UNLOCK</text><text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+    <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="16" font-weight="600" fill="#302d28">
+      <circle cx="202" cy="219" r="13" fill="#fff" stroke="#a79ab9" stroke-width="1.5"/><text x="202" y="224" text-anchor="middle" font-size="12" font-weight="800">1</text><text x="232" y="229">All buildings complete → puzzles unlock.</text>
+      <circle cx="202" cy="271" r="13" fill="#fff" stroke="#a79ab9" stroke-width="1.5"/><text x="202" y="276" text-anchor="middle" font-size="12" font-weight="800">2</text><text x="232" y="281">Puzzle markers blink at built locations.</text>
+      <circle cx="202" cy="323" r="13" fill="#fff" stroke="#a79ab9" stroke-width="1.5"/><text x="202" y="328" text-anchor="middle" font-size="12" font-weight="800">3</text><text x="232" y="333">Explore and interact with each object.</text>
+      <circle cx="202" cy="375" r="13" fill="#fff" stroke="#a79ab9" stroke-width="1.5"/><text x="202" y="380" text-anchor="middle" font-size="12" font-weight="800">4</text><text x="232" y="385">Solve your puzzle; ask teammates if stuck.</text>
+      <circle cx="202" cy="427" r="13" fill="#fff" stroke="#a79ab9" stroke-width="1.5"/><text x="202" y="432" text-anchor="middle" font-size="12" font-weight="800">5</text><text x="232" y="437">Types: riddle · word · number · image · sequence.</text>
+      <circle cx="202" cy="479" r="13" fill="#fff" stroke="#a79ab9" stroke-width="1.5"/><text x="202" y="484" text-anchor="middle" font-size="12" font-weight="800">6</text><text x="232" y="489">Correct answers reward clue fragments.</text>
+    </g>
+    <a class="detail-button" href="#stage-3" aria-label="Show previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#eee3f7" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">←  PREVIOUS</text></a>
+    <text x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#746c5f">STAGE 4 OF 7</text>
+    <a class="detail-button" href="#stage-5" aria-label="Show next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#eee3f7" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">NEXT  →</text></a>
+    <a class="detail-button" href="#sunburst" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 L1096 110 M1096 98 L1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+  </g>
+  <g id="fallback-detail-5" class="fallback-detail-content">
+    <circle cx="194" cy="128" r="24" fill="#fff" stroke="#b49e5e" stroke-width="1.6"/><text x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="800" fill="#302d28">5</text>
+    <text x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="19" font-weight="800" fill="#302d28">STAGE 5 · CLUE COLLABORATION + MAP BLINK</text><text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+    <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="16" font-weight="600" fill="#302d28">
+      <circle cx="202" cy="258" r="13" fill="#fff" stroke="#b49e5e" stroke-width="1.5"/><text x="202" y="263" text-anchor="middle" font-size="12" font-weight="800">1</text><text x="232" y="268">Solved puzzles reward fragmented clues.</text>
+      <circle cx="202" cy="324" r="13" fill="#fff" stroke="#b49e5e" stroke-width="1.5"/><text x="202" y="329" text-anchor="middle" font-size="12" font-weight="800">2</text><text x="232" y="334">Choose marker + map spot; it blinks live to team.</text>
+      <circle cx="202" cy="390" r="13" fill="#fff" stroke="#b49e5e" stroke-width="1.5"/><text x="202" y="395" text-anchor="middle" font-size="12" font-weight="800">3</text><text x="232" y="400">Marker shows sender colour/ID; auto-clears.</text>
+      <circle cx="202" cy="456" r="13" fill="#fff" stroke="#b49e5e" stroke-width="1.5"/><text x="202" y="461" text-anchor="middle" font-size="12" font-weight="800">4</text><text x="232" y="466">Separate clue board shows each player’s finds.</text>
+    </g>
+    <a class="detail-button" href="#stage-4" aria-label="Show previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#f8efc9" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">←  PREVIOUS</text></a>
+    <text x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#746c5f">STAGE 5 OF 7</text>
+    <a class="detail-button" href="#stage-6" aria-label="Show next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#f8efc9" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">NEXT  →</text></a>
+    <a class="detail-button" href="#sunburst" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 L1096 110 M1096 98 L1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+  </g>
+  <g id="fallback-detail-6" class="fallback-detail-content">
+    <circle cx="194" cy="128" r="24" fill="#fff" stroke="#8ba7b1" stroke-width="1.6"/><text x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="800" fill="#302d28">6</text>
+    <text x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="22" font-weight="800" fill="#302d28">STAGE 6 · EXPLORE FINAL LOCATION</text><text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+    <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="16" font-weight="600" fill="#302d28">
+      <circle cx="202" cy="219" r="13" fill="#fff" stroke="#8ba7b1" stroke-width="1.5"/><text x="202" y="224" text-anchor="middle" font-size="12" font-weight="800">1</text><text x="232" y="229">Read combined clues on the shared board.</text>
+      <circle cx="202" cy="271" r="13" fill="#fff" stroke="#8ba7b1" stroke-width="1.5"/><text x="202" y="276" text-anchor="middle" font-size="12" font-weight="800">2</text><text x="232" y="281">Explore the shared civilization map.</text>
+      <circle cx="202" cy="323" r="13" fill="#fff" stroke="#8ba7b1" stroke-width="1.5"/><text x="202" y="328" text-anchor="middle" font-size="12" font-weight="800">3</text><text x="232" y="333">Reach the hidden word landmark using revealed clues.</text>
+      <circle cx="202" cy="375" r="13" fill="#fff" stroke="#8ba7b1" stroke-width="1.5"/><text x="202" y="380" text-anchor="middle" font-size="12" font-weight="800">4</text><text x="232" y="385">The map never reveals the final location.</text>
+      <circle cx="202" cy="427" r="13" fill="#fff" stroke="#8ba7b1" stroke-width="1.5"/><text x="202" y="432" text-anchor="middle" font-size="12" font-weight="800">5</text><text x="232" y="437">Follow clues; physically reach the entrance.</text>
+      <circle cx="202" cy="479" r="13" fill="#fff" stroke="#8ba7b1" stroke-width="1.5"/><text x="202" y="484" text-anchor="middle" font-size="12" font-weight="800">6</text><text x="232" y="489">The tree shows the secret word in jumbled letters; arrange them to discover the final word.</text>
+    </g>
+    <a class="detail-button" href="#stage-5" aria-label="Show previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#e1edf2" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">←  PREVIOUS</text></a>
+    <text x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#746c5f">STAGE 6 OF 7</text>
+    <a class="detail-button" href="#stage-7" aria-label="Show next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#e1edf2" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">NEXT  →</text></a>
+    <a class="detail-button" href="#sunburst" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 L1096 110 M1096 98 L1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+  </g>
+  <g id="fallback-detail-7" class="fallback-detail-content">
+    <circle cx="194" cy="128" r="24" fill="#fff" stroke="#bd8c76" stroke-width="1.6"/><text x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="800" fill="#302d28">7</text>
+    <text x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="22" font-weight="800" fill="#302d28">STAGE 7 · FINAL SECRET UNLOCK</text><text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+    <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="16" font-weight="600" fill="#302d28">
+      <circle cx="202" cy="219" r="13" fill="#fff" stroke="#bd8c76" stroke-width="1.5"/><text x="202" y="224" text-anchor="middle" font-size="12" font-weight="800">1</text><text x="232" y="229">First player at entrance interacts.</text>
+      <circle cx="202" cy="271" r="13" fill="#fff" stroke="#bd8c76" stroke-width="1.5"/><text x="202" y="276" text-anchor="middle" font-size="12" font-weight="800">2</text><text x="232" y="281">Only they submit the final secret word first.</text>
+      <circle cx="202" cy="323" r="13" fill="#fff" stroke="#bd8c76" stroke-width="1.5"/><text x="202" y="328" text-anchor="middle" font-size="12" font-weight="800">3</text><text x="232" y="333">Server validates; same player may retry.</text>
+      <circle cx="202" cy="375" r="13" fill="#fff" stroke="#bd8c76" stroke-width="1.5"/><text x="202" y="380" text-anchor="middle" font-size="12" font-weight="800">4</text><text x="232" y="385">Others wait; timeout/disconnect allows takeover.</text>
+      <circle cx="202" cy="427" r="13" fill="#fff" stroke="#bd8c76" stroke-width="1.5"/><text x="202" y="432" text-anchor="middle" font-size="12" font-weight="800">5</text><text x="232" y="437">Correct answer immediately unlocks the vault.</text>
+      <circle cx="202" cy="479" r="13" fill="#fff" stroke="#bd8c76" stroke-width="1.5"/><text x="202" y="484" text-anchor="middle" font-size="12" font-weight="800">6</text><text x="232" y="489">Victory belongs to the whole team.</text>
+    </g>
+    <a class="detail-button" href="#stage-6" aria-label="Show previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#f8e2cf" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">←  PREVIOUS</text></a>
+    <text x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#746c5f">STAGE 7 OF 7</text>
+    <a class="detail-button" href="#stage-1" aria-label="Show next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#f8e2cf" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#302d28">NEXT  →</text></a>
+    <a class="detail-button" href="#sunburst" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 L1096 110 M1096 98 L1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+  </g>
+</g>
+</svg>

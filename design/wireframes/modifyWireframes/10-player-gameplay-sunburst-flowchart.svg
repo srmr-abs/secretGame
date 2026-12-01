@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+<defs>
+  <marker id="flowArrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L6.5 4 L1 7" fill="none" stroke="#302d28" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.2" flood-color="#766d5e" flood-opacity=".20"/></filter>
+  <style>
+    .ink { font-family: "DejaVu Sans", Arial, sans-serif; fill: #211f1a; }
+    .card { stroke: #302d28; stroke-width: 1.6; stroke-linejoin: round; filter: url(#softShadow); }
+    .step { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 8.5px !important; font-weight: 500 !important; fill: #000 !important; }
+    .stepnum { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 7.8px; font-weight: 700; fill: #111; text-anchor: middle; }
+    .stageTitle { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9px; font-weight: 800; fill: #211f1a; }
+  </style>
+</defs>
+<rect width="960" height="720" fill="#f7f1e3"/>
+<path d="M0 0 H960 V55 H0 Z" fill="#efe5d0"/>
+<text class="ink" x="480" y="25" text-anchor="middle" font-size="19" font-weight="800">THE GREAT SECRET UNLOCK</text>
+<text class="ink" x="480" y="42" text-anchor="middle" font-size="8.5" font-weight="700">FINAL PLAYER GAMEPLAY FLOW · SUNBURST · PLAYER POV · CLOCKWISE ARROWS</text>
+<!-- Sunburst spokes radiate from the shared player hub -->
+<g fill="none" stroke="#b9a176" stroke-width="2" stroke-dasharray="4 4" opacity=".8">
+  <path d="M480 281 L480 205"/><path d="M548 320 L675 230"/><path d="M560 360 L675 360"/>
+  <path d="M548 401 L675 500"/><path d="M480 439 L480 545"/><path d="M412 401 L285 500"/><path d="M400 320 L285 230"/>
+</g>
+<!-- Numbered clockwise flow between stages -->
+<g fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" marker-end="url(#flowArrow)">
+  <path d="M615 150 L675 150"/><path d="M812 265 L812 285"/><path d="M812 445 L812 465"/>
+  <path d="M675 585 L615 585"/><path d="M345 625 L285 600"/><path d="M147 460 L147 265"/><path d="M285 150 L345 150"/>
+</g>
+<g>
+  <rect class="card" x="345" y="45" width="270" height="160" rx="12" fill="#e2edf8"/>
+  <rect x="346.3" y="44" width="270" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="365" cy="67" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="365" y="70">1</text>
+  <text class="stageTitle" x="382" y="71">STAGE 1 · BIRTH OF CIVILIZATION</text><path d="M358 82 H602" stroke="#8ea6bd" stroke-width="1"/>
+  <circle cx="365" cy="96" r="5.6" fill="#fff" stroke="#8ea6bd" stroke-width="1"/><text class="stepnum" x="365" y="98.8">1</text><text class="step" x="378" y="99" font-size="8.3px">All players enter the same shared civilization.</text>
+  <circle cx="365" cy="109" r="5.6" fill="#fff" stroke="#8ea6bd" stroke-width="1"/><text class="stepnum" x="365" y="111.8">2</text><text class="step" x="378" y="112" font-size="8.3px">Meet teammates; explore the shared world.</text>
+  <circle cx="365" cy="122" r="5.6" fill="#fff" stroke="#8ea6bd" stroke-width="1"/><text class="stepnum" x="365" y="124.8">3</text><text class="step" x="378" y="125" font-size="8.3px">Learn the environment and available resources.</text>
+  <circle cx="365" cy="135" r="5.6" fill="#fff" stroke="#8ea6bd" stroke-width="1"/><text class="stepnum" x="365" y="137.8">4</text><text class="step" x="378" y="138" font-size="8.3px">Start with limited food, water, wood and stone.</text>
+  <circle cx="365" cy="148" r="5.6" fill="#fff" stroke="#8ea6bd" stroke-width="1"/><text class="stepnum" x="365" y="150.8">5</text><text class="step" x="378" y="151" font-size="8.3px">Unique colour marks your character, map and ID.</text>
+  <circle cx="365" cy="161" r="5.6" fill="#fff" stroke="#8ea6bd" stroke-width="1"/><text class="stepnum" x="365" y="163.8">6</text><text class="step" x="378" y="164" font-size="8.3px">Establish the initial camp together.</text>
+</g>
+<g>
+  <rect class="card" x="675" y="100" width="275" height="165" rx="12" fill="#e2f0df"/>
+  <rect x="676.3" y="99" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="695" cy="122" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="125">2</text>
+  <text class="stageTitle" x="712" y="126" style="font-size:8.5px">STAGE 2 · SURVIVAL &amp; RESOURCE COLLECTION</text><path d="M688 137 H937" stroke="#88a481" stroke-width="1"/>
+  <circle cx="695" cy="152" r="5.6" fill="#fff" stroke="#88a481" stroke-width="1"/><text class="stepnum" x="695" y="154.8">1</text><text class="step" x="708" y="155" font-size="8.1px">Take your assigned building role.</text>
+  <circle cx="695" cy="166" r="5.6" fill="#fff" stroke="#88a481" stroke-width="1"/><text class="stepnum" x="695" y="168.8">2</text><text class="step" x="708" y="169" font-size="8.1px">Gather food/water for energy + task materials.</text>
+  <circle cx="695" cy="180" r="5.6" fill="#fff" stroke="#88a481" stroke-width="1"/><text class="stepnum" x="695" y="182.8">3</text><text class="step" x="708" y="183" font-size="8.1px">Manage energy; food and water sustain you.</text>
+  <circle cx="695" cy="194" r="5.6" fill="#fff" stroke="#88a481" stroke-width="1"/><text class="stepnum" x="695" y="196.8">4</text><text class="step" x="708" y="197" font-size="8.1px">Start with 3 lives; 0 energy means death.</text>
+  <circle cx="695" cy="208" r="5.6" fill="#fff" stroke="#88a481" stroke-width="1"/><text class="stepnum" x="695" y="210.8">5</text><text class="step" x="708" y="211" font-size="8.1px">A teammate may donate 1 available life.</text>
+  <circle cx="695" cy="222" r="5.6" fill="#fff" stroke="#88a481" stroke-width="1"/><text class="stepnum" x="695" y="224.8">6</text><text class="step" x="708" y="225" font-size="8.1px">Buildings, clues and progress persist after death.</text>
+</g>
+<g>
+  <rect class="card" x="675" y="285" width="275" height="160" rx="12" fill="#f8e5cf"/>
+  <rect x="676.3" y="284" width="275" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="695" cy="307" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="310">3</text>
+  <text class="stageTitle" x="712" y="311">STAGE 3 · CIVILIZATION BUILDING</text><path d="M688 322 H937" stroke="#bd9972" stroke-width="1"/>
+  <circle cx="695" cy="337" r="5.6" fill="#fff" stroke="#bd9972" stroke-width="1"/><text class="stepnum" x="695" y="339.8">1</text><text class="step" x="708" y="340" font-size="8.2px">Gather materials for your assigned build.</text>
+  <circle cx="695" cy="350.3" r="5.6" fill="#fff" stroke="#bd9972" stroke-width="1"/><text class="stepnum" x="695" y="353.1">2</text><text class="step" x="708" y="353.3" font-size="8.2px">Construct your assigned building.</text>
+  <circle cx="695" cy="363.6" r="5.6" fill="#fff" stroke="#bd9972" stroke-width="1"/><text class="stepnum" x="695" y="366.40000000000003">3</text><text class="step" x="708" y="366.6" font-size="8.2px">After your task, help teammates finish building.</text>
+  <circle cx="695" cy="376.9" r="5.6" fill="#fff" stroke="#bd9972" stroke-width="1"/><text class="stepnum" x="695" y="379.7">4</text><text class="step" x="708" y="379.9" font-size="8.2px">House = shelter · Hospital = recovery.</text>
+  <circle cx="695" cy="390.2" r="5.6" fill="#fff" stroke="#bd9972" stroke-width="1"/><text class="stepnum" x="695" y="393">5</text><text class="step" x="708" y="393.2" font-size="8.2px">Energy facility = energy recovery.</text>
+  <circle cx="695" cy="403.5" r="5.6" fill="#fff" stroke="#bd9972" stroke-width="1"/><text class="stepnum" x="695" y="406.3">6</text><text class="step" x="708" y="406.5" font-size="8.2px">After all required buildings are built,</text><text class="step" x="708" y="419.5" font-size="8.2px">puzzles unlock and blink at those locations.</text>
+</g>
+<g>
+  <rect class="card" x="675" y="465" width="275" height="165" rx="12" fill="#eee3f7"/>
+  <rect x="676.3" y="464" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="695" cy="487" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="490">4</text>
+  <text class="stageTitle" x="712" y="491">STAGE 4 · RIDDLE &amp; PUZZLE UNLOCK</text><path d="M688 502 H937" stroke="#a79ab9" stroke-width="1"/>
+  <circle cx="695" cy="519" r="5.6" fill="#fff" stroke="#a79ab9" stroke-width="1"/><text class="stepnum" x="695" y="521.8">1</text><text class="step" x="708" y="522" font-size="8.2px">All buildings complete → puzzles unlock.</text>
+  <circle cx="695" cy="534" r="5.6" fill="#fff" stroke="#a79ab9" stroke-width="1"/><text class="stepnum" x="695" y="536.8">2</text><text class="step" x="708" y="537" font-size="8.2px">Puzzle markers blink at built locations.</text>
+  <circle cx="695" cy="549" r="5.6" fill="#fff" stroke="#a79ab9" stroke-width="1"/><text class="stepnum" x="695" y="551.8">3</text><text class="step" x="708" y="552" font-size="8.2px">Explore and interact with each object.</text>
+  <circle cx="695" cy="564" r="5.6" fill="#fff" stroke="#a79ab9" stroke-width="1"/><text class="stepnum" x="695" y="566.8">4</text><text class="step" x="708" y="567" font-size="8.2px">Solve your puzzle; ask teammates if stuck.</text>
+  <circle cx="695" cy="579" r="5.6" fill="#fff" stroke="#a79ab9" stroke-width="1"/><text class="stepnum" x="695" y="581.8">5</text><text class="step" x="708" y="582" font-size="8.2px">Types: riddle · word · number · image · sequence.</text>
+  <circle cx="695" cy="594" r="5.6" fill="#fff" stroke="#a79ab9" stroke-width="1"/><text class="stepnum" x="695" y="596.8">6</text><text class="step" x="708" y="597" font-size="8.2px">Correct answers reward clue fragments.</text>
+</g>
+<g>
+  <rect class="card" x="345" y="545" width="270" height="160" rx="12" fill="#f8efc9"/>
+  <rect x="346.3" y="544" width="270" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="365" cy="567" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="365" y="570">5</text>
+  <text class="stageTitle" x="382" y="571" style="font-size:8px">STAGE 5 · CLUE COLLABORATION + MAP BLINK</text><path d="M358 582 H602" stroke="#b49e5e" stroke-width="1"/>
+  <circle cx="365" cy="598" r="5.6" fill="#fff" stroke="#b49e5e" stroke-width="1"/><text class="stepnum" x="365" y="600.8">1</text><text class="step" x="378" y="601" font-size="7.9px">Solved puzzles reward fragmented clues.</text>
+  <circle cx="365" cy="611" r="5.6" fill="#fff" stroke="#b49e5e" stroke-width="1"/><text class="stepnum" x="365" y="613.8">2</text><text class="step" x="378" y="614" font-size="7.9px">Choose marker + map spot; it blinks live to team.</text>
+  <circle cx="365" cy="624" r="5.6" fill="#fff" stroke="#b49e5e" stroke-width="1"/><text class="stepnum" x="365" y="626.8">3</text><text class="step" x="378" y="627" font-size="7.9px">Marker shows sender colour/ID; auto-clears.</text>
+  <circle cx="365" cy="637" r="5.6" fill="#fff" stroke="#b49e5e" stroke-width="1"/><text class="stepnum" x="365" y="639.8">4</text><text class="step" x="378" y="640" font-size="7.9px">Separate clue board shows each player’s finds.</text>
+</g>
+<g>
+  <rect class="card" x="10" y="460" width="275" height="165" rx="12" fill="#e1edf2"/>
+  <rect x="11.3" y="459" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="30" cy="482" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="30" y="485">6</text>
+  <text class="stageTitle" x="47" y="486">STAGE 6 · EXPLORE FINAL LOCATION</text><path d="M23 497 H272" stroke="#8ba7b1" stroke-width="1"/>
+  <circle cx="30" cy="513" r="5.6" fill="#fff" stroke="#8ba7b1" stroke-width="1"/><text class="stepnum" x="30" y="515.8">1</text><text class="step" x="43" y="516" font-size="8.3px">Read combined clues on the shared board.</text>
+  <circle cx="30" cy="528.5" r="5.6" fill="#fff" stroke="#8ba7b1" stroke-width="1"/><text class="stepnum" x="30" y="531.3">2</text><text class="step" x="43" y="531.5" font-size="8.3px">Explore the shared civilization map.</text>
+  <circle cx="30" cy="544" r="5.6" fill="#fff" stroke="#8ba7b1" stroke-width="1"/><text class="stepnum" x="30" y="546.8">3</text><text class="step" x="43" y="547" font-size="8.3px">Reach the hidden word landmark using revealed clues.</text>
+  <circle cx="30" cy="559.5" r="5.6" fill="#fff" stroke="#8ba7b1" stroke-width="1"/><text class="stepnum" x="30" y="562.3">4</text><text class="step" x="43" y="562.5" font-size="8.3px">The map never reveals the final location.</text>
+  <circle cx="30" cy="575" r="5.6" fill="#fff" stroke="#8ba7b1" stroke-width="1"/><text class="stepnum" x="30" y="577.8">5</text><text class="step" x="43" y="578" font-size="8.3px">Follow clues; physically reach the entrance.</text>
+  <circle cx="30" cy="590.5" r="5.6" fill="#fff" stroke="#8ba7b1" stroke-width="1"/><text class="stepnum" x="30" y="593.3">6</text><text class="step" x="43" y="593.5" font-size="8.3px">The tree shows the secret word in jumbled letters;</text><text class="step" x="43" y="606.5" font-size="8.3px">arrange them to discover the final word.</text>
+</g>
+<g>
+  <rect class="card" x="10" y="100" width="275" height="165" rx="12" fill="#f8e2cf"/>
+  <rect x="11.3" y="99" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="30" cy="122" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="30" y="125">7</text>
+  <text class="stageTitle" x="47" y="126">STAGE 7 · FINAL SECRET UNLOCK</text><path d="M23 137 H272" stroke="#bd8c76" stroke-width="1"/>
+  <circle cx="30" cy="153" r="5.6" fill="#fff" stroke="#bd8c76" stroke-width="1"/><text class="stepnum" x="30" y="155.8">1</text><text class="step" x="43" y="156" font-size="8.2px">First player at entrance interacts.</text>
+  <circle cx="30" cy="168.3" r="5.6" fill="#fff" stroke="#bd8c76" stroke-width="1"/><text class="stepnum" x="30" y="171.10000000000002">2</text><text class="step" x="43" y="171.3" font-size="8.2px">Only they submit the final secret word first.</text>
+  <circle cx="30" cy="183.6" r="5.6" fill="#fff" stroke="#bd8c76" stroke-width="1"/><text class="stepnum" x="30" y="186.4">3</text><text class="step" x="43" y="186.6" font-size="8.2px">Server validates; same player may retry.</text>
+  <circle cx="30" cy="198.9" r="5.6" fill="#fff" stroke="#bd8c76" stroke-width="1"/><text class="stepnum" x="30" y="201.70000000000002">4</text><text class="step" x="43" y="201.9" font-size="8.2px">Others wait; timeout/disconnect allows takeover.</text>
+  <circle cx="30" cy="214.2" r="5.6" fill="#fff" stroke="#bd8c76" stroke-width="1"/><text class="stepnum" x="30" y="217">5</text><text class="step" x="43" y="217.2" font-size="8.2px">Correct answer immediately unlocks the vault.</text>
+  <circle cx="30" cy="229.5" r="5.6" fill="#fff" stroke="#bd8c76" stroke-width="1"/><text class="stepnum" x="30" y="232.3">6</text><text class="step" x="43" y="232.5" font-size="8.2px">Victory belongs to the whole team.</text>
+</g>
+<!-- Central shared world hub -->
+<g>
+  <circle cx="480" cy="360" r="79" fill="#fff7d9" stroke="#302d28" stroke-width="2.2"/>
+  <circle cx="480" cy="360" r="74" fill="none" stroke="#9a7042" stroke-width="1" opacity=".65"/>
+  <text class="ink" x="480" y="346" text-anchor="middle" font-size="12.5" font-weight="800">YOU + YOUR TEAM</text>
+  <text class="ink" x="480" y="364" text-anchor="middle" font-size="11.5" font-weight="800">– SHARED WORLD –</text>
+  <text class="ink" x="480" y="382" text-anchor="middle" font-size="8.8" font-weight="600">survival · clues · secret</text>
+  <text class="ink" x="480" y="399" text-anchor="middle" font-size="7.7" font-weight="600" fill="#5d574d">Spokes connect your player journey</text>
+</g>
+<text class="ink" x="480" y="715" text-anchor="middle" font-size="7.4" font-weight="600"><tspan fill="#47734a" font-weight="800">TEAM VICTORY</tspan><tspan fill="#47734a" font-weight="800"> · </tspan><tspan>Correct word → vault opens → celebration + team/individual results</tspan><tspan fill="#5d574d"> · </tspan><tspan fill="#a64e48" font-weight="800">TEAM FAILURE</tspan><tspan fill="#a64e48" font-weight="800"> · </tspan><tspan>Timer expires → secret locked → failure screen + results</tspan></text>
+</svg>
