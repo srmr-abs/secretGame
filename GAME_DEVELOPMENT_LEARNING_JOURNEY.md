@@ -4,6 +4,20 @@
 **Project:** *The Great Secret Unlock* and its evolving 2D multiplayer treasure-hunt concept  
 **Evidence reviewed:** 36 Pi session logs for this project, containing about 215 user-message entries, plus the repository and its design files. Message counts include follow-up corrections and short commands, not 215 separate lessons.
 
+## Table of contents
+
+- [Executive summary](#executive-summary)
+- [Timeline from the Pi chats](#timeline-from-the-pi-chats)
+  - [Observed elapsed time](#observed-elapsed-time)
+- [What you appear to have learned or practiced](#what-you-appear-to-have-learned-or-practiced)
+  - [Game-design fundamentals](#game-design-fundamentals)
+  - [Visual and documentation workflow](#visual-and-documentation-workflow)
+  - [Technical awareness](#technical-awareness)
+- [How your improvement appears](#how-your-improvement-appears)
+- [Estimated course time to reach your current knowledge](#estimated-course-time-to-reach-your-current-knowledge)
+- [Recommended next steps](#recommended-next-steps)
+- [Bottom line](#bottom-line)
+
 ## Executive summary
 
 Your chats show two connected but distinct efforts:
