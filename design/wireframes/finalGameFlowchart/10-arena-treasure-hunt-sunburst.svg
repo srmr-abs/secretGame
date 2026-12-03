@@ -1,0 +1,188 @@
+<svg id="sunburst" xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="svg-title svg-desc">
+<title id="svg-title">Arena Treasure Hunt — Multiplayer Game Flow</title>
+<desc id="svg-desc">An interactive seven-stage sunburst-style flowchart for a competitive two-team treasure hunt. Select a stage for gameplay details.</desc>
+<defs>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 Q4.5 4.2 7.5 4.5 Q4.3 5.2 1 8" fill="none" stroke="#302d28" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="1" dy="2" stdDeviation="1.5" flood-color="#766d5e" flood-opacity=".16"/></filter>
+</defs>
+<rect width="1280" height="720" fill="#f7f1e3"/>
+<g fill="#c9bea9" opacity=".18">
+  <circle cx="29" cy="17" r=".65"/><circle cx="166" cy="100" r=".65"/><circle cx="303" cy="183" r=".65"/><circle cx="440" cy="266" r=".65"/><circle cx="577" cy="349" r=".65"/><circle cx="714" cy="432" r=".65"/><circle cx="851" cy="515" r=".65"/><circle cx="988" cy="598" r=".65"/><circle cx="1125" cy="681" r=".65"/><circle cx="1250" cy="44" r=".65"/>
+  <circle cx="119" cy="127" r=".65"/><circle cx="256" cy="210" r=".65"/><circle cx="393" cy="293" r=".65"/><circle cx="530" cy="376" r=".65"/><circle cx="667" cy="459" r=".65"/><circle cx="804" cy="542" r=".65"/><circle cx="941" cy="625" r=".65"/><circle cx="1078" cy="708" r=".65"/><circle cx="1215" cy="71" r=".65"/><circle cx="72" cy="154" r=".65"/>
+</g>
+<text x="640" y="29" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="23" font-weight="900" letter-spacing=".4" fill="#39352f">ARENA TREASURE HUNT</text>
+<text x="640" y="46" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing=".5" fill="#746c5f">COMPETITIVE MULTIPLAYER · TWO TEAMS · RACE AGAINST THE SUNSET</text>
+
+<!-- Match setup -->
+<path d="M30 65 Q132 59 234 63 Q357 65 458 63 Q466 88 462 119 Q461 148 463 164 Q342 170 243 166 Q132 164 29 166 Q23 136 27 108 Q29 82 30 65Z" fill="#e2edf8" stroke="#302d28" stroke-width="1.7"/>
+<text x="42" y="82" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#435d81">A. MATCH SETUP</text>
+<g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="800" fill="#302d28" text-anchor="middle">
+ <rect x="42" y="96" width="83" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="83.5" y="117">CREATE MATCH</text>
+ <path d="M127 113h14" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
+ <rect x="145" y="96" width="78" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="184" y="117">2 TEAMS</text>
+ <path d="M225 113h14" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
+ <rect x="243" y="96" width="92" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="289" y="110">SAME</text><text x="289" y="121">ISLAND</text>
+ <path d="M337 113h14" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
+ <rect x="355" y="96" width="91" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="400.5" y="110">TEAM</text><text x="400.5" y="121">COLORS</text>
+</g>
+
+<!-- Match-wide rules -->
+<path d="M821 65 Q929 60 1030 63 Q1154 65 1251 63 Q1258 91 1254 118 Q1252 145 1254 165 Q1133 170 1033 166 Q920 164 820 166 Q813 136 817 108 Q819 82 821 65Z" fill="#eee3f7" stroke="#302d28" stroke-width="1.7"/>
+<text x="835" y="82" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#66527e">B. MATCH-WIDE RULES</text>
+<text x="836" y="103" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">SUNSET TIMER runs throughout · alarm warns players</text>
+<text x="836" y="119" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Both teams stay visible to each other</text>
+<text x="836" y="135" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Web · Shield · Sticky Trap can be used in the forest,</text>
+<text x="836" y="149" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">bridge and maze; first team to open treasure wins</text>
+
+<!-- Sunburst hub and feeder lines -->
+<path d="M460 139 C500 150 548 166 597 185" fill="none" stroke="#302d28" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M820 139 C780 150 732 166 683 185" fill="none" stroke="#302d28" stroke-width="2" marker-end="url(#arrow)"/>
+<g stroke-linecap="round" fill="none" stroke-width="1.6">
+ <path d="M640 165v-9" stroke="#d8b95c"/><path d="M676 176l6-7" stroke="#8296a6"/><path d="M690 204h10" stroke="#d8b95c"/><path d="M676 233l7 7" stroke="#8296a6"/><path d="M640 245v10" stroke="#d8b95c"/><path d="M604 233l-7 7" stroke="#8296a6"/><path d="M590 204h-10" stroke="#d8b95c"/><path d="M604 176l-7-7" stroke="#8296a6"/>
+</g>
+<circle cx="640" cy="205" r="45" fill="#fff7d9" stroke="#302d28" stroke-width="2.2" filter="url(#soft-shadow)"/>
+<circle cx="640" cy="205" r="40" fill="none" stroke="#9a7042" stroke-width=".9" opacity=".55"/>
+<text x="640" y="196" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10" font-weight="900" fill="#302d28">TWO-TEAM</text>
+<text x="640" y="211" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#302d28">ARENA</text>
+<text x="640" y="226" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="700" fill="#5f584c">CO-OP + COMPETE</text>
+<path d="M610 248 C545 270 290 278 110 298" fill="none" stroke="#302d28" stroke-width="2" marker-end="url(#arrow)"/>
+
+<!-- Seven clickable stage cards -->
+<g id="stage-cards" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif">
+ <a class="stage-link" href="#stage-1" data-stage="0" tabindex="0" role="button" aria-label="Open stage 1: Land on the island">
+  <path class="card" d="M35 307 Q74 303 113 306 Q157 308 188 307 Q196 333 192 364 Q190 397 191 420 Q145 425 104 421 Q63 419 34 420 Q28 391 32 361 Q34 329 35 307Z" fill="#e2edf8"/>
+  <text x="41" y="322" class="stage-label">STAGE 1</text><text x="41" y="343" class="stage-title"><tspan x="41">LAND ON</tspan><tspan x="41" dy="12">THE ISLAND</tspan></text>
+  <g transform="translate(139 359)" stroke="#302d28" stroke-width="1.6" stroke-linejoin="round"><path d="M0 16 17 2 34 16 32 35 2 35Z" fill="#f3dfb9"/><path d="M8 35V22h9v13" fill="none"/><circle cx="39" cy="14" r="5" fill="#4c83c3"/><circle cx="51" cy="14" r="5" fill="#cf625e"/></g>
+  <text x="41" y="407" class="card-copy">Two teams · one island</text>
+ </a>
+ <a class="stage-link" href="#stage-2" data-stage="1" tabindex="0" role="button" aria-label="Open stage 2: Forest powers">
+  <path class="card" d="M211 307 Q250 303 289 306 Q333 308 364 307 Q372 333 368 364 Q366 397 367 420 Q321 425 280 421 Q239 419 210 420 Q204 391 208 361 Q210 329 211 307Z" fill="#e2f0df"/>
+  <text x="217" y="322" class="stage-label">STAGE 2</text><text x="217" y="343" class="stage-title"><tspan x="217">FOREST</tspan><tspan x="217" dy="12">POWERS</tspan></text>
+  <g transform="translate(316 362)" stroke="#302d28" stroke-width="1.5" stroke-linejoin="round"><path d="M2 32 13 7 24 32Z" fill="#b9d4a8"/><path d="M13 31v9"/><path d="M31 10q14-9 16 4t-11 14q-11-5-5-18Z" fill="#dce9f4"/><path d="M34 17q7-4 10 2" fill="none"/></g>
+  <text x="217" y="407" class="card-copy">Collect 3 useful abilities</text>
+ </a>
+ <a class="stage-link" href="#stage-3" data-stage="2" tabindex="0" role="button" aria-label="Open stage 3: Disappearing bridge">
+  <path class="card" d="M387 307 Q426 303 465 306 Q509 308 540 307 Q548 333 544 364 Q542 397 543 420 Q497 425 456 421 Q415 419 386 420 Q380 391 384 361 Q386 329 387 307Z" fill="#f8e5cf"/>
+  <text x="393" y="322" class="stage-label">STAGE 3</text><text x="393" y="343" class="stage-title"><tspan x="393">VANISHING</tspan><tspan x="393" dy="12">BRIDGE</tspan></text>
+  <g transform="translate(490 360)" stroke="#302d28" stroke-width="1.6" stroke-linecap="round"><path d="M0 24h45M4 22 14 12l9 10 10-10 9 10" fill="none"/><path d="M4 18V38M41 18V38M23 22v16" fill="none"/><circle cx="23" cy="5" r="4" fill="#f5d578"/></g>
+  <text x="393" y="407" class="card-copy">Find lever · cross in time</text>
+ </a>
+ <a class="stage-link" href="#stage-4" data-stage="3" tabindex="0" role="button" aria-label="Open stage 4: Fragmented map clues">
+  <path class="card" d="M563 307 Q602 303 641 306 Q685 308 716 307 Q724 333 720 364 Q718 397 719 420 Q673 425 632 421 Q591 419 562 420 Q556 391 560 361 Q562 329 563 307Z" fill="#eee3f7"/>
+  <text x="569" y="322" class="stage-label">STAGE 4</text><text x="569" y="343" class="stage-title"><tspan x="569">FRAGMENTED</tspan><tspan x="569" dy="12">MAP CLUES</tspan></text>
+  <g transform="translate(665 361)" stroke="#302d28" stroke-width="1.5" stroke-linejoin="round"><path d="M0 5 15 1 18 27 3 31Z" fill="#f5e5ae"/><path d="M20 2 36 7 32 30 18 25Z" fill="#dce9f4"/><path d="M8 31 24 26 30 39 13 42Z" fill="#e5d8ee"/></g>
+  <text x="569" y="407" class="card-copy">Share clues before they fade</text>
+ </a>
+ <a class="stage-link" href="#stage-5" data-stage="4" tabindex="0" role="button" aria-label="Open stage 5: Cave maze">
+  <path class="card" d="M739 307 Q778 303 817 306 Q861 308 892 307 Q900 333 896 364 Q894 397 895 420 Q849 425 808 421 Q767 419 738 420 Q732 391 736 361 Q738 329 739 307Z" fill="#f8efc9"/>
+  <text x="745" y="322" class="stage-label">STAGE 5</text><text x="745" y="343" class="stage-title"><tspan x="745">CAVE</tspan><tspan x="745" dy="12">MAZE</tspan></text>
+  <g transform="translate(841 361)" stroke="#302d28" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M0 0v35h13V12h12v23h14V0M0 18h13M25 22h14"/><circle cx="7" cy="8" r="3" fill="#f5d578"/></g>
+  <text x="745" y="407" class="card-copy">Run · jump · climb together</text>
+ </a>
+ <a class="stage-link" href="#stage-6" data-stage="5" tabindex="0" role="button" aria-label="Open stage 6: Floating stone crossing">
+  <path class="card" d="M915 307 Q954 303 993 306 Q1037 308 1068 307 Q1076 333 1072 364 Q1070 397 1071 420 Q1025 425 984 421 Q943 419 914 420 Q908 391 912 361 Q914 329 915 307Z" fill="#e1edf2"/>
+  <text x="921" y="322" class="stage-label">STAGE 6</text><text x="921" y="343" class="stage-title"><tspan x="921">FLOATING</tspan><tspan x="921" dy="12">STONES</tspan></text>
+  <g transform="translate(1014 363)" stroke="#302d28" stroke-width="1.5" stroke-linejoin="round"><path d="M0 21 12 14 23 19 35 12 47 18 44 28 31 32 18 27 5 33Z" fill="#b8d3dc"/><path d="M9 14 17 8 25 14 23 20 12 20ZM28 8 36 2 44 8 42 15 31 15Z" fill="#d2e5e8"/><path d="M2 2q13-6 23 1" fill="none"/></g>
+  <text x="921" y="407" class="card-copy">Coordinate jumps · rescue</text>
+ </a>
+ <a class="stage-link" href="#stage-7" data-stage="6" tabindex="0" role="button" aria-label="Open stage 7: Boat and treasure">
+  <path class="card" d="M1091 307 Q1130 303 1169 306 Q1213 308 1244 307 Q1252 333 1248 364 Q1246 397 1247 420 Q1201 425 1160 421 Q1119 419 1090 420 Q1084 391 1088 361 Q1090 329 1091 307Z" fill="#f8e2cf"/>
+  <text x="1097" y="322" class="stage-label">STAGE 7</text><text x="1097" y="343" class="stage-title"><tspan x="1097">BOAT +</tspan><tspan x="1097" dy="12">TREASURE</tspan></text>
+  <g transform="translate(1191 360)" stroke="#302d28" stroke-width="1.5" stroke-linejoin="round"><path d="M0 28h41l-7 11H9Z" fill="#c9dce2"/><path d="M20 1 35 17H5Z" fill="#efd18a"/><path d="M8 19h28v9H8Z" fill="#efdfbd"/><path d="M19 28v-6q4-5 8 0v6" fill="#e7b54f"/></g>
+  <text x="1097" y="407" class="card-copy">Repair boat · open as a team</text>
+ </a>
+</g>
+<g id="card-arrows" fill="none" stroke="#302d28" stroke-width="2" marker-end="url(#arrow)">
+ <path d="M195 365h8"/><path d="M371 365h8"/><path d="M547 365h8"/><path d="M723 365h8"/><path d="M899 365h8"/><path d="M1075 365h8"/>
+</g>
+<text x="640" y="453" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#746c5f">SELECT ANY STAGE TO VIEW DETAILED PLAYER GAMEPLAY</text>
+
+<!-- Ability / teamwork reference -->
+<path d="M30 477 Q121 473 210 476 Q307 478 398 477 Q406 508 402 543 Q400 573 401 600 Q289 606 202 602 Q111 600 29 601 Q23 570 27 541 Q29 506 30 477Z" fill="#fbf8ed" stroke="#302d28" stroke-width="1.6"/>
+<text x="42" y="495" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#435d81">POWER-UPS</text>
+<g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28">
+ <path d="M47 512q14-8 17 4t-11 13q-11-5-6-17Z" fill="#dce9f4" stroke="#302d28" stroke-width="1.2"/><text x="73" y="522"><tspan font-weight="900">WEB</tspan><tspan> · briefly stops an opponent</tspan></text>
+ <path d="M48 536 57 529 66 536 64 548 50 548Z" fill="#d7e9d0" stroke="#302d28" stroke-width="1.2"/><path d="M57 533v10m-4-5h8" stroke="#55794a" stroke-width="1.3"/><text x="73" y="543"><tspan font-weight="900">SHIELD</tspan><tspan> · blocks web and sticky trap</tspan></text>
+ <path d="M48 566q2-10 10-7t8 9q-8 7-17-2Z" fill="#e5d8ee" stroke="#302d28" stroke-width="1.2"/><text x="73" y="568"><tspan font-weight="900">STICKY TRAP</tspan><tspan> · slows an opponent</tspan></text>
+</g>
+
+<path d="M418 477 Q528 473 638 476 Q748 478 851 477 Q859 508 855 543 Q853 573 854 600 Q724 606 635 602 Q521 600 417 601 Q411 570 415 541 Q417 506 418 477Z" fill="#f4e8bd" stroke="#302d28" stroke-width="1.6"/>
+<text x="432" y="495" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#7d6333">TEAMWORK THROUGHOUT</text>
+<g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="700" fill="#302d28">
+ <text x="433" y="517">Share fading map fragments to find the maze route.</text>
+ <text x="433" y="535">Use rope or ladder to rescue a teammate who falls.</text>
+ <text x="433" y="553">Coordinate across sinking stones and repair the boat.</text>
+ <text x="433" y="571">Every teammate must reach the treasure and touch it.</text>
+</g>
+<g transform="translate(790 511)" stroke="#302d28" stroke-width="1.3" fill="none"><circle cx="8" cy="5" r="4" fill="#4c83c3"/><circle cx="27" cy="5" r="4" fill="#cf625e"/><path d="M8 10v17m-6-9h12m13-8v17m-6-9h12M12 18l6 6 8-7"/></g>
+
+<!-- Endings -->
+<path d="M875 477 Q969 473 1060 476 Q1154 478 1250 477 Q1258 508 1254 543 Q1252 573 1253 600 Q1141 606 1054 602 Q956 600 874 601 Q868 570 872 541 Q874 506 875 477Z" fill="#fbf8ed" stroke="#302d28" stroke-width="1.6"/>
+<text x="889" y="495" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#5d574d">C. GAME OUTCOME</text>
+<path d="M899 511h156q8 0 8 8v55q0 8-8 8H899q-8 0-8-8v-55q0-8 8-8Z" fill="#e1f0d7" stroke="#302d28" stroke-width="1.3"/>
+<text x="902" y="529" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#4d7744">TEAM VICTORY</text>
+<text x="902" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="902">All teammates touch treasure</tspan><tspan x="902" dy="11">→ first team to open wins</tspan></text>
+<path d="M1080 511h156q8 0 8 8v55q0 8-8 8h-156q-8 0-8-8v-55q0-8 8-8Z" fill="#f7dddd" stroke="#302d28" stroke-width="1.3"/>
+<text x="1083" y="529" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#965b56">MISSION FAILED</text>
+<text x="1083" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="1083">Sunset arrives before treasure</tspan><tspan x="1083" dy="11">→ match ends without a win</tspan></text>
+<path d="M1166 427 C1161 453 1090 480 1030 505" fill="none" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M1213 159 C1241 255 1258 376 1205 505" fill="none" stroke="#965b56" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="640" y="631" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9" font-weight="800" fill="#746c5f">COOPERATE WITH YOUR TEAM  ·  COMPETE AGAINST THE OTHER TEAM  ·  BEAT THE SUNSET</text>
+<text x="640" y="650" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#8a8172">Flow assumption: the first team whose full lineup opens the treasure wins.</text>
+
+<style>
+ .stage-label{font-size:8.5px;font-weight:900;fill:#5d574d;pointer-events:none}
+ .stage-title{font-size:10.3px;font-weight:900;fill:#302d28;pointer-events:none}
+ .card-copy{font-size:7.9px;font-weight:700;fill:#111;pointer-events:none}
+ .stage-link{cursor:pointer;text-decoration:none}
+ .stage-link .card{stroke:#302d28;stroke-width:1.8;stroke-linejoin:round;transition:stroke-width .15s}
+ .stage-link:hover .card,.stage-link:focus .card{stroke:#435d81;stroke-width:3;filter:url(#soft-shadow)}
+ .stage-link:focus{outline:none}
+ #detail-dialog[hidden]{display:none}
+ .modal-button{cursor:pointer}
+ .modal-button:hover rect{fill:#efe5d0}
+ .modal-button:focus{outline:none}
+ .modal-button:focus rect{stroke:#435d81;stroke-width:3}
+</style>
+
+<!-- Accessible interactive detail dialog; stage cards remain the high-level flow -->
+<g id="detail-dialog" hidden="hidden" aria-modal="true" role="dialog" aria-label="Stage gameplay details">
+ <rect x="0" y="0" width="1280" height="720" fill="#211f1a" fill-opacity=".58" id="modal-backdrop"/>
+ <rect x="140" y="68" width="1000" height="584" rx="22" fill="#fffaf0" stroke="#302d28" stroke-width="2.2"/>
+ <rect x="148" y="76" width="984" height="568" rx="17" fill="none" stroke="#9a7042" stroke-width="1" opacity=".45"/>
+ <path d="M180 178H1100M180 558H1100" fill="none" stroke="#c9bea9" stroke-width="1.2"/>
+ <circle id="modal-number-circle" cx="194" cy="128" r="24" fill="#fff" stroke="#8ea6bd" stroke-width="1.6"/>
+ <text id="modal-number" x="194" y="136" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="900" fill="#302d28">1</text>
+ <text id="modal-title" x="232" y="126" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="21" font-weight="900" fill="#302d28">STAGE DETAILS</text>
+ <text x="232" y="151" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#746c5f">PLAYER GAMEPLAY DETAILS</text>
+ <g id="modal-bullets" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" fill="#302d28"></g>
+ <a href="#" class="modal-button" id="modal-prev" role="button" aria-label="Previous stage"><rect x="190" y="586" width="155" height="40" rx="12" fill="#e2edf8" stroke="#766d5e" stroke-width="1.4"/><text x="267.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="900" fill="#302d28">← PREVIOUS</text></a>
+ <text id="modal-count" x="640" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="900" fill="#746c5f">STAGE 1 OF 7</text>
+ <a href="#" class="modal-button" id="modal-next" role="button" aria-label="Next stage"><rect x="935" y="586" width="155" height="40" rx="12" fill="#e2edf8" stroke="#766d5e" stroke-width="1.4"/><text x="1012.5" y="611" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="13" font-weight="900" fill="#302d28">NEXT →</text></a>
+ <a href="#" class="modal-button" id="modal-close" role="button" aria-label="Close stage details"><circle cx="1090" cy="104" r="17" fill="#f7f1e3" stroke="#766d5e" stroke-width="1.3"/><path d="M1084 98 1096 110M1096 98 1084 110" fill="none" stroke="#302d28" stroke-width="1.8" stroke-linecap="round"/></a>
+</g>
+<script><![CDATA[
+(function(){
+  "use strict";
+  var svg=document.getElementById("sunburst"), dialog=document.getElementById("detail-dialog"), bullets=document.getElementById("modal-bullets"), current=0;
+  var stages=[
+    {title:"STAGE 1 · LAND ON THE ISLAND",color:"#8ea6bd",items:["Two teams land together on the same island and enter the arena.","Team colors distinguish teammates throughout the match.","Both teams can see each other as they compete across the shared world.","The sunset alarm starts: find the treasure before daylight ends."]},
+    {title:"STAGE 2 · FOREST POWERS",color:"#88a481",items:["Explore the forest and collect three usable abilities.","WEB briefly immobilizes an opponent; use it to interrupt a lever or crossing.","SHIELD protects its player from web and sticky-trap effects.","STICKY TRAP slows an opponent with a jelly-like patch.","The abilities remain usable during the bridge and cave maze."]},
+    {title:"STAGE 3 · DISAPPEARING BRIDGE",color:"#bd9972",items:["Reach the gap and search for the lever that reveals the bridge.","Activate the lever; the crossing appears for only a few seconds.","The opposing team can web the lever operator; a shield can block that attack.","Cross quickly and coordinate with teammates while the bridge is visible.","If someone falls, teammates can rescue them with a ladder or rope."]},
+    {title:"STAGE 4 · FRAGMENTED MAP CLUES",color:"#a79ab9",items:["On the far side, each teammate receives broken map clues for the maze.","Study the clues quickly: the map view disappears after a short time.","Communicate and combine the fragments to work out the correct route.","Use the shared route to prepare for the team’s maze entrance."]},
+    {title:"STAGE 5 · TWO-D CAVE MAZE",color:"#b49e5e",items:["Each team enters the cave maze from a different entrance.","The maze is a two-dimensional cave with run, jump and climb movement.","Opponents remain visible; web, shield and sticky trap can be used here.","Navigate the reconstructed map and find the exit together."]},
+    {title:"STAGE 6 · FLOATING STONE CROSSING",color:"#8ba7b1",items:["After the maze, cross the river by jumping from floating stone to stone.","A stone sinks when no player is standing on it; coordinate each jump.","If a player falls, teammates can swim to help and use a rope to pull them up.","Regroup on the far bank before moving on to the boats."]},
+    {title:"STAGE 7 · BOAT AND TREASURE",color:"#bd8c76",items:["The treasure lies beyond the water; two damaged boats are available.","Collect repair materials from the environment and fix a boat together.","Navigate across the water to reach the treasure.","Every teammate must be present and place a hand on the treasure to open it.","The first team to open the treasure wins; if sunset arrives first, the mission fails."]}
+  ];
+  function addText(x,y,str,size,weight){var t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",x);t.setAttribute("y",y);t.setAttribute("font-size",size);t.setAttribute("font-weight",weight);t.textContent=str;return t;}
+  function show(index){current=(index+stages.length)%stages.length;var s=stages[current];document.getElementById("modal-number").textContent=String(current+1);document.getElementById("modal-number-circle").setAttribute("stroke",s.color);document.getElementById("modal-title").textContent=s.title;document.getElementById("modal-count").textContent="STAGE "+(current+1)+" OF "+stages.length;bullets.replaceChildren();s.items.forEach(function(line,i){var y=224+i*52;var row=document.createElementNS("http://www.w3.org/2000/svg","g");var c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("cx","202");c.setAttribute("cy",String(y-5));c.setAttribute("r","13");c.setAttribute("fill","#fff");c.setAttribute("stroke",s.color);c.setAttribute("stroke-width","1.5");row.appendChild(c);var n=addText(202,y-1,String(i+1),12,900);n.setAttribute("text-anchor","middle");row.appendChild(n);var t=addText(232,y,line,13,600);row.appendChild(t);bullets.appendChild(row);});dialog.removeAttribute("hidden");document.getElementById("modal-close").focus();}
+  function close(){dialog.setAttribute("hidden","");}
+  document.querySelectorAll(".stage-link").forEach(function(link){link.addEventListener("click",function(e){e.preventDefault();show(Number(link.getAttribute("data-stage")));});link.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(Number(link.getAttribute("data-stage")));}});});
+  document.getElementById("modal-close").addEventListener("click",function(e){e.preventDefault();close();});
+  document.getElementById("modal-backdrop").addEventListener("click",close);
+  document.getElementById("modal-prev").addEventListener("click",function(e){e.preventDefault();show(current-1);});
+  document.getElementById("modal-next").addEventListener("click",function(e){e.preventDefault();show(current+1);});
+  dialog.addEventListener("keydown",function(e){if(e.key==="Escape")close();if(e.key==="ArrowRight")show(current+1);if(e.key==="ArrowLeft")show(current-1);});
+})();
+]]></script>
+</svg>

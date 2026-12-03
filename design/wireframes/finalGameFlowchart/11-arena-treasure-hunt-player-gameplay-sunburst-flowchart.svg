@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+<title id="title">Arena Treasure Hunt — Player Gameplay Sunburst Flowchart</title>
+<desc id="desc">A clockwise seven-stage player journey for a competitive two-team treasure hunt, including abilities, rescue, maze, boat repair, team unlock, and the sunset failure condition.</desc>
+<defs>
+  <marker id="flowArrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L6.5 4 L1 7" fill="none" stroke="#302d28" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="1.5" dy="2" stdDeviation="1.2" flood-color="#766d5e" flood-opacity=".20"/></filter>
+  <style>
+    .ink { font-family: "DejaVu Sans", Arial, sans-serif; fill: #211f1a; }
+    .card { stroke: #302d28; stroke-width: 1.6; stroke-linejoin: round; filter: url(#softShadow); }
+    .step { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 8.2px; font-weight: 500; fill: #111; }
+    .stepnum { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 7.8px; font-weight: 700; fill: #111; text-anchor: middle; }
+    .stageTitle { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 8.8px; font-weight: 800; fill: #211f1a; }
+  </style>
+</defs>
+<rect width="960" height="720" fill="#f7f1e3"/>
+<path d="M0 0 H960 V55 H0 Z" fill="#efe5d0"/>
+<text class="ink" x="480" y="25" text-anchor="middle" font-size="19" font-weight="800">ARENA TREASURE HUNT</text>
+<text class="ink" x="480" y="42" text-anchor="middle" font-size="8.5" font-weight="700">PLAYER GAMEPLAY FLOW · SUNBURST · CLOCKWISE STAGE JOURNEY</text>
+
+<!-- Sunburst spokes radiate from the shared arena hub to each stage -->
+<g fill="none" stroke="#b9a176" stroke-width="2" stroke-dasharray="4 4" opacity=".8">
+  <path d="M480 281 L480 205"/><path d="M548 320 L675 230"/><path d="M560 360 L675 360"/>
+  <path d="M548 401 L675 500"/><path d="M480 439 L480 545"/><path d="M412 401 L285 500"/><path d="M400 320 L285 230"/>
+</g>
+<!-- Numbered clockwise route between the seven stage cards -->
+<g fill="none" stroke="#302d28" stroke-width="2" stroke-linecap="round" marker-end="url(#flowArrow)">
+  <path d="M615 150 L675 150"/><path d="M812 265 L812 285"/><path d="M812 445 L812 465"/>
+  <path d="M675 585 L615 585"/><path d="M345 625 L285 600"/><path d="M147 460 L147 265"/><path d="M285 150 L345 150"/>
+</g>
+
+<!-- Stage 1: landing and race timer -->
+<g>
+  <rect class="card" x="345" y="45" width="270" height="160" rx="12" fill="#e2edf8"/>
+  <rect x="346.3" y="44" width="270" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="365" cy="67" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="365" y="70">1</text>
+  <text class="stageTitle" x="382" y="71" style="font-size:8.4px">STAGE 1 · ISLAND DROP + SUNSET RACE</text><path d="M358 82 H602" stroke="#8ea6bd" stroke-width="1"/>
+  <circle cx="365" cy="96" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="98.8">1</text><text class="step" x="378" y="99">Two teams land together on the same island.</text>
+  <circle cx="365" cy="109" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="111.8">2</text><text class="step" x="378" y="112">Team colours distinguish teammates.</text>
+  <circle cx="365" cy="122" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="124.8">3</text><text class="step" x="378" y="125">Both teams stay visible throughout the match.</text>
+  <circle cx="365" cy="135" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="137.8">4</text><text class="step" x="378" y="138">Sunset alarm starts when players enter.</text>
+  <circle cx="365" cy="148" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="150.8">5</text><text class="step" x="378" y="151">Find the treasure before the sun sets.</text>
+  <circle cx="365" cy="161" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="163.8">6</text><text class="step" x="378" y="164">Explore the forest and collect three powers.</text>
+</g>
+
+<!-- Stage 2: web, shield and sticky trap -->
+<g>
+  <rect class="card" x="675" y="100" width="275" height="165" rx="12" fill="#e2f0df"/>
+  <rect x="676.3" y="99" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="695" cy="122" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="125">2</text>
+  <text class="stageTitle" x="712" y="126">STAGE 2 · FOREST POWER-UPS</text><path d="M688 137 H937" stroke="#88a481" stroke-width="1"/>
+  <circle cx="695" cy="152" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="154.8">1</text><text class="step" x="708" y="155">Explore the forest; collect web, shield and trap.</text>
+  <circle cx="695" cy="166" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="168.8">2</text><text class="step" x="708" y="169">WEB immobilizes an opponent for a few seconds.</text>
+  <circle cx="695" cy="180" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="182.8">3</text><text class="step" x="708" y="183">SHIELD blocks web and sticky-trap effects.</text>
+  <circle cx="695" cy="194" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="196.8">4</text><text class="step" x="708" y="197">STICKY TRAP slows players like a jelly patch.</text>
+  <circle cx="695" cy="208" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="210.8">5</text><text class="step" x="708" y="211">Use powers to interrupt rivals or protect allies.</text>
+  <circle cx="695" cy="222" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="224.8">6</text><text class="step" x="708" y="225">Powers also work at the bridge and in the maze.</text>
+</g>
+
+<!-- Stage 3: lever and timed bridge -->
+<g>
+  <rect class="card" x="675" y="285" width="275" height="160" rx="12" fill="#f8e5cf"/>
+  <rect x="676.3" y="284" width="275" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="695" cy="307" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="310">3</text>
+  <text class="stageTitle" x="712" y="311">STAGE 3 · DISAPPEARING BRIDGE</text><path d="M688 322 H937" stroke="#bd9972" stroke-width="1"/>
+  <circle cx="695" cy="337" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="339.8">1</text><text class="step" x="708" y="340">Search near the gap for the bridge lever.</text>
+  <circle cx="695" cy="350.3" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="353.1">2</text><text class="step" x="708" y="353.3">Activate it; the bridge appears for seconds.</text>
+  <circle cx="695" cy="363.6" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="366.4">3</text><text class="step" x="708" y="366.6">Team gets ready to cross immediately.</text>
+  <circle cx="695" cy="376.9" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="379.7">4</text><text class="step" x="708" y="379.9">Rivals can web the player holding the lever.</text>
+  <circle cx="695" cy="390.2" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="393">5</text><text class="step" x="708" y="393.2">Shield can protect against web or sticky trap.</text>
+  <circle cx="695" cy="403.5" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="406.3">6</text><text class="step" x="708" y="406.5">Cross fast; rescue anyone who falls with rope or ladder.</text>
+</g>
+
+<!-- Stage 4: short-lived map fragments -->
+<g>
+  <rect class="card" x="675" y="465" width="275" height="165" rx="12" fill="#eee3f7"/>
+  <rect x="676.3" y="464" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="695" cy="487" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="490">4</text>
+  <text class="stageTitle" x="712" y="491">STAGE 4 · FLASH MAP CLUES</text><path d="M688 502 H937" stroke="#a79ab9" stroke-width="1"/>
+  <circle cx="695" cy="519" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="521.8">1</text><text class="step" x="708" y="522">Across the bridge, each player gets a map clue.</text>
+  <circle cx="695" cy="534" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="536.8">2</text><text class="step" x="708" y="537">Each clue shows only part of the maze map.</text>
+  <circle cx="695" cy="549" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="551.8">3</text><text class="step" x="708" y="552">Study it quickly; the map disappears soon.</text>
+  <circle cx="695" cy="564" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="566.8">4</text><text class="step" x="708" y="567">Communicate and share route details.</text>
+  <circle cx="695" cy="579" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="581.8">5</text><text class="step" x="708" y="582">Combine the fragments into one maze path.</text>
+  <circle cx="695" cy="594" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="596.8">6</text><text class="step" x="708" y="597">Remember the route; teams have separate entries.</text>
+</g>
+
+<!-- Stage 5: two-dimensional cave maze -->
+<g>
+  <rect class="card" x="345" y="545" width="270" height="160" rx="12" fill="#f8efc9"/>
+  <rect x="346.3" y="544" width="270" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="365" cy="567" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="365" y="570">5</text>
+  <text class="stageTitle" x="382" y="571" style="font-size:8.4px">STAGE 5 · TWO-D CAVE MAZE</text><path d="M358 582 H602" stroke="#b49e5e" stroke-width="1"/>
+  <circle cx="365" cy="598" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="600.8">1</text><text class="step" x="378" y="601">Enter through your team’s separate entrance.</text>
+  <circle cx="365" cy="611" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="613.8">2</text><text class="step" x="378" y="614">Explore a two-dimensional cave maze.</text>
+  <circle cx="365" cy="624" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="626.8">3</text><text class="step" x="378" y="627">Run, jump and climb past cave obstacles.</text>
+  <circle cx="365" cy="637" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="639.8">4</text><text class="step" x="378" y="640">Follow the route reconstructed from map clues.</text>
+  <circle cx="365" cy="650" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="652.8">5</text><text class="step" x="378" y="653">Opponents are visible; abilities remain usable.</text>
+  <circle cx="365" cy="663" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="665.8">6</text><text class="step" x="378" y="666">Find the exit and regroup with your team.</text>
+</g>
+
+<!-- Stage 6: river stones and recovery -->
+<g>
+  <rect class="card" x="10" y="460" width="275" height="165" rx="12" fill="#e1edf2"/>
+  <rect x="11.3" y="459" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="30" cy="482" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="30" y="485">6</text>
+  <text class="stageTitle" x="47" y="486">STAGE 6 · FLOATING STONE CROSSING</text><path d="M23 497 H272" stroke="#8ba7b1" stroke-width="1"/>
+  <circle cx="30" cy="513" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="515.8">1</text><text class="step" x="43" y="516">Leave the cave; cross the river on floating stones.</text>
+  <circle cx="30" cy="528.5" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="531.3">2</text><text class="step" x="43" y="531.5">A stone stays up while a player stands on it.</text>
+  <circle cx="30" cy="544" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="546.8">3</text><text class="step" x="43" y="547">An empty stone sinks; time your jumps together.</text>
+  <circle cx="30" cy="559.5" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="562.3">4</text><text class="step" x="43" y="562.5">If a player falls, a teammate swims to help.</text>
+  <circle cx="30" cy="575" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="577.8">5</text><text class="step" x="43" y="578">Use a rope to pull the fallen player to safety.</text>
+  <circle cx="30" cy="590.5" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="593.3">6</text><text class="step" x="43" y="593.5">Regroup on the far bank before moving on.</text>
+</g>
+
+<!-- Stage 7: repair boats and unlock together -->
+<g>
+  <rect class="card" x="10" y="100" width="275" height="165" rx="12" fill="#f8e2cf"/>
+  <rect x="11.3" y="99" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
+  <circle cx="30" cy="122" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="30" y="125">7</text>
+  <text class="stageTitle" x="47" y="126">STAGE 7 · BOAT + TREASURE</text><path d="M23 137 H272" stroke="#bd8c76" stroke-width="1"/>
+  <circle cx="30" cy="153" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="155.8">1</text><text class="step" x="43" y="156">The treasure is surrounded by water.</text>
+  <circle cx="30" cy="168.3" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="171.1">2</text><text class="step" x="43" y="171.3">Two damaged boats are available to the teams.</text>
+  <circle cx="30" cy="183.6" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="186.4">3</text><text class="step" x="43" y="186.6">Collect repair materials from the environment.</text>
+  <circle cx="30" cy="198.9" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="201.7">4</text><text class="step" x="43" y="201.9">Fix a boat together, then sail to the treasure.</text>
+  <circle cx="30" cy="214.2" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="217">5</text><text class="step" x="43" y="217.2">Bring every teammate to the treasure.</text>
+  <circle cx="30" cy="229.5" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="232.3">6</text><text class="step" x="43" y="232.5">All teammates place hands on it to open.</text>
+</g>
+
+<!-- Central shared arena hub -->
+<g>
+  <circle cx="480" cy="360" r="79" fill="#fff7d9" stroke="#302d28" stroke-width="2.2"/>
+  <circle cx="480" cy="360" r="74" fill="none" stroke="#9a7042" stroke-width="1" opacity=".65"/>
+  <text class="ink" x="480" y="344" text-anchor="middle" font-size="12.5" font-weight="800">TWO-TEAM ARENA</text>
+  <text class="ink" x="480" y="362" text-anchor="middle" font-size="11.5" font-weight="800">– TREASURE RACE –</text>
+  <text class="ink" x="480" y="380" text-anchor="middle" font-size="8.8" font-weight="600">cooperate · compete · survive</text>
+  <text class="ink" x="480" y="398" text-anchor="middle" font-size="7.7" font-weight="600" fill="#5d574d">Shared island · visible opponents</text>
+</g>
+<text class="ink" x="480" y="705" text-anchor="middle" font-size="7.6" font-weight="600"><tspan fill="#47734a" font-weight="800">TEAM VICTORY</tspan><tspan dx="4" fill="#47734a">·</tspan><tspan dx="4">Full team opens treasure; first team wins</tspan><tspan dx="8" fill="#5d574d">|</tspan><tspan dx="8" fill="#a64e48" font-weight="800">MISSION FAILURE</tspan><tspan dx="4" fill="#a64e48">·</tspan><tspan dx="4">Sunset arrives before treasure opens</tspan></text>
+</svg>
