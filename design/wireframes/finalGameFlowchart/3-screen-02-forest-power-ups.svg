@@ -1,0 +1,284 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="360" viewBox="0 0 640 360">
+<title>Stage 2 - Forest Power-Ups</title>
+
+<defs>
+ <linearGradient id="gOcean" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a8fd6"/><stop offset="1" stop-color="#1f5f9f"/></linearGradient>
+ <radialGradient id="gShallow" cx=".5" cy=".5" r=".6"><stop offset=".7" stop-color="#7fd0e8"/><stop offset="1" stop-color="#4aa6d8"/></radialGradient>
+ <linearGradient id="gSand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4e2a8"/><stop offset="1" stop-color="#e2c383"/></linearGradient>
+ <radialGradient id="gGrass" cx=".5" cy=".45" r=".65"><stop offset="0" stop-color="#7cc45c"/><stop offset="1" stop-color="#4f9c43"/></radialGradient>
+ <linearGradient id="gHud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3228"/><stop offset="1" stop-color="#1e1a15"/></linearGradient>
+ <linearGradient id="gTimer" gradientUnits="userSpaceOnUse" x1="64" y1="0" x2="254" y2="0"><stop offset="0" stop-color="#ffe45c"/><stop offset=".55" stop-color="#ff9a2e"/><stop offset="1" stop-color="#e0483b"/></linearGradient>
+ <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe45c"/><stop offset="1" stop-color="#f0a21c"/></linearGradient>
+ <linearGradient id="gGold2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff07a"/><stop offset="1" stop-color="#f0a21c"/></linearGradient>
+ <linearGradient id="gChest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b07a3a"/><stop offset="1" stop-color="#6e4520"/></linearGradient>
+ <radialGradient id="gRay" gradientUnits="userSpaceOnUse" cx="650" cy="-10" r="620"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".28"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="gVig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#1a0f2a" stop-opacity="0"/><stop offset="1" stop-color="#1a0f2a" stop-opacity=".45"/></radialGradient>
+ <radialGradient id="gGlow"><stop offset="0" stop-color="#fff6c0" stop-opacity=".95"/><stop offset=".5" stop-color="#ffd84a" stop-opacity=".45"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="gShieldB" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#bfe3ff" stop-opacity=".15"/><stop offset=".8" stop-color="#5aa8ff" stop-opacity=".35"/><stop offset="1" stop-color="#9fd0ff" stop-opacity=".8"/></radialGradient>
+ <radialGradient id="gJelly" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#c8ff9a"/><stop offset="1" stop-color="#43b02c"/></radialGradient>
+ <linearGradient id="gTrunk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a32"/><stop offset="1" stop-color="#5e3b1e"/></linearGradient>
+ <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a9bff"/><stop offset="1" stop-color="#2a5fc0"/></linearGradient>
+ <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b5a"/><stop offset="1" stop-color="#c0332a"/></linearGradient>
+ <pattern id="pGrass" width="48" height="48" patternUnits="userSpaceOnUse">
+  <g fill="#3f8a3a" opacity=".55"><path d="M6,14 l2,-6 l2,6z"/><path d="M30,8 l2,-5 l2,5z"/><path d="M18,38 l2,-6 l2,6z"/><path d="M40,30 l2,-5 l2,5z"/></g>
+  <g fill="#9bdc7a" opacity=".5"><circle cx="24" cy="20" r="1.4"/><circle cx="8" cy="40" r="1.2"/><circle cx="42" cy="44" r="1.2"/></g>
+ </pattern>
+ <pattern id="pSand" width="32" height="32" patternUnits="userSpaceOnUse"><g fill="#c9a866" opacity=".55"><circle cx="6" cy="8" r="1.2"/><circle cx="22" cy="20" r="1.4"/><circle cx="12" cy="26" r="1"/></g><g fill="#fff6d8" opacity=".6"><circle cx="26" cy="6" r="1"/><circle cx="4" cy="22" r="1"/></g></pattern>
+
+ <!-- ===== reusable sprites (origin = ground contact point) ===== -->
+ <g id="tree"><ellipse cx="2" cy="0" rx="17" ry="5.5" fill="#103018" opacity=".3"/><rect x="-3.5" y="-13" width="7" height="13" fill="url(#gTrunk)"/>
+  <circle cx="0" cy="-26" r="17" fill="#2a7a3a" stroke="#1a4a28" stroke-width="1.2"/><circle cx="8" cy="-20" r="10" fill="#236a33"/><circle cx="-5" cy="-30" r="11" fill="#3b9a49"/><circle cx="-8" cy="-34" r="5.5" fill="#6cc468"/></g>
+ <g id="pine"><ellipse cx="2" cy="0" rx="13" ry="4.5" fill="#103018" opacity=".3"/><rect x="-2.5" y="-9" width="5" height="9" fill="url(#gTrunk)"/>
+  <path d="M0,-52 L13,-30 L-13,-30Z" fill="#2f8a47" stroke="#1a4a28" stroke-width="1"/><path d="M0,-40 L16,-16 L-16,-16Z" fill="#287a3e" stroke="#1a4a28" stroke-width="1"/><path d="M0,-30 L18,-6 L-18,-6Z" fill="#226a35" stroke="#1a4a28" stroke-width="1"/><path d="M0,-52 L-13,-30 L-4,-33Z" fill="#5ac26a" opacity=".6"/></g>
+ <g id="bush"><ellipse cx="1" cy="0" rx="12" ry="4" fill="#103018" opacity=".28"/><circle cx="-5" cy="-6" r="7" fill="#3b9a49" stroke="#1a4a28" stroke-width="1"/><circle cx="5" cy="-6" r="7" fill="#348a42" stroke="#1a4a28" stroke-width="1"/><circle cx="0" cy="-10" r="7" fill="#4cb25a" stroke="#1a4a28" stroke-width="1"/><circle cx="-2" cy="-12" r="2.5" fill="#8ee08a"/></g>
+ <g id="rock"><ellipse cx="1" cy="0" rx="12" ry="4" fill="#000" opacity=".25"/><path d="M-11,0 L-8,-9 L0,-13 L9,-9 L12,0Z" fill="#a8a8a0" stroke="#5a5a54" stroke-width="1"/><path d="M-8,-9 L0,-13 L3,-5 L-5,-3Z" fill="#cfcfc6"/></g>
+ <g id="mush"><ellipse cx="0" cy="0" rx="5" ry="1.8" fill="#000" opacity=".25"/><rect x="-1.5" y="-5" width="3" height="5" fill="#f3e6cc"/><path d="M-6,-5 Q0,-13 6,-5Z" fill="#e0483b" stroke="#8a2018" stroke-width=".8"/><circle cx="-2" cy="-8" r="1" fill="#fff"/><circle cx="2" cy="-7" r=".9" fill="#fff"/></g>
+ <g id="flower"><rect x="-.5" y="-5" width="1" height="5" fill="#3f8a3a"/><circle cx="0" cy="-6" r="2.6" fill="currentColor"/><circle cx="0" cy="-6" r="1" fill="#ffe27a"/></g>
+ <g id="shell"><path d="M-3,0 Q0,-6 3,0Z" fill="#ffb7c5" stroke="#d98a9c" stroke-width=".6"/></g>
+ <g id="log"><ellipse cx="0" cy="1" rx="16" ry="3" fill="#000" opacity=".22"/><rect x="-15" y="-8" width="30" height="9" rx="4" fill="#8a5a32" stroke="#4a2c14" stroke-width="1"/><ellipse cx="-15" cy="-3.5" rx="2.5" ry="4.5" fill="#c9965a" stroke="#4a2c14" stroke-width="1"/></g>
+
+ <!-- players: team skin via fill refs -->
+ <g id="pB"><ellipse cx="0" cy="0" rx="9" ry="3.5" fill="#000" opacity=".28"/><rect x="-5" y="-6" width="4" height="6" rx="1.5" fill="#1f3f80"/><rect x="1" y="-6" width="4" height="6" rx="1.5" fill="#1f3f80"/>
+  <rect x="-7.5" y="-19" width="15" height="14" rx="4" fill="url(#gBlue)" stroke="#173670" stroke-width="1.2"/><rect x="-7.5" y="-12" width="15" height="2.5" fill="#173670" opacity=".5"/><circle cx="-8.5" cy="-12" r="2.6" fill="#f2c9a0"/><circle cx="8.5" cy="-12" r="2.6" fill="#f2c9a0"/>
+  <circle cx="0" cy="-25" r="7.5" fill="#f6d2aa" stroke="#8a5a36" stroke-width="1"/><path d="M-8,-26 Q0,-37 8,-26 L8,-27 Q0,-32 -8,-27Z" fill="#2a5fc0" stroke="#173670" stroke-width="1"/><path d="M-8,-27 Q0,-38 8,-27Z" fill="#3b7de0" stroke="#173670" stroke-width="1"/><circle cx="-2.6" cy="-24" r="1" fill="#222"/><circle cx="2.6" cy="-24" r="1" fill="#222"/></g>
+ <g id="pR"><ellipse cx="0" cy="0" rx="9" ry="3.5" fill="#000" opacity=".28"/><rect x="-5" y="-6" width="4" height="6" rx="1.5" fill="#80261f"/><rect x="1" y="-6" width="4" height="6" rx="1.5" fill="#80261f"/>
+  <rect x="-7.5" y="-19" width="15" height="14" rx="4" fill="url(#gRed)" stroke="#70201a" stroke-width="1.2"/><rect x="-7.5" y="-12" width="15" height="2.5" fill="#70201a" opacity=".5"/><circle cx="-8.5" cy="-12" r="2.6" fill="#e9b88a"/><circle cx="8.5" cy="-12" r="2.6" fill="#e9b88a"/>
+  <circle cx="0" cy="-25" r="7.5" fill="#efc095" stroke="#8a5a36" stroke-width="1"/><path d="M-8,-26 Q0,-37 8,-26 L8,-27 Q0,-32 -8,-27Z" fill="#c0332a" stroke="#70201a" stroke-width="1"/><path d="M-8,-27 Q0,-38 8,-27Z" fill="#e0483b" stroke="#70201a" stroke-width="1"/><circle cx="-2.6" cy="-24" r="1" fill="#222"/><circle cx="2.6" cy="-24" r="1" fill="#222"/></g>
+
+ <!-- power icons (centred on 0,0) ; web inherits stroke from <use> -->
+ <g id="iWeb" fill="none" stroke-linecap="round"><path d="M-9,0H9M0,-9V9M-6.4,-6.4L6.4,6.4M6.4,-6.4L-6.4,6.4"/><path d="M0,-3.5L3.5,0L0,3.5L-3.5,0Z"/><path d="M0,-6.5L6.5,0L0,6.5L-6.5,0Z"/><path d="M0,-9.5L9.5,0L0,9.5L-9.5,0Z"/></g>
+ <g id="iShield"><path d="M0,-10 L9,-7 V1 Q9,8 0,11 Q-9,8 -9,1 V-7Z" fill="#3f8ef0" stroke="#173f80" stroke-width="1.4"/><path d="M0,-8 L7,-5.6 V1 Q7,6.5 0,9Z" fill="#7cb8ff"/><path d="M0,-8 L-7,-5.6 V1 Q-7,6.5 0,9Z" fill="#2f74d0"/></g>
+ <g id="iJelly"><path d="M-10,3 Q-12,-5 -4,-6 Q0,-12 6,-6 Q13,-4 10,3 Q6,8 -2,7 Q-8,8 -10,3Z" fill="url(#gJelly)" stroke="#2a7a1c" stroke-width="1.3"/><ellipse cx="-3" cy="-3" rx="3.5" ry="2" fill="#f0ffe0" opacity=".85"/><circle cx="5" cy="1" r="1.3" fill="#e8ffd0" opacity=".8"/></g>
+ <g id="rays"><g fill="#fff3a8"><path d="M0,0 L-3,-22 L3,-22Z"/><path d="M0,0 L-3,22 L3,22Z" /><path d="M0,0 L-22,-3 L-22,3Z"/><path d="M0,0 L22,-3 L22,3Z"/><path d="M0,0 L-13,-17 L-8,-19Z"/><path d="M0,0 L13,-17 L8,-19Z"/><path d="M0,0 L-13,17 L-8,19Z"/><path d="M0,0 L13,17 L8,19Z"/><path d="M0,0 L-17,-13 L-19,-8Z"/><path d="M0,0 L17,-13 L19,-8Z"/><path d="M0,0 L-17,13 L-19,8Z"/><path d="M0,0 L17,13 L19,8Z"/></g></g>
+ <g id="chest"><ellipse cx="0" cy="2" rx="46" ry="9" fill="#000" opacity=".3"/> <rect x="-34" y="-30" width="68" height="30" rx="4" fill="url(#gChest)" stroke="#3a2410" stroke-width="2"/> <path d="M-34,-30 Q-34,-62 0,-62 Q34,-62 34,-30Z" fill="#a8702f" stroke="#3a2410" stroke-width="2"/><path d="M-34,-30 Q-34,-62 0,-62 Q-20,-52 -20,-30Z" fill="#d49a55" opacity=".5"/> <rect x="-34" y="-34" width="68" height="7" fill="url(#gGold2)" stroke="#8a5a10" stroke-width="1.5"/><rect x="-24" y="-62" width="7" height="62" fill="url(#gGold2)" stroke="#8a5a10" stroke-width="1.2"/><rect x="17" y="-62" width="7" height="62" fill="url(#gGold2)" stroke="#8a5a10" stroke-width="1.2"/> <circle cx="-40" cy="-3" r="4.5" fill="url(#gGold2)" stroke="#8a5a10"/><circle cx="-34" cy="2" r="4.5" fill="url(#gGold2)" stroke="#8a5a10"/><circle cx="41" cy="-1" r="4.5" fill="url(#gGold2)" stroke="#8a5a10"/></g>
+ <g id="bell"><path d="M-4,3 Q-4,-5 0,-5 Q4,-5 4,3Z" fill="#fff"/><rect x="-5" y="3" width="10" height="1.6" rx=".8" fill="#fff"/><circle cx="0" cy="6.5" r="1.4" fill="#fff"/></g>
+</defs>
+<rect width="640" height="360" fill="url(#gGrass)"/><rect width="640" height="360" fill="url(#pGrass)"/>
+<ellipse cx="168" cy="254" rx="56" ry="23" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="490" cy="150" rx="60" ry="30" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="187" cy="298" rx="63" ry="21" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="3" cy="47" rx="53" ry="27" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="70" cy="114" rx="44" ry="21" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="43" cy="263" rx="56" ry="28" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="34" cy="208" rx="64" ry="29" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="118" cy="228" rx="31" ry="18" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="90" cy="103" rx="31" ry="28" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="164" cy="322" rx="51" ry="26" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="496" cy="117" rx="41" ry="15" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="481" cy="160" rx="34" ry="20" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="213" cy="76" rx="37" ry="29" fill="#2f7a38" opacity=".18"/>
+<ellipse cx="572" cy="238" rx="42" ry="24" fill="#2f7a38" opacity=".18"/>
+<path d="M-20.0,282.0 C-3.3,281.0 48.3,283.7 80.0,276.0 C111.7,268.3 139.7,246.3 170.0,236.0 C200.3,225.7 233.0,222.7 262.0,214.0 C291.0,205.3 317.0,195.3 344.0,184.0 C371.0,172.7 394.7,154.0 424.0,146.0 C453.3,138.0 480.7,137.7 520.0,136.0 C559.3,134.3 636.7,136.0 660.0,136.0" fill="none" stroke="#6e5230" stroke-width="46" stroke-linecap="round" opacity=".55"/><path d="M-20.0,282.0 C-3.3,281.0 48.3,283.7 80.0,276.0 C111.7,268.3 139.7,246.3 170.0,236.0 C200.3,225.7 233.0,222.7 262.0,214.0 C291.0,205.3 317.0,195.3 344.0,184.0 C371.0,172.7 394.7,154.0 424.0,146.0 C453.3,138.0 480.7,137.7 520.0,136.0 C559.3,134.3 636.7,136.0 660.0,136.0" fill="none" stroke="#9c7a48" stroke-width="42" stroke-linecap="round"/><path d="M-20.0,282.0 C-3.3,281.0 48.3,283.7 80.0,276.0 C111.7,268.3 139.7,246.3 170.0,236.0 C200.3,225.7 233.0,222.7 262.0,214.0 C291.0,205.3 317.0,195.3 344.0,184.0 C371.0,172.7 394.7,154.0 424.0,146.0 C453.3,138.0 480.7,137.7 520.0,136.0 C559.3,134.3 636.7,136.0 660.0,136.0" fill="none" stroke="#cda86c" stroke-width="36" stroke-linecap="round"/><path d="M-20.0,282.0 C-3.3,281.0 48.3,283.7 80.0,276.0 C111.7,268.3 139.7,246.3 170.0,236.0 C200.3,225.7 233.0,222.7 262.0,214.0 C291.0,205.3 317.0,195.3 344.0,184.0 C371.0,172.7 394.7,154.0 424.0,146.0 C453.3,138.0 480.7,137.7 520.0,136.0 C559.3,134.3 636.7,136.0 660.0,136.0" fill="none" stroke="#dcc08a" stroke-width="16" stroke-linecap="round" stroke-dasharray="3 12" opacity=".8"/>
+<ellipse cx="116" cy="265" rx="2.0" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="350" cy="178" rx="2.2" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="198" cy="218" rx="2.6" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="370" cy="155" rx="2.4" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="393" cy="157" rx="2.3" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="472" cy="141" rx="2.4" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="258" cy="216" rx="2.0" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="64" cy="286" rx="1.8" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="329" cy="192" rx="2.5" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="532" cy="134" rx="3.0" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="631" cy="143" rx="2.2" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="302" cy="211" rx="1.9" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="419" cy="151" rx="2.7" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="361" cy="166" rx="2.8" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="515" cy="134" rx="1.8" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="42" cy="284" rx="1.7" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="119" cy="263" rx="1.9" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="512" cy="141" rx="1.5" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="174" cy="236" rx="1.7" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="295" cy="203" rx="2.4" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="367" cy="171" rx="1.9" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="666" cy="134" rx="1.7" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="584" cy="137" rx="2.5" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="447" cy="144" rx="2.6" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="90" cy="261" rx="1.6" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="-1" cy="287" rx="1.6" ry="1.6" fill="#8a6a3a" opacity=".8"/>
+<ellipse cx="141" cy="194" rx="18" ry="12" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="571" cy="216" rx="26" ry="15" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="244" cy="135" rx="19" ry="10" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="406" cy="153" rx="31" ry="8" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="536" cy="79" rx="14" ry="14" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="495" cy="82" rx="26" ry="10" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="258" cy="179" rx="24" ry="8" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="270" cy="249" rx="18" ry="12" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="322" cy="307" rx="31" ry="15" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="606" cy="100" rx="31" ry="8" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="540" cy="215" rx="30" ry="12" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="318" cy="147" rx="16" ry="13" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="226" cy="231" rx="16" ry="13" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="450" cy="105" rx="16" ry="9" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="478" cy="308" rx="14" ry="15" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="502" cy="249" rx="26" ry="9" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="250" cy="62" rx="15" ry="14" fill="#fff6b8" opacity=".13"/>
+<ellipse cx="63" cy="176" rx="22" ry="14" fill="#fff6b8" opacity=".13"/>
+<g transform="translate(262,220)"><ellipse cx="2" cy="6" rx="34" ry="11" fill="#000" opacity=".2"/><path d="M-34,2 Q-36,-10 -18,-11 Q-8,-20 8,-12 Q30,-12 34,0 Q32,12 12,13 Q-6,18 -24,12 Q-34,10 -34,2Z" fill="url(#gJelly)" stroke="#2a7a1c" stroke-width="1.6"/><ellipse cx="-12" cy="-5" rx="9" ry="3.5" fill="#f0ffe0" opacity=".8"/><circle cx="18" cy="2" r="2.4" fill="#f0ffe0" opacity=".8"/><circle cx="-24" cy="6" r="1.6" fill="#f0ffe0" opacity=".8"/></g>
+<line x1="480" y1="128" x2="552" y2="124" stroke="#fff" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/><circle cx="498" cy="128" r="4" fill="#fff" opacity=".9"/>
+<use xlink:href="#tree" x="218" y="54"/>
+<use xlink:href="#tree" x="414" y="55"/>
+<use xlink:href="#pine" x="585" y="55"/>
+<use xlink:href="#tree" x="443" y="55"/>
+<use xlink:href="#tree" x="93" y="55"/>
+<use xlink:href="#pine" x="158" y="56"/>
+<use xlink:href="#tree" x="625" y="57"/>
+<use xlink:href="#tree" x="503" y="57"/>
+<use xlink:href="#tree" x="530" y="58"/>
+<use xlink:href="#tree" x="9" y="58"/>
+<use xlink:href="#flower" x="580" y="58" style="color:#ffe27a"/>
+<use xlink:href="#flower" x="506" y="58" style="color:#ffe27a"/>
+<use xlink:href="#pine" x="559" y="59"/>
+<use xlink:href="#tree" x="61" y="59"/>
+<use xlink:href="#tree" x="34" y="62"/>
+<use xlink:href="#tree" x="257" y="63"/>
+<use xlink:href="#mush" x="481" y="63"/>
+<use xlink:href="#tree" x="378" y="63"/>
+<use xlink:href="#mush" x="538" y="65"/>
+<use xlink:href="#tree" x="281" y="67"/>
+<use xlink:href="#rock" x="80" y="68"/>
+<use xlink:href="#flower" x="242" y="73" style="color:#fff"/>
+<use xlink:href="#tree" x="178" y="74"/>
+<use xlink:href="#tree" x="126" y="76"/>
+<use xlink:href="#tree" x="455" y="78"/>
+<use xlink:href="#tree" x="516" y="79"/>
+<use xlink:href="#pine" x="483" y="80"/>
+<use xlink:href="#tree" x="396" y="81"/>
+<use xlink:href="#tree" x="98" y="83"/>
+<use xlink:href="#flower" x="386" y="84" style="color:#ffe27a"/>
+<use xlink:href="#tree" x="73" y="85"/>
+<use xlink:href="#tree" x="218" y="85"/>
+<use xlink:href="#tree" x="425" y="85"/>
+<use xlink:href="#mush" x="202" y="87"/>
+<use xlink:href="#tree" x="266" y="88"/>
+<use xlink:href="#bush" x="442" y="89"/>
+<use xlink:href="#tree" x="156" y="89"/>
+<use xlink:href="#bush" x="256" y="91"/>
+<use xlink:href="#flower" x="137" y="92" style="color:#fff"/>
+<use xlink:href="#flower" x="155" y="93" style="color:#fff"/>
+<use xlink:href="#pine" x="536" y="95"/>
+<use xlink:href="#tree" x="14" y="96"/>
+<use xlink:href="#mush" x="66" y="96"/>
+<use xlink:href="#tree" x="38" y="104"/>
+<use xlink:href="#tree" x="109" y="108"/>
+<g><rect x="598" y="86" width="4" height="28" fill="#5e3b1e"/><rect x="560" y="68" width="76" height="20" rx="3" fill="#c98f4a" stroke="#5e3b1e" stroke-width="1.5"/><text x="596" y="82" font-size="9.5" fill="#3a2410" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >BRIDGE ▶</text></g>
+<use xlink:href="#mush" x="377" y="121"/>
+<use xlink:href="#tree" x="209" y="122"/>
+<use xlink:href="#pine" x="22" y="124"/>
+<use xlink:href="#bush" x="32" y="125"/>
+<use xlink:href="#flower" x="292" y="125" style="color:#ffe27a"/>
+<use xlink:href="#pine" x="380" y="126"/>
+<use xlink:href="#tree" x="279" y="130"/>
+<use xlink:href="#tree" x="58" y="135"/>
+<use xlink:href="#pR" x="570" y="138"/><g><rect x="553.0" y="87" width="34.0" height="13" rx="6.5" fill="url(#gRed)" stroke="#fff" stroke-width="1.2"/><text x="570" y="96.5" font-size="8" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >Dev</text></g><g transform="translate(570,124) scale(1.9)" opacity=".85"><use xlink:href="#iWeb" stroke="#fff" stroke-width="1.1"/></g>
+<use xlink:href="#pB" x="468" y="142"/><g><rect x="447.0" y="91" width="42.0" height="13" rx="6.5" fill="url(#gBlue)" stroke="#fff" stroke-width="1.2"/><text x="468" y="100.5" font-size="8" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >Meera</text></g>
+<use xlink:href="#flower" x="34" y="153" style="color:#ff9ec4"/>
+<use xlink:href="#pine" x="24" y="155"/>
+<use xlink:href="#tree" x="243" y="159"/>
+<use xlink:href="#tree" x="47" y="163"/>
+<use xlink:href="#tree" x="619" y="168"/>
+<use xlink:href="#tree" x="198" y="170"/>
+<use xlink:href="#pine" x="507" y="173"/>
+<circle cx="352" cy="162" r="27" fill="url(#gShieldB)" stroke="#d6ecff" stroke-width="2"/><path d="M335,150 A22,22 0 0 1 349,139" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".9"/><use xlink:href="#pB" x="352" y="176"/><g><rect x="333.8" y="125" width="36.4" height="13" rx="6.5" fill="url(#gBlue)" stroke="#fff" stroke-width="1.2"/><text x="352" y="134.5" font-size="8" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >Ravi</text></g>
+<use xlink:href="#rock" x="521" y="176"/>
+<use xlink:href="#rock" x="551" y="179"/>
+<use xlink:href="#pB" x="112" y="180"/><g><rect x="93.8" y="129" width="36.4" height="13" rx="6.5" fill="url(#gBlue)" stroke="#fff" stroke-width="1.2"/><text x="112" y="138.5" font-size="8" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >Asha</text></g>
+<use xlink:href="#mush" x="612" y="185"/>
+<use xlink:href="#mush" x="523" y="186"/>
+<use xlink:href="#tree" x="30" y="192"/>
+<use xlink:href="#mush" x="473" y="192"/>
+<use xlink:href="#mush" x="148" y="194"/>
+<use xlink:href="#pine" x="400" y="196"/>
+<use xlink:href="#tree" x="626" y="200"/>
+<use xlink:href="#pR" x="262" y="208"/><g><rect x="241.0" y="157" width="42.0" height="13" rx="6.5" fill="url(#gRed)" stroke="#fff" stroke-width="1.2"/><text x="262" y="166.5" font-size="8" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >Kiran</text></g>
+<use xlink:href="#tree" x="55" y="209"/>
+<use xlink:href="#pine" x="565" y="210"/>
+<use xlink:href="#tree" x="522" y="211"/>
+<use xlink:href="#pine" x="464" y="216"/>
+<use xlink:href="#tree" x="18" y="220"/>
+<use xlink:href="#tree" x="609" y="222"/>
+<use xlink:href="#rock" x="445" y="227"/>
+<use xlink:href="#mush" x="34" y="232"/>
+<use xlink:href="#bush" x="613" y="242"/>
+<use xlink:href="#tree" x="591" y="243"/>
+<use xlink:href="#tree" x="16" y="244"/>
+<use xlink:href="#tree" x="318" y="245"/>
+<use xlink:href="#tree" x="44" y="247"/>
+<use xlink:href="#pine" x="622" y="252"/>
+<use xlink:href="#tree" x="440" y="253"/>
+<use xlink:href="#bush" x="606" y="257"/>
+<use xlink:href="#pine" x="399" y="257"/>
+<use xlink:href="#tree" x="601" y="277"/>
+<use xlink:href="#tree" x="193" y="277"/>
+<use xlink:href="#flower" x="152" y="277" style="color:#ffe27a"/>
+<use xlink:href="#pR" x="540" y="278"/><g><rect x="521.8" y="227" width="36.4" height="13" rx="6.5" fill="url(#gRed)" stroke="#fff" stroke-width="1.2"/><text x="540" y="236.5" font-size="8" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >Zoya</text></g>
+<use xlink:href="#tree" x="628" y="279"/>
+<use xlink:href="#bush" x="244" y="283"/>
+<use xlink:href="#mush" x="593" y="284"/>
+<use xlink:href="#tree" x="456" y="293"/>
+<use xlink:href="#tree" x="291" y="294"/>
+<use xlink:href="#flower" x="152" y="295" style="color:#fff"/>
+<use xlink:href="#log" x="40" y="214"/>
+<use xlink:href="#tree" x="135" y="296"/>
+<use xlink:href="#tree" x="383" y="297"/>
+<use xlink:href="#tree" x="341" y="297"/>
+<use xlink:href="#pine" x="160" y="298"/>
+<use xlink:href="#tree" x="207" y="299"/>
+<use xlink:href="#tree" x="610" y="300"/>
+<use xlink:href="#pine" x="251" y="306"/>
+<use xlink:href="#pine" x="76" y="310"/>
+<use xlink:href="#tree" x="16" y="312"/>
+<use xlink:href="#tree" x="632" y="312"/>
+<use xlink:href="#tree" x="100" y="315"/>
+<use xlink:href="#pine" x="427" y="316"/>
+<use xlink:href="#tree" x="223" y="317"/>
+<use xlink:href="#tree" x="47" y="317"/>
+<use xlink:href="#mush" x="199" y="317"/>
+<use xlink:href="#mush" x="528" y="317"/>
+<use xlink:href="#tree" x="285" y="317"/>
+<use xlink:href="#pine" x="399" y="319"/>
+<use xlink:href="#tree" x="453" y="320"/>
+<use xlink:href="#tree" x="584" y="320"/>
+<use xlink:href="#tree" x="169" y="320"/>
+<use xlink:href="#tree" x="365" y="320"/>
+<use xlink:href="#tree" x="327" y="321"/>
+<use xlink:href="#pine" x="137" y="321"/>
+<circle cx="150" cy="150" r="36" fill="url(#gGlow)"/><g transform="translate(150,150) scale(1.5)" opacity=".7"><use xlink:href="#rays"/></g><ellipse cx="150" cy="166" rx="17" ry="6" fill="#000" opacity=".3"/><ellipse cx="150" cy="162" rx="17" ry="6" fill="#8a8a84" stroke="#4a4a44"/><ellipse cx="150" cy="160" rx="15" ry="4.5" fill="#bcbcb4"/><rect x="136" y="134" width="28" height="28" rx="7" fill="#33302a" stroke="#ffd84a" stroke-width="2"/><g transform="translate(150,148) scale(1.15)"><use xlink:href="#iWeb" stroke="#fff" stroke-width="1.2"/></g><g><rect x="136.6" y="172" width="26.9" height="13.5" rx="6.75" fill="#555" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><text x="150" y="180.5" font-size="7.5" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >WEB</text></g>
+<circle cx="330" cy="88" r="36" fill="url(#gGlow)"/><g transform="translate(330,88) scale(1.5)" opacity=".7"><use xlink:href="#rays"/></g><ellipse cx="330" cy="104" rx="17" ry="6" fill="#000" opacity=".3"/><ellipse cx="330" cy="100" rx="17" ry="6" fill="#8a8a84" stroke="#4a4a44"/><ellipse cx="330" cy="98" rx="15" ry="4.5" fill="#bcbcb4"/><rect x="316" y="72" width="28" height="28" rx="7" fill="#33302a" stroke="#ffd84a" stroke-width="2"/><g transform="translate(330,86) scale(1.15)"><use xlink:href="#iShield"/></g><g><rect x="309.1" y="110" width="41.7" height="13.5" rx="6.75" fill="#2f6fc0" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><text x="330" y="118.5" font-size="7.5" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >SHIELD</text></g>
+<circle cx="498" cy="258" r="36" fill="url(#gGlow)"/><g transform="translate(498,258) scale(1.5)" opacity=".7"><use xlink:href="#rays"/></g><ellipse cx="498" cy="274" rx="17" ry="6" fill="#000" opacity=".3"/><ellipse cx="498" cy="270" rx="17" ry="6" fill="#8a8a84" stroke="#4a4a44"/><ellipse cx="498" cy="268" rx="15" ry="4.5" fill="#bcbcb4"/><rect x="484" y="242" width="28" height="28" rx="7" fill="#33302a" stroke="#ffd84a" stroke-width="2"/><g transform="translate(498,256) scale(1.15)"><use xlink:href="#iJelly"/></g><g><rect x="464.8" y="280" width="66.5" height="13.5" rx="6.75" fill="#3f9a2a" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><text x="498" y="288.5" font-size="7.5" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >STICKY TRAP</text></g>
+<g><rect x="130.0" y="108" width="40.0" height="14.5" rx="7.25" fill="#ffd84a" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><text x="150" y="117.5" font-size="8.5" fill="#3a2a00" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >+ WEB</text></g>
+<g><rect x="326.2" y="184" width="51.6" height="13.5" rx="6.75" fill="#2f6fc0" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><text x="352" y="192.5" font-size="7.5" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >SHIELDED</text></g>
+<g><rect x="241.2" y="220" width="41.7" height="13.5" rx="6.75" fill="#3f9a2a" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><text x="262" y="228.5" font-size="7.5" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >SLOWED</text></g>
+<g><rect x="541.7" y="146" width="56.6" height="13.5" rx="6.75" fill="#555" stroke="#fff" stroke-opacity=".7" stroke-width="1"/><text x="570" y="154.5" font-size="7.5" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >WEBBED 3s</text></g>
+<ellipse cx="272" cy="154" rx="70" ry="20" fill="#0d1b3a" opacity=".07"/><ellipse cx="169" cy="109" rx="62" ry="14" fill="#0d1b3a" opacity=".07"/><ellipse cx="127" cy="95" rx="47" ry="22" fill="#0d1b3a" opacity=".07"/>
+<g fill="url(#gRay)"><polygon points="650,-10 584,747 518,738"/><polygon points="650,-10 441,721 378,700"/><polygon points="650,-10 305,667 247,635"/><polygon points="650,-10 182,589 132,546"/><polygon points="650,-10 76,489 35,437"/><polygon points="650,-10 -8,370 -39,311"/><polygon points="650,-10 -69,237 -87,174"/><polygon points="650,-10 -103,96 -109,30"/><polygon points="650,-10 -109,-50 -103,-116"/><polygon points="650,-10 -87,-194 -69,-257"/></g>
+<rect width="640" height="360" fill="url(#gVig)"/>
+<g><rect x="548" y="262" width="84" height="56" rx="8" fill="#1d4f7a" stroke="#fff" stroke-width="1.5" opacity=".96"/><ellipse cx="590" cy="291" rx="33" ry="19" fill="#f0dca0"/><ellipse cx="590" cy="290" rx="27" ry="14" fill="#6bb35a"/><path d="M20,40 Q34,32 52,26 L66,26" fill="none" stroke="#c9a46a" stroke-width="2.5"/><text x="60" y="22" font-size="6" fill="#fff" font-family="DejaVu Sans" font-weight="700">▶</text><circle cx="578" cy="296" r="2.6" fill="#3b7de0" stroke="#fff" stroke-width=".8"/><circle cx="584" cy="292" r="2.6" fill="#e0483b" stroke="#fff" stroke-width=".8"/><text x="590" y="258" font-size="7.5" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >MAP</text></g>
+<rect x="0" y="0" width="640" height="34" fill="url(#gHud)" opacity=".94"/><rect x="0" y="34" width="640" height="2" fill="#000" opacity=".25"/>
+<circle cx="30" cy="22" r="21" fill="#1e1a15" stroke="#000" stroke-opacity=".4"/><circle cx="30" cy="22" r="19" fill="none" stroke="#ffb52e" stroke-width="4"/>
+<g transform="translate(30,26) scale(.34)"><use xlink:href="#chest"/></g>
+<text x="64" y="12" font-size="8" fill="#ffd84a" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >RACE TO THE TREASURE</text>
+<rect x="62" y="15" width="200" height="13" rx="6.5" fill="#0e0c09" stroke="#000"/>
+<rect x="70" y="16.5" width="44.5" height="4.6" rx="2.3" fill="url(#gBlue)"/>
+<rect x="70" y="22" width="35.6" height="4.6" rx="2.3" fill="url(#gRed)"/>
+<circle cx="70.0" cy="21.5" r="1.6" fill="#fff" opacity=".55"/>
+<circle cx="99.7" cy="21.5" r="1.6" fill="#fff" opacity=".55"/>
+<circle cx="129.3" cy="21.5" r="1.6" fill="#fff" opacity=".55"/>
+<circle cx="159.0" cy="21.5" r="1.6" fill="#fff" opacity=".55"/>
+<circle cx="188.7" cy="21.5" r="1.6" fill="#fff" opacity=".55"/>
+<circle cx="218.3" cy="21.5" r="1.6" fill="#fff" opacity=".55"/>
+<circle cx="248.0" cy="21.5" r="1.6" fill="#fff" opacity=".55"/>
+<circle cx="114.5" cy="18.8" r="3.6" fill="#3b7de0" stroke="#fff" stroke-width="1.2"/>
+<circle cx="105.6" cy="24.2" r="3.6" fill="#e0483b" stroke="#fff" stroke-width="1.2"/>
+<g transform="translate(256,26) scale(.3)"><use xlink:href="#chest"/></g>
+<text x="276" y="25" font-size="10.5" fill="#fff" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >STAGE 2/7</text>
+<circle cx="440" cy="18" r="6" fill="url(#gBlue)" stroke="#fff" stroke-width="1.2"/><text x="450" y="22" font-size="9.5" fill="#a8ccff" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >BLUE 3/3</text>
+<circle cx="530" cy="18" r="6" fill="url(#gRed)" stroke="#fff" stroke-width="1.2"/><text x="540" y="22" font-size="9.5" fill="#ffb4ac" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >RED 3/3</text>
+<rect x="0" y="326" width="640" height="34" fill="url(#gHud)" opacity=".94"/><rect x="0" y="324" width="640" height="2" fill="#000" opacity=".25"/>
+<text x="12" y="339" font-size="7.5" fill="#ffd84a" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >OBJECTIVE</text><text x="12" y="353" font-size="11.5" fill="#fff" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >COLLECT WEB · SHIELD · TRAP</text>
+<text x="372" y="339" font-size="7.5" fill="#ffd84a" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >POWERS</text><text x="372" y="353" font-size="11.5" fill="#fff" text-anchor="end" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >1/3</text>
+<rect x="382" y="329" width="28" height="28" rx="6" fill="#40382c" stroke="#ffd84a" stroke-width="2"/><g transform="translate(396,343) scale(1.05)"><use xlink:href="#iWeb" stroke="#fff" stroke-width="1.2" opacity="1"/></g><circle cx="405" cy="352" r="6" fill="#000" opacity=".7"/><text x="405" y="355" font-size="8" fill="#fff" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >1</text><text x="386" y="338" font-size="7" fill="#b8b09c" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >1</text>
+<rect x="418" y="329" width="28" height="28" rx="6" fill="#1c1813" stroke="#6b665a" stroke-width="1.2" stroke-dasharray="3 3"/><g transform="translate(432,343) scale(1.05)"><use xlink:href="#iShield" opacity=".35"/></g><circle cx="441" cy="352" r="6" fill="#000" opacity=".7"/><text x="441" y="355" font-size="8" fill="#9a9484" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >0</text><text x="422" y="338" font-size="7" fill="#b8b09c" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >2</text>
+<rect x="454" y="329" width="28" height="28" rx="6" fill="#1c1813" stroke="#6b665a" stroke-width="1.2" stroke-dasharray="3 3"/><g transform="translate(468,343) scale(1.05)"><use xlink:href="#iJelly" opacity=".35"/></g><circle cx="477" cy="352" r="6" fill="#000" opacity=".7"/><text x="477" y="355" font-size="8" fill="#9a9484" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >0</text><text x="458" y="338" font-size="7" fill="#b8b09c" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >3</text>
+<g><rect x="29.4" y="42" width="149.3" height="14" rx="7.0" fill="#1e1a15" stroke="#ffd84a" stroke-opacity=".6" stroke-width="1"/><text x="104" y="51" font-size="8" fill="#ffd84a" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" >STAGE 2 · FOREST POWER-UPS</text></g>
+<g id="controls-keys"><rect x="500" y="338.2" width="14" height="12" rx="2.5" fill="#6b6450"/><rect x="500" y="337" width="14" height="12" rx="2.5" fill="#f2ecd8" stroke="#8a8268" stroke-width=".8"/><text x="507" y="346.4" font-size="9" fill="#2a2418" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">↑</text><rect x="516" y="338.2" width="14" height="12" rx="2.5" fill="#6b6450"/><rect x="516" y="337" width="14" height="12" rx="2.5" fill="#f2ecd8" stroke="#8a8268" stroke-width=".8"/><text x="523" y="346.4" font-size="9" fill="#2a2418" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">←</text><rect x="532" y="338.2" width="14" height="12" rx="2.5" fill="#6b6450"/><rect x="532" y="337" width="14" height="12" rx="2.5" fill="#f2ecd8" stroke="#8a8268" stroke-width=".8"/><text x="539" y="346.4" font-size="9" fill="#2a2418" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">→</text><rect x="552" y="338.2" width="14" height="12" rx="2.5" fill="#6b6450"/><rect x="552" y="337" width="14" height="12" rx="2.5" fill="#f2ecd8" stroke="#8a8268" stroke-width=".8"/><text x="559" y="346.4" font-size="9" fill="#2a2418" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">C</text><rect x="572" y="338.2" width="14" height="12" rx="2.5" fill="#6b6450"/><rect x="572" y="337" width="14" height="12" rx="2.5" fill="#f2ecd8" stroke="#8a8268" stroke-width=".8"/><text x="579" y="346.4" font-size="9" fill="#2a2418" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">1</text><rect x="588" y="338.2" width="14" height="12" rx="2.5" fill="#6b6450"/><rect x="588" y="337" width="14" height="12" rx="2.5" fill="#f2ecd8" stroke="#8a8268" stroke-width=".8"/><text x="595" y="346.4" font-size="9" fill="#2a2418" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">2</text><rect x="604" y="338.2" width="14" height="12" rx="2.5" fill="#6b6450"/><rect x="604" y="337" width="14" height="12" rx="2.5" fill="#f2ecd8" stroke="#8a8268" stroke-width=".8"/><text x="611" y="346.4" font-size="9" fill="#2a2418" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">3</text></g>
+</svg>

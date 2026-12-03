@@ -1,5 +1,5 @@
 <svg id="sunburst" xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="svg-title svg-desc">
-<title id="svg-title">Arena Treasure Hunt — Multiplayer Game Flow</title>
+<title id="svg-title">ABS Treasure Hunt — Multiplayer Game Flow</title>
 <desc id="svg-desc">An interactive seven-stage sunburst-style flowchart for a competitive two-team treasure hunt. Select a stage for gameplay details.</desc>
 <defs>
   <marker id="arrow" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="strokeWidth"><path d="M1 1 Q4.5 4.2 7.5 4.5 Q4.3 5.2 1 8" fill="none" stroke="#302d28" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
@@ -10,8 +10,8 @@
   <circle cx="29" cy="17" r=".65"/><circle cx="166" cy="100" r=".65"/><circle cx="303" cy="183" r=".65"/><circle cx="440" cy="266" r=".65"/><circle cx="577" cy="349" r=".65"/><circle cx="714" cy="432" r=".65"/><circle cx="851" cy="515" r=".65"/><circle cx="988" cy="598" r=".65"/><circle cx="1125" cy="681" r=".65"/><circle cx="1250" cy="44" r=".65"/>
   <circle cx="119" cy="127" r=".65"/><circle cx="256" cy="210" r=".65"/><circle cx="393" cy="293" r=".65"/><circle cx="530" cy="376" r=".65"/><circle cx="667" cy="459" r=".65"/><circle cx="804" cy="542" r=".65"/><circle cx="941" cy="625" r=".65"/><circle cx="1078" cy="708" r=".65"/><circle cx="1215" cy="71" r=".65"/><circle cx="72" cy="154" r=".65"/>
 </g>
-<text x="640" y="29" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="23" font-weight="900" letter-spacing=".4" fill="#39352f">ARENA TREASURE HUNT</text>
-<text x="640" y="46" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing=".5" fill="#746c5f">COMPETITIVE MULTIPLAYER · TWO TEAMS · RACE AGAINST THE SUNSET</text>
+<text x="640" y="29" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="23" font-weight="900" letter-spacing=".4" fill="#39352f">ABS TREASURE HUNT</text>
+<text x="640" y="46" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing=".5" fill="#746c5f">COMPETITIVE MULTIPLAYER · TWO TEAMS · RACE TO THE TREASURE</text>
 
 <!-- Match setup -->
 <path d="M30 65 Q132 59 234 63 Q357 65 458 63 Q466 88 462 119 Q461 148 463 164 Q342 170 243 166 Q132 164 29 166 Q23 136 27 108 Q29 82 30 65Z" fill="#e2edf8" stroke="#302d28" stroke-width="1.7"/>
@@ -29,7 +29,7 @@
 <!-- Match-wide rules -->
 <path d="M821 65 Q929 60 1030 63 Q1154 65 1251 63 Q1258 91 1254 118 Q1252 145 1254 165 Q1133 170 1033 166 Q920 164 820 166 Q813 136 817 108 Q819 82 821 65Z" fill="#eee3f7" stroke="#302d28" stroke-width="1.7"/>
 <text x="835" y="82" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#66527e">B. MATCH-WIDE RULES</text>
-<text x="836" y="103" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">SUNSET TIMER runs throughout · alarm warns players</text>
+<text x="836" y="103" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">RACE: first team to reach the treasure wins</text>
 <text x="836" y="119" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Both teams stay visible to each other</text>
 <text x="836" y="135" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Web · Shield · Sticky Trap can be used in the forest,</text>
 <text x="836" y="149" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">bridge and maze; first team to open treasure wins</text>
@@ -123,11 +123,11 @@
 <text x="902" y="529" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#4d7744">TEAM VICTORY</text>
 <text x="902" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="902">All teammates touch treasure</tspan><tspan x="902" dy="11">→ first team to open wins</tspan></text>
 <path d="M1080 511h156q8 0 8 8v55q0 8-8 8h-156q-8 0-8-8v-55q0-8 8-8Z" fill="#f7dddd" stroke="#302d28" stroke-width="1.3"/>
-<text x="1083" y="529" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#965b56">MISSION FAILED</text>
-<text x="1083" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="1083">Sunset arrives before treasure</tspan><tspan x="1083" dy="11">→ match ends without a win</tspan></text>
+<text x="1083" y="529" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#965b56">MATCH LOST</text>
+<text x="1083" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="1083">Rival team opens treasure first</tspan><tspan x="1083" dy="11">→ match ends; the other team wins</tspan></text>
 <path d="M1166 427 C1161 453 1090 480 1030 505" fill="none" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
 <path d="M1213 159 C1241 255 1258 376 1205 505" fill="none" stroke="#965b56" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
-<text x="640" y="631" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9" font-weight="800" fill="#746c5f">COOPERATE WITH YOUR TEAM  ·  COMPETE AGAINST THE OTHER TEAM  ·  BEAT THE SUNSET</text>
+<text x="640" y="631" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9" font-weight="800" fill="#746c5f">COOPERATE WITH YOUR TEAM  ·  COMPETE AGAINST THE OTHER TEAM  ·  BE FIRST TO THE TREASURE</text>
 <text x="640" y="650" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#8a8172">Flow assumption: the first team whose full lineup opens the treasure wins.</text>
 
 <style>
@@ -166,13 +166,13 @@
   "use strict";
   var svg=document.getElementById("sunburst"), dialog=document.getElementById("detail-dialog"), bullets=document.getElementById("modal-bullets"), current=0;
   var stages=[
-    {title:"STAGE 1 · LAND ON THE ISLAND",color:"#8ea6bd",items:["Two teams land together on the same island and enter the arena.","Team colors distinguish teammates throughout the match.","Both teams can see each other as they compete across the shared world.","The sunset alarm starts: find the treasure before daylight ends."]},
+    {title:"STAGE 1 · LAND ON THE ISLAND",color:"#8ea6bd",items:["Two teams land together on the same island and enter the arena.","Team colors distinguish teammates throughout the match.","Both teams can see each other as they compete across the shared world.","The race begins: reach the treasure before the rival team does."]},
     {title:"STAGE 2 · FOREST POWERS",color:"#88a481",items:["Explore the forest and collect three usable abilities.","WEB briefly immobilizes an opponent; use it to interrupt a lever or crossing.","SHIELD protects its player from web and sticky-trap effects.","STICKY TRAP slows an opponent with a jelly-like patch.","The abilities remain usable during the bridge and cave maze."]},
     {title:"STAGE 3 · DISAPPEARING BRIDGE",color:"#bd9972",items:["Reach the gap and search for the lever that reveals the bridge.","Activate the lever; the crossing appears for only a few seconds.","The opposing team can web the lever operator; a shield can block that attack.","Cross quickly and coordinate with teammates while the bridge is visible.","If someone falls, teammates can rescue them with a ladder or rope."]},
     {title:"STAGE 4 · FRAGMENTED MAP CLUES",color:"#a79ab9",items:["On the far side, each teammate receives broken map clues for the maze.","Study the clues quickly: the map view disappears after a short time.","Communicate and combine the fragments to work out the correct route.","Use the shared route to prepare for the team’s maze entrance."]},
     {title:"STAGE 5 · TWO-D CAVE MAZE",color:"#b49e5e",items:["Each team enters the cave maze from a different entrance.","The maze is a two-dimensional cave with run, jump and climb movement.","Opponents remain visible; web, shield and sticky trap can be used here.","Navigate the reconstructed map and find the exit together."]},
     {title:"STAGE 6 · FLOATING STONE CROSSING",color:"#8ba7b1",items:["After the maze, cross the river by jumping from floating stone to stone.","A stone sinks when no player is standing on it; coordinate each jump.","If a player falls, teammates can swim to help and use a rope to pull them up.","Regroup on the far bank before moving on to the boats."]},
-    {title:"STAGE 7 · BOAT AND TREASURE",color:"#bd8c76",items:["The treasure lies beyond the water; two damaged boats are available.","Collect repair materials from the environment and fix a boat together.","Navigate across the water to reach the treasure.","Every teammate must be present and place a hand on the treasure to open it.","The first team to open the treasure wins; if sunset arrives first, the mission fails."]}
+    {title:"STAGE 7 · BOAT AND TREASURE",color:"#bd8c76",items:["The treasure lies beyond the water; two damaged boats are available.","Collect repair materials from the environment and fix a boat together.","Navigate across the water to reach the treasure.","Every teammate must be present and place a hand on the treasure to open it.","The first team to open the treasure wins; the other team loses."]}
   ];
   function addText(x,y,str,size,weight){var t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",x);t.setAttribute("y",y);t.setAttribute("font-size",size);t.setAttribute("font-weight",weight);t.textContent=str;return t;}
   function show(index){current=(index+stages.length)%stages.length;var s=stages[current];document.getElementById("modal-number").textContent=String(current+1);document.getElementById("modal-number-circle").setAttribute("stroke",s.color);document.getElementById("modal-title").textContent=s.title;document.getElementById("modal-count").textContent="STAGE "+(current+1)+" OF "+stages.length;bullets.replaceChildren();s.items.forEach(function(line,i){var y=224+i*52;var row=document.createElementNS("http://www.w3.org/2000/svg","g");var c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("cx","202");c.setAttribute("cy",String(y-5));c.setAttribute("r","13");c.setAttribute("fill","#fff");c.setAttribute("stroke",s.color);c.setAttribute("stroke-width","1.5");row.appendChild(c);var n=addText(202,y-1,String(i+1),12,900);n.setAttribute("text-anchor","middle");row.appendChild(n);var t=addText(232,y,line,13,600);row.appendChild(t);bullets.appendChild(row);});dialog.removeAttribute("hidden");document.getElementById("modal-close").focus();}
