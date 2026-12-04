@@ -31,8 +31,8 @@
 <text x="835" y="82" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#66527e">B. MATCH-WIDE RULES</text>
 <text x="836" y="103" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">RACE: first team to reach the treasure wins</text>
 <text x="836" y="119" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Both teams stay visible to each other</text>
-<text x="836" y="135" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Web · Shield · Sticky Trap can be used in the forest,</text>
-<text x="836" y="149" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">bridge and maze; first team to open treasure wins</text>
+<text x="836" y="135" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Web · Shield · Sticky Trap: collect any time, use within</text>
+<text x="836" y="149" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">2 min or it expires - then collect it again</text>
 
 <!-- Sunburst hub and feeder lines -->
 <path d="M460 139 C500 150 548 166 597 185" fill="none" stroke="#302d28" stroke-width="2" marker-end="url(#arrow)"/>
@@ -105,6 +105,7 @@
  <path d="M48 536 57 529 66 536 64 548 50 548Z" fill="#d7e9d0" stroke="#302d28" stroke-width="1.2"/><path d="M57 533v10m-4-5h8" stroke="#55794a" stroke-width="1.3"/><text x="73" y="543"><tspan font-weight="900">SHIELD</tspan><tspan> · blocks web and sticky trap</tspan></text>
  <path d="M48 566q2-10 10-7t8 9q-8 7-17-2Z" fill="#e5d8ee" stroke="#302d28" stroke-width="1.2"/><text x="73" y="568"><tspan font-weight="900">STICKY TRAP</tspan><tspan> · slows an opponent</tspan></text>
 </g>
+<text x="42" y="591" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.8" font-weight="900" fill="#a2452f">Use within 2 min or it expires; collect again to reuse</text>
 
 <path d="M418 477 Q528 473 638 476 Q748 478 851 477 Q859 508 855 543 Q853 573 854 600 Q724 606 635 602 Q521 600 417 601 Q411 570 415 541 Q417 506 418 477Z" fill="#f4e8bd" stroke="#302d28" stroke-width="1.6"/>
 <text x="432" y="495" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#7d6333">TEAMWORK THROUGHOUT</text>
@@ -167,7 +168,7 @@
   var svg=document.getElementById("sunburst"), dialog=document.getElementById("detail-dialog"), bullets=document.getElementById("modal-bullets"), current=0;
   var stages=[
     {title:"STAGE 1 · LAND ON THE ISLAND",color:"#8ea6bd",items:["Two teams land together on the same island and enter the arena.","Team colors distinguish teammates throughout the match.","Both teams can see each other as they compete across the shared world.","The race begins: reach the treasure before the rival team does."]},
-    {title:"STAGE 2 · FOREST POWERS",color:"#88a481",items:["Explore the forest and collect three usable abilities.","WEB briefly immobilizes an opponent; use it to interrupt a lever or crossing.","SHIELD protects its player from web and sticky-trap effects.","STICKY TRAP slows an opponent with a jelly-like patch.","The abilities remain usable during the bridge and cave maze."]},
+    {title:"STAGE 2 · FOREST POWERS",color:"#88a481",items:["Explore the forest and collect web, shield and sticky trap.","WEB freezes an opponent briefly; SHIELD blocks web and sticky trap.","STICKY TRAP slows an opponent with a jelly-like patch.","Use a power within 2 minutes or it expires; collect it again to reuse.","Powers can be collected and used throughout the match, not just here."]},
     {title:"STAGE 3 · DISAPPEARING BRIDGE",color:"#bd9972",items:["Reach the gap and search for the lever that reveals the bridge.","Activate the lever; the crossing appears for only a few seconds.","The opposing team can web the lever operator; a shield can block that attack.","Cross quickly and coordinate with teammates while the bridge is visible.","If someone falls, teammates can rescue them with a ladder or rope."]},
     {title:"STAGE 4 · FRAGMENTED MAP CLUES",color:"#a79ab9",items:["On the far side, each teammate receives broken map clues for the maze.","Study the clues quickly: the map view disappears after a short time.","Communicate and combine the fragments to work out the correct route.","Use the shared route to prepare for the team’s maze entrance."]},
     {title:"STAGE 5 · TWO-D CAVE MAZE",color:"#b49e5e",items:["Each team enters the cave maze from a different entrance.","The maze is a two-dimensional cave with run, jump and climb movement.","Opponents remain visible; web, shield and sticky trap can be used here.","Navigate the reconstructed map and find the exit together."]},

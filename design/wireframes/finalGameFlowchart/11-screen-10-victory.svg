@@ -232,8 +232,6 @@
 <circle cx="228.0" cy="24.2" r="3.6" fill="#e0483b" stroke="#fff" stroke-width="1.2"/>
 <g transform="translate(256,26) scale(.3)"><use xlink:href="#chest"/></g>
 <text x="276" y="25" font-size="10.5" fill="#fff" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">STAGE 7/7</text>
-<circle cx="440" cy="18" r="6" fill="url(#gBlue)" stroke="#fff" stroke-width="1.2"/><text x="450" y="22" font-size="9.5" fill="#a8ccff" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">BLUE 3/3</text>
-<circle cx="530" cy="18" r="6" fill="url(#gRed)" stroke="#fff" stroke-width="1.2"/><text x="540" y="22" font-size="9.5" fill="#ffb4ac" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">RED 3/3</text>
 <rect x="0" y="326" width="640" height="34" fill="url(#gHud)" opacity=".94"/><rect x="0" y="324" width="640" height="2" fill="#000" opacity=".25"/>
 <text x="12" y="339" font-size="7.5" fill="#ffd84a" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">WINNER</text><text x="12" y="353" font-size="11.5" fill="#fff" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">TEAM BLUE · ALL TOGETHER</text>
 <g transform="translate(262,344) rotate(0) scale(1.2)"><use xlink:href="#coin"/></g><text x="274" y="348" font-size="10" fill="#ffe27a" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">1,250</text><g transform="translate(326,344) rotate(0) scale(1.1)"><use xlink:href="#gemC"/></g><text x="338" y="348" font-size="10" fill="#a8f0ff" text-anchor="start" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700">12</text>
