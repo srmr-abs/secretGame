@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="360" viewBox="0 0 640 360">
+<title>Stage 1 - Control Settings</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b5570"/><stop offset="1" stop-color="#173246"/></linearGradient>
+ <linearGradient id="hud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3228"/><stop offset="1" stop-color="#1e1a15"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe45c"/><stop offset="1" stop-color="#f0a21c"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8e5"/><stop offset="1" stop-color="#f1dfb5"/></linearGradient>
+ <style>
+  text { font-family: "DejaVu Sans", Arial, sans-serif; }
+  .label { font-size: 9px; fill: #4a3921; font-weight: 700; }
+  .key { font-size: 9px; fill: #fff; font-weight: 700; }
+  .rowline { stroke: #b69a68; stroke-opacity: .34; stroke-width: .7; }
+ </style>
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<circle cx="38" cy="90" r="80" fill="#7fd0e8" opacity=".05"/><circle cx="601" cy="285" r="110" fill="#ffe45c" opacity=".045"/>
+<rect x="0" y="0" width="640" height="36" fill="url(#hud)"/><rect x="0" y="36" width="640" height="2" fill="#000" opacity=".25"/>
+<a xlink:href="2-screen-01-island-drop-sunset-race-mobile.svg" aria-label="Back to Stage 1"><title>Back to the game</title><circle cx="22" cy="18" r="12" fill="#1e1a15" stroke="#ffd84a" stroke-width="1.2"/><path d="M25 18H17 M17 18l4-4 M17 18l4 4" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></a>
+<text x="44" y="22" font-size="10" fill="#ffd84a" font-weight="700" letter-spacing=".4">STAGE 1 · SETTINGS</text>
+<g id="settings-indicator"><circle cx="610" cy="18" r="13" fill="#1e1a15" stroke="#ffd84a" stroke-width="1.2"/><g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><circle cx="610" cy="18" r="5.5"/><circle cx="610" cy="18" r="2"/><path d="M610 8.5v3 M610 24.5v3 M600.5 18h3 M616.5 18h3 M603.3 11.3l2.1 2.1 M614.6 22.6l2.1 2.1 M616.7 11.3l-2.1 2.1 M605.4 22.6l-2.1 2.1"/></g></g>
+<text x="320" y="64" text-anchor="middle" font-size="18" fill="#fff4ce" font-weight="700" letter-spacing=".5">CHOOSE YOUR CONTROLS</text>
+<text x="320" y="78" text-anchor="middle" font-size="8.5" fill="#dcecf0">Choose a style; keyboard keys and on-screen button icons are shown below.</text>
+<!-- Keyboard Controls option -->
+<g id="keyboard-controls">
+ <rect x="24" y="89" width="288" height="230" rx="12" fill="url(#panel)" stroke="#ffe45c" stroke-width="1.6"/>
+ <path d="M36 89h264a12 12 0 0 1 12 12v30H24v-30a12 12 0 0 1 12-12z" fill="#4a3c2c"/>
+ <circle cx="46" cy="108" r="7" fill="none" stroke="#ffe45c" stroke-width="1.5"/>
+ <text x="60" y="112" font-size="12" fill="#fff4ce" font-weight="700">KEYBOARD CONTROLS</text>
+ <text x="46" y="143" class="label">MOVE LEFT / RIGHT</text>
+ <rect x="223" y="130" width="70" height="20" rx="5" fill="#3a3228"/><text x="258" y="144" text-anchor="middle" class="key">←  →</text>
+ <path class="rowline" d="M38 156h260"/>
+ <text x="46" y="168" class="label">JUMP</text><rect x="223" y="155" width="70" height="20" rx="5" fill="#3a3228"/><text x="258" y="169" text-anchor="middle" class="key">SPACE</text>
+ <path class="rowline" d="M38 181h260"/>
+ <text x="46" y="193" class="label">CLIMB</text><rect x="244" y="180" width="49" height="20" rx="5" fill="#3a3228"/><text x="268.5" y="194" text-anchor="middle" class="key">C</text>
+ <path class="rowline" d="M38 206h260"/>
+ <text x="46" y="218" class="label">WEB</text><rect x="244" y="205" width="49" height="20" rx="5" fill="#3a3228"/><text x="268.5" y="219" text-anchor="middle" class="key">1</text>
+ <path class="rowline" d="M38 231h260"/>
+ <text x="46" y="243" class="label">SHIELD</text><rect x="244" y="230" width="49" height="20" rx="5" fill="#3a3228"/><text x="268.5" y="244" text-anchor="middle" class="key">2</text>
+ <path class="rowline" d="M38 256h260"/>
+ <text x="46" y="268" class="label">STICKY TRAP</text><rect x="244" y="255" width="49" height="20" rx="5" fill="#3a3228"/><text x="268.5" y="269" text-anchor="middle" class="key">3</text>
+ <path class="rowline" d="M38 281h260"/>
+ <text x="46" y="293" class="label">RESCUE</text><rect x="244" y="280" width="49" height="20" rx="5" fill="#3a3228"/><text x="268.5" y="294" text-anchor="middle" class="key">R</text>
+</g>
+<!-- On-Screen Controls option; active for the mobile gameplay wireframe -->
+<g id="onscreen-controls">
+ <rect x="328" y="89" width="288" height="230" rx="12" fill="url(#panel)" stroke="#8fd8a0" stroke-width="1.6"/>
+ <path d="M340 89h264a12 12 0 0 1 12 12v30H328v-30a12 12 0 0 1 12-12z" fill="#315c43"/>
+ <circle cx="350" cy="108" r="7" fill="none" stroke="#a9f2b5" stroke-width="1.5"/><circle cx="350" cy="108" r="3.5" fill="#a9f2b5"/>
+ <text x="364" y="112" font-size="12" fill="#efffeb" font-weight="700">ON-SCREEN CONTROLS</text>
+ <rect x="519" y="117" width="82" height="12" rx="6" fill="url(#gold)"/><text x="560" y="126" text-anchor="middle" font-size="6.5" fill="#382710" font-weight="700" letter-spacing=".3">ACTIVE MODE</text>
+ <text x="350" y="143" class="label">MOVE LEFT / RIGHT</text><rect x="478" y="130" width="123" height="20" rx="5" fill="#315c43"/><g fill="none" stroke="#efffeb" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M529 140h5l-2-2 M550 140h-5l2-2"/><circle cx="539.5" cy="140" r="5.5" stroke="#a9f2b5"/><circle cx="539.5" cy="140" r="2.3" fill="#a9f2b5"/></g>
+ <path class="rowline" d="M342 156h260"/>
+ <text x="350" y="168" class="label">JUMP</text><rect x="478" y="155" width="123" height="20" rx="5" fill="#315c43"/><circle cx="539.5" cy="165" r="7.5" fill="#234332" stroke="#a9f2b5" stroke-width="1"/><path d="M539.5 170v-10 M539.5 160l-3.5 3.5 M539.5 160l3.5 3.5" fill="none" stroke="#efffeb" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="rowline" d="M342 181h260"/>
+ <text x="350" y="193" class="label">CLIMB</text><rect x="478" y="180" width="123" height="20" rx="5" fill="#315c43"/><circle cx="539.5" cy="190" r="7.5" fill="#234332" stroke="#a9f2b5" stroke-width="1"/><g fill="none" stroke="#efffeb" stroke-width="1.2" stroke-linecap="round"><path d="M536 184.5v11 M543 184.5v11 M536 187h7 M536 190h7 M536 193h7"/></g>
+ <path class="rowline" d="M342 206h260"/>
+ <text x="350" y="218" class="label">WEB</text><rect x="478" y="205" width="123" height="20" rx="5" fill="#315c43"/><circle cx="539.5" cy="215" r="7.5" fill="#234332" stroke="#a9f2b5" stroke-width="1"/><g fill="none" stroke="#efffeb" stroke-width=".9" stroke-linecap="round"><path d="M534 215h11 M539.5 209.5v11 M535.6 211.1l7.8 7.8 M543.4 211.1l-7.8 7.8 M539.5 212l3 3-3 3-3-3z"/></g>
+ <path class="rowline" d="M342 231h260"/>
+ <text x="350" y="243" class="label">SHIELD</text><rect x="478" y="230" width="123" height="20" rx="5" fill="#315c43"/><circle cx="539.5" cy="240" r="7.5" fill="#234332" stroke="#a9f2b5" stroke-width="1"/><path d="M539.5 233.5l5 1.8v4.1q0 4-5 6.2-5-2.2-5-6.2v-4.1z" fill="#5a9bff" stroke="#efffeb" stroke-width=".8"/><path d="M539.5 235v8.4" stroke="#dcecff" stroke-width=".7"/>
+ <path class="rowline" d="M342 256h260"/>
+ <text x="350" y="268" class="label">STICKY TRAP</text><rect x="478" y="255" width="123" height="20" rx="5" fill="#315c43"/><circle cx="539.5" cy="265" r="7.5" fill="#234332" stroke="#a9f2b5" stroke-width="1"/><path d="M533.5 266q-.5-4 3-4 2-3 4 0 4 0 4 4-2 3-6 2-4 1-5-2z" fill="#8edb57" stroke="#efffeb" stroke-width=".8"/><circle cx="537" cy="260.5" r=".9" fill="#efffeb"/><circle cx="543" cy="259.5" r=".7" fill="#efffeb"/>
+ <path class="rowline" d="M342 281h260"/>
+ <text x="350" y="293" class="label">RESCUE</text><rect x="478" y="280" width="123" height="20" rx="5" fill="#315c43"/><circle cx="539.5" cy="290" r="7.5" fill="#234332" stroke="#a9f2b5" stroke-width="1"/><circle cx="539.5" cy="290" r="4.5" fill="none" stroke="#efffeb" stroke-width="1.8"/><path d="M536.3 286.8l6.4 6.4 M542.7 286.8l-6.4 6.4" stroke="#efffeb" stroke-width="1.2" stroke-linecap="round"/>
+</g>
+<text x="25" y="341" font-size="8" fill="#fff4ce">Choose a mode, then use its matching controls during the race.</text>
+<rect x="526" y="329" width="90" height="23" rx="11.5" fill="url(#gold)" stroke="#ffed9a" stroke-width="1"/>
+<text x="571" y="344" text-anchor="middle" font-size="8" fill="#382710" font-weight="700">APPLY</text>
+</svg>
