@@ -19,7 +19,7 @@
 <g font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8.2" font-weight="800" fill="#302d28" text-anchor="middle">
  <rect x="42" y="96" width="83" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="83.5" y="117">CREATE MATCH</text>
  <path d="M127 113h14" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
- <rect x="145" y="96" width="78" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="184" y="117">2 TEAMS</text>
+ <rect x="145" y="96" width="78" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="184" y="110">2 TEAMS</text><text x="184" y="121">MIN 3 EACH</text>
  <path d="M225 113h14" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
  <rect x="243" y="96" width="92" height="35" rx="12" fill="#fffaf0" stroke="#302d28" stroke-width="1.2"/><text x="289" y="110">SAME</text><text x="289" y="121">ISLAND</text>
  <path d="M337 113h14" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
@@ -27,12 +27,14 @@
 </g>
 
 <!-- Match-wide rules -->
-<path d="M821 65 Q929 60 1030 63 Q1154 65 1251 63 Q1258 91 1254 118 Q1252 145 1254 165 Q1133 170 1033 166 Q920 164 820 166 Q813 136 817 108 Q819 82 821 65Z" fill="#eee3f7" stroke="#302d28" stroke-width="1.7"/>
+<path d="M821 65 Q929 60 1030 63 Q1154 65 1251 63 Q1258 91 1254 118 Q1252 160 1254 191 Q1133 196 1033 192 Q920 190 820 192 Q813 150 817 108 Q819 82 821 65Z" fill="#eee3f7" stroke="#302d28" stroke-width="1.7"/>
 <text x="835" y="82" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#66527e">B. MATCH-WIDE RULES</text>
 <text x="836" y="103" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">RACE: first team to reach the treasure wins</text>
-<text x="836" y="119" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Both teams stay visible to each other</text>
+<text x="836" y="119" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Both teams' progress always shows on the top bar</text>
 <text x="836" y="135" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Web · Shield · Sticky Trap: collect any time, use within</text>
 <text x="836" y="149" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">2 min or it expires - then collect it again</text>
+<text x="836" y="167" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Start needs 3 per team; a team may play on with 2</text>
+<text x="836" y="181" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.1" font-weight="700" fill="#302d28">Reconnect: 60 s · frozen + invulnerable · then crew adapts</text>
 
 <!-- Sunburst hub and feeder lines -->
 <path d="M460 139 C500 150 548 166 597 185" fill="none" stroke="#302d28" stroke-width="2" marker-end="url(#arrow)"/>
@@ -53,7 +55,7 @@
   <path class="card" d="M35 307 Q74 303 113 306 Q157 308 188 307 Q196 333 192 364 Q190 397 191 420 Q145 425 104 421 Q63 419 34 420 Q28 391 32 361 Q34 329 35 307Z" fill="#e2edf8"/>
   <text x="41" y="322" class="stage-label">STAGE 1</text><text x="41" y="343" class="stage-title"><tspan x="41">LAND ON</tspan><tspan x="41" dy="12">THE ISLAND</tspan></text>
   <g transform="translate(139 359)" stroke="#302d28" stroke-width="1.6" stroke-linejoin="round"><path d="M0 16 17 2 34 16 32 35 2 35Z" fill="#f3dfb9"/><path d="M8 35V22h9v13" fill="none"/><circle cx="39" cy="14" r="5" fill="#4c83c3"/><circle cx="51" cy="14" r="5" fill="#cf625e"/></g>
-  <text x="41" y="407" class="card-copy">Two teams · one island</text>
+  <text x="41" y="407" class="card-copy">Min 3 each · one island</text>
  </a>
  <a class="stage-link" href="#stage-2" data-stage="1" tabindex="0" role="button" aria-label="Open stage 2: Forest powers">
   <path class="card" d="M211 307 Q250 303 289 306 Q333 308 364 307 Q372 333 368 364 Q366 397 367 420 Q321 425 280 421 Q239 419 210 420 Q204 391 208 361 Q210 329 211 307Z" fill="#e2f0df"/>
@@ -65,7 +67,7 @@
   <path class="card" d="M387 307 Q426 303 465 306 Q509 308 540 307 Q548 333 544 364 Q542 397 543 420 Q497 425 456 421 Q415 419 386 420 Q380 391 384 361 Q386 329 387 307Z" fill="#f8e5cf"/>
   <text x="393" y="322" class="stage-label">STAGE 3</text><text x="393" y="343" class="stage-title"><tspan x="393">VANISHING</tspan><tspan x="393" dy="12">BRIDGE</tspan></text>
   <g transform="translate(490 360)" stroke="#302d28" stroke-width="1.6" stroke-linecap="round"><path d="M0 24h45M4 22 14 12l9 10 10-10 9 10" fill="none"/><path d="M4 18V38M41 18V38M23 22v16" fill="none"/><circle cx="23" cy="5" r="4" fill="#f5d578"/></g>
-  <text x="393" y="407" class="card-copy">Find lever · cross in time</text>
+  <text x="393" y="407" class="card-copy">Hold lever · cross together</text>
  </a>
  <a class="stage-link" href="#stage-4" data-stage="3" tabindex="0" role="button" aria-label="Open stage 4: Fragmented map clues">
   <path class="card" d="M563 307 Q602 303 641 306 Q685 308 716 307 Q724 333 720 364 Q718 397 719 420 Q673 425 632 421 Q591 419 562 420 Q556 391 560 361 Q562 329 563 307Z" fill="#eee3f7"/>
@@ -113,7 +115,8 @@
  <text x="433" y="517">Share fading map fragments to find the maze route.</text>
  <text x="433" y="535">Use rope or ladder to rescue a teammate who falls.</text>
  <text x="433" y="553">Coordinate across sinking stones and repair the boat.</text>
- <text x="433" y="571">Every teammate must reach the treasure and touch it.</text>
+ <text x="433" y="571">Every active teammate must reach the treasure and touch it.</text>
+ <text x="433" y="589">0–60 s: freeze + invulnerable; only your team sees the timer.</text>
 </g>
 <g transform="translate(790 511)" stroke="#302d28" stroke-width="1.3" fill="none"><circle cx="8" cy="5" r="4" fill="#4c83c3"/><circle cx="27" cy="5" r="4" fill="#cf625e"/><path d="M8 10v17m-6-9h12m13-8v17m-6-9h12M12 18l6 6 8-7"/></g>
 
@@ -122,14 +125,14 @@
 <text x="889" y="495" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="11" font-weight="900" fill="#5d574d">C. GAME OUTCOME</text>
 <path d="M899 511h156q8 0 8 8v55q0 8-8 8H899q-8 0-8-8v-55q0-8 8-8Z" fill="#e1f0d7" stroke="#302d28" stroke-width="1.3"/>
 <text x="902" y="529" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#4d7744">TEAM VICTORY</text>
-<text x="902" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="902">All teammates touch treasure</tspan><tspan x="902" dy="11">→ first team to open wins</tspan></text>
+<text x="902" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="902">All active teammates touch it</tspan><tspan x="902" dy="11">→ first team to open wins</tspan><tspan x="902" dy="11">or rival crew under 2 at expiry</tspan></text>
 <path d="M1080 511h156q8 0 8 8v55q0 8-8 8h-156q-8 0-8-8v-55q0-8 8-8Z" fill="#f7dddd" stroke="#302d28" stroke-width="1.3"/>
 <text x="1083" y="529" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9.5" font-weight="900" fill="#965b56">MATCH LOST</text>
-<text x="1083" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="1083">Rival team opens treasure first</tspan><tspan x="1083" dy="11">→ match ends; the other team wins</tspan></text>
+<text x="1083" y="544" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#302d28"><tspan x="1083">Rival team opens treasure first</tspan><tspan x="1083" dy="11">or your crew under 2 at expiry</tspan><tspan x="1083" dy="11">→ match ends; the other team wins</tspan></text>
 <path d="M1166 427 C1161 453 1090 480 1030 505" fill="none" stroke="#302d28" stroke-width="1.8" marker-end="url(#arrow)"/>
-<path d="M1213 159 C1241 255 1258 376 1205 505" fill="none" stroke="#965b56" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M1213 194 C1241 270 1258 376 1205 505" fill="none" stroke="#965b56" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
 <text x="640" y="631" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="9" font-weight="800" fill="#746c5f">COOPERATE WITH YOUR TEAM  ·  COMPETE AGAINST THE OTHER TEAM  ·  BE FIRST TO THE TREASURE</text>
-<text x="640" y="650" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#8a8172">Flow assumption: the first team whose full lineup opens the treasure wins.</text>
+<text x="640" y="650" text-anchor="middle" font-family="Comic Sans MS,Chalkboard,DejaVu Sans,sans-serif" font-size="8" font-weight="600" fill="#8a8172">Flow assumption: the first team whose active crew (at least 2) opens the treasure wins.</text>
 
 <style>
  .stage-label{font-size:8.5px;font-weight:900;fill:#5d574d;pointer-events:none}
@@ -167,13 +170,13 @@
   "use strict";
   var svg=document.getElementById("sunburst"), dialog=document.getElementById("detail-dialog"), bullets=document.getElementById("modal-bullets"), current=0;
   var stages=[
-    {title:"STAGE 1 · LAND ON THE ISLAND",color:"#8ea6bd",items:["Two teams land together on the same island and enter the arena.","Team colors distinguish teammates throughout the match.","Both teams can see each other as they compete across the shared world.","The race begins: reach the treasure before the rival team does."]},
-    {title:"STAGE 2 · FOREST POWERS",color:"#88a481",items:["Explore the forest and collect web, shield and sticky trap.","WEB freezes an opponent briefly; SHIELD blocks web and sticky trap.","STICKY TRAP slows an opponent with a jelly-like patch.","Use a power within 2 minutes or it expires; collect it again to reuse.","Powers can be collected and used throughout the match, not just here."]},
-    {title:"STAGE 3 · DISAPPEARING BRIDGE",color:"#bd9972",items:["Reach the gap and search for the lever that reveals the bridge.","Activate the lever; the crossing appears for only a few seconds.","The opposing team can web the lever operator; a shield can block that attack.","Cross quickly and coordinate with teammates while the bridge is visible.","If someone falls, teammates can rescue them with a ladder or rope."]},
-    {title:"STAGE 4 · FRAGMENTED MAP CLUES",color:"#a79ab9",items:["On the far side, each teammate receives broken map clues for the maze.","Study the clues quickly: the map view disappears after a short time.","Communicate and combine the fragments to work out the correct route.","Use the shared route to prepare for the team’s maze entrance."]},
-    {title:"STAGE 5 · TOP-DOWN CAVE MAZE",color:"#b49e5e",items:["Each team enters the cave maze from a different entrance.","The maze is a top-down 3/4-view cave; move in four directions and hold the switch to open the exit gate.","Opponents remain visible; web, shield and sticky trap can be used here.","Navigate the reconstructed map and find the exit together."]},
-    {title:"STAGE 6 · FLOATING STONE CROSSING",color:"#8ba7b1",items:["After the maze, cross the river by jumping from floating stone to stone.","A stone sinks when no player is standing on it; coordinate each jump.","If a player falls, teammates can swim to help and use a rope to pull them up.","Regroup on the far bank before moving on to the boats."]},
-    {title:"STAGE 7 · BOAT AND TREASURE",color:"#bd8c76",items:["The treasure lies beyond the water; two damaged boats are available.","Collect repair materials from the environment and fix a boat together.","Navigate across the water to reach the treasure.","Every teammate must be present and place a hand on the treasure to open it.","The first team to open the treasure wins; the other team loses."]}
+    {title:"STAGE 1 · LAND ON THE ISLAND",color:"#8ea6bd",items:["Minimum 3 per team only to start; after the match starts, a team may continue with 2.","Team colors distinguish teammates; race progress stays visible throughout the match.","Web, shield and sticky trap pickups are available on the island.","0–60 s: disconnected player freezes and is invulnerable; only their team sees the timer.","Match + power timers keep running; powers stay theirs. Teammates cannot use them; actions needing all 3 wait.","Return by 60 s: same slot. After 60 s: active count drops and 2-player rules apply.","Late return rejoins immediately; rules scale up at next safe moment. Fewer than 2 active at timer expiry loses."]},
+    {title:"STAGE 2 · FOREST POWERS",color:"#88a481",items:["Explore the forest and collect web, shield and sticky trap.","WEB freezes an opponent briefly; SHIELD blocks web and sticky trap.","STICKY TRAP slows an opponent with a jelly-like patch.","Use a power within 2 minutes or it expires; collect it again to reuse.","Powers can be collected and used throughout the match, not just here.","Each team leaves through its own team-only exit (blue top, red bottom) toward the bridge."]},
+    {title:"STAGE 3 · VANISHING BRIDGE",color:"#bd9972",items:["Each team has its own bridge lane, lever and plate; the rival team cannot enter or use them.","One teammate holds the lever at the bridge start to keep the bridge up.","The lever holder automatically gets a free shield, so a web cannot make the bridge vanish.","A teammate crosses and presses the plate at the far end; the lever is then free and the holder runs across.","With only 2 players: one holds the lever, the other crosses and presses the plate.","If someone falls, teammates can rescue them with a rope."]},
+    {title:"STAGE 4 · FRAGMENTED MAP CLUES",color:"#a79ab9",items:["On the far side, each teammate sees only their own piece of the map (for example piece 1 of 3).","Study your piece quickly: it fades after about 5 seconds.","Each piece shows part of the hex maze: orange doors on the route, dead ends marked ✕; the last piece ends at the exit.","Share clues by talking to your team and combine the pieces to work out the route.","With 2 active players, the map is re-split into 2 pieces (an adaptive rule).","Use the shared route to prepare for the team\u2019s maze entrance."]},
+    {title:"STAGE 5 · CAVE MAZE",color:"#b49e5e",items:["Each team enters the cave maze from a different entrance.","The cave is a top-down maze with small vision: you see only the area around you.","Avoid lava and dead ends; follow the route from the map clues.","With 2 active: one holds the switch while the other moves.","Rivals appear only inside your vision range; powers can be picked up and used here.","Find the exit and regroup with your team."]},
+    {title:"STAGE 6 · FLOATING STONES",color:"#8ba7b1",items:["After the maze, cross the river by jumping from stone to stone.","Both teams cross the visible stone field; rivals can web or slow you.","All stones look the same; a stone that cracks will sink soon, so do not wait on it.","Powers (web, sticky trap, shield) can be picked up on the islands and used during the crossing.","If a player falls, teammates can swim to help and use a rope to pull them up.","No change with 2 active players; regroup on the far bank before moving on to the boats."]},
+    {title:"STAGE 7 · BOAT AND TREASURE",color:"#bd8c76",items:["Your damaged boat needs 4 hidden parts (BOAT PARTS 1/4); the unfound slots show ?.","The island is a dense forest with small vision: search bushes and dark corners to find parts; rotten parts do not fit and waste time.","Carry each part back and fit them in order to fix your boat together.","Sail across to the treasure island, where more powers can be picked up.","HANDS 3/3 normally; 2 active: HANDS 2/2, unlock in 7 s (not 5).","Unlock takes 5 s normally, or 7 s with 2 active players; RIVALS CLOSE warns of opponents.","The treasure screen shows 1,250 coins and 12 diamonds; the first team to open it wins.","Victory shows the active count (for example, VICTORY · 2 OF 3); then play again or return to lobby."]}
   ];
   function addText(x,y,str,size,weight){var t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",x);t.setAttribute("y",y);t.setAttribute("font-size",size);t.setAttribute("font-weight",weight);t.textContent=str;return t;}
   function show(index){current=(index+stages.length)%stages.length;var s=stages[current];document.getElementById("modal-number").textContent=String(current+1);document.getElementById("modal-number-circle").setAttribute("stroke",s.color);document.getElementById("modal-title").textContent=s.title;document.getElementById("modal-count").textContent="STAGE "+(current+1)+" OF "+stages.length;bullets.replaceChildren();s.items.forEach(function(line,i){var y=224+i*52;var row=document.createElementNS("http://www.w3.org/2000/svg","g");var c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("cx","202");c.setAttribute("cy",String(y-5));c.setAttribute("r","13");c.setAttribute("fill","#fff");c.setAttribute("stroke",s.color);c.setAttribute("stroke-width","1.5");row.appendChild(c);var n=addText(202,y-1,String(i+1),12,900);n.setAttribute("text-anchor","middle");row.appendChild(n);var t=addText(232,y,line,13,600);row.appendChild(t);bullets.appendChild(row);});dialog.removeAttribute("hidden");document.getElementById("modal-close").focus();}
