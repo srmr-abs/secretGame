@@ -8,3 +8,6 @@ test-results
 coverage
 server/dist
 *.tsbuildinfo
+
+# meeting recordings
+Meeting in Collab-*.mp4
