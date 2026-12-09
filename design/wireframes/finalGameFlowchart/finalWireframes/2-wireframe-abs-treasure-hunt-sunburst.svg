@@ -34,14 +34,14 @@
   <rect x="346.3" y="44" width="270" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
   <circle cx="365" cy="67" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="365" y="70">1</text>
   <text class="stageTitle" x="382" y="71" style="font-size:8.4px">STAGE 1 · ISLAND DROP + RACE START</text><path d="M358 82 H602" stroke="#8ea6bd" stroke-width="1"/>
-  <circle cx="365" cy="96.0" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="98.8">1</text><text class="step" x="378" y="99.0">Two teams (min 3 each to start) land on one island.</text>
-  <circle cx="365" cy="109.6" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="112.4">2</text><text class="step" x="378" y="112.6">Each team starts at its own flag; colours show teams.</text>
-  <circle cx="365" cy="123.1" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="125.9">3</text><text class="step" x="378" y="126.1">Both teams' progress shows on the top bar all match.</text>
+  <circle cx="365" cy="96.0" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="98.8">1</text><text class="step" x="378" y="99.0">Join by link + username; wait for the host to start.</text>
+  <circle cx="365" cy="109.6" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="112.4">2</text><text class="step" x="378" y="112.6">Blue and Red land at their own start flags.</text>
+  <circle cx="365" cy="123.1" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="125.9">3</text><text class="step" x="378" y="126.1">Pick keyboard or on-screen controls in Settings.</text>
   <circle cx="365" cy="136.7" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="139.5">4</text><text class="step" x="378" y="139.7">Powers (web, shield, trap) are already on the island.</text>
   <circle cx="365" cy="150.3" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="153.1">5</text><text class="step" x="378" y="153.3">Race starts when both teams enter the forest.</text>
   <circle cx="365" cy="163.9" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="166.7">6</text><text class="step" x="378" y="166.9">0–60 s: frozen + invulnerable; team sees reconnect timer.</text>
   <circle cx="365" cy="177.4" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="180.2">7</text><text class="step" x="378" y="180.4">At timer expiry, fewer than 2 active loses.</text>
-  <circle cx="365" cy="191.0" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="193.8">8</text><text class="step" x="378" y="194.0">Be the first team to reach the treasure.</text>
+  <circle cx="365" cy="191.0" r="5.6" fill="#fff" stroke="#8ea6bd"/><text class="stepnum" x="365" y="193.8">8</text><text class="step" x="378" y="194.0">Race to the treasure; top bar shows both teams.</text>
 </g>
 
 <!-- Stage 2: web, shield and sticky trap -->
@@ -51,8 +51,8 @@
   <circle cx="695" cy="122" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="125">2</text>
   <text class="stageTitle" x="712" y="126">STAGE 2 · FOREST POWER-UPS</text><path d="M688 137 H937" stroke="#88a481" stroke-width="1"/>
   <circle cx="695" cy="152.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="154.8">1</text><text class="step" x="708" y="155.0">Explore the forest; collect web, shield and trap.</text>
-  <circle cx="695" cy="166.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="168.8">2</text><text class="step" x="708" y="169.0">WEB immobilizes an opponent for a few seconds.</text>
-  <circle cx="695" cy="180.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="182.8">3</text><text class="step" x="708" y="183.0">SHIELD blocks web and sticky-trap effects.</text>
+  <circle cx="695" cy="166.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="168.8">2</text><text class="step" x="708" y="169.0">WEB freezes an opponent in place for about 60 s.</text>
+  <circle cx="695" cy="180.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="182.8">3</text><text class="step" x="708" y="183.0">SHIELD blocks web and sticky trap for about 60 s.</text>
   <circle cx="695" cy="194.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="196.8">4</text><text class="step" x="708" y="197.0">STICKY TRAP slows players like a jelly patch.</text>
   <circle cx="695" cy="208.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="210.8">5</text><text class="step" x="708" y="211.0">Use powers to interrupt rivals or protect allies.</text>
   <circle cx="695" cy="222.0" r="5.6" fill="#fff" stroke="#88a481"/><text class="stepnum" x="695" y="224.8">6</text><text class="step" x="708" y="225.0">Use a power within 2 min or it expires; collect again.</text>
@@ -67,13 +67,13 @@
   <circle cx="695" cy="307" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="695" y="310">3</text>
   <text class="stageTitle" x="712" y="311">STAGE 3 · VANISHING BRIDGE</text><path d="M688 322 H937" stroke="#bd9972" stroke-width="1"/>
   <circle cx="695" cy="337.0" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="339.8">1</text><text class="step" x="708" y="340.0">Each team has its own bridge lane, lever and plate.</text>
-  <circle cx="695" cy="350.4" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="353.2">2</text><text class="step" x="708" y="353.4">Rivals cannot enter or use the other team's lane.</text>
-  <circle cx="695" cy="363.9" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="366.7">3</text><text class="step" x="708" y="366.9">One teammate holds the lever to keep the bridge up.</text>
+  <circle cx="695" cy="350.4" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="353.2">2</text><text class="step" x="708" y="353.4">The bridge vanishes fast and returns broken.</text>
+  <circle cx="695" cy="363.9" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="366.7">3</text><text class="step" x="708" y="366.9">One teammate holds the lever: bridge stays up ~60 s.</text>
   <circle cx="695" cy="377.3" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="380.1">4</text><text class="step" x="708" y="380.3">Lever holder gets a free shield, so webs can't drop it.</text>
-  <circle cx="695" cy="390.7" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="393.5">5</text><text class="step" x="708" y="393.7">A teammate crosses and presses the plate at the far end.</text>
+  <circle cx="695" cy="390.7" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="393.5">5</text><text class="step" x="708" y="393.7">Teammates jump the gaps and press the far plate.</text>
   <circle cx="695" cy="404.1" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="406.9">6</text><text class="step" x="708" y="407.1">Plate pressed: lever is free and the holder runs across.</text>
   <circle cx="695" cy="417.6" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="420.4">7</text><text class="step" x="708" y="420.6">With 2 players: one holds, one crosses to the plate.</text>
-  <circle cx="695" cy="431.0" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="433.8">8</text><text class="step" x="708" y="434.0">Rescue anyone who falls with a rope.</text>
+  <circle cx="695" cy="431.0" r="5.6" fill="#fff" stroke="#bd9972"/><text class="stepnum" x="695" y="433.8">8</text><text class="step" x="708" y="434.0">Rivals can't use your lane; rope rescues fallers.</text>
 </g>
 
 <!-- Stage 4: short-lived map fragments -->
@@ -85,10 +85,10 @@
   <circle cx="695" cy="519.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="521.8">1</text><text class="step" x="708" y="522.0">Across the bridge, each player gets one map piece.</text>
   <circle cx="695" cy="533.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="535.8">2</text><text class="step" x="708" y="536.0">You see only your own piece (for example 1 of 3).</text>
   <circle cx="695" cy="547.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="549.8">3</text><text class="step" x="708" y="550.0">Study it quickly; your piece fades in about 5 seconds.</text>
-  <circle cx="695" cy="561.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="563.8">4</text><text class="step" x="708" y="564.0">Pieces show landmarks and part of the path to the X.</text>
+  <circle cx="695" cy="561.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="563.8">4</text><text class="step" x="708" y="564.0">Pieces show hex doors, dead ends (X) and the route.</text>
   <circle cx="695" cy="575.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="577.8">5</text><text class="step" x="708" y="578.0">Share clues by talking; combine pieces into one route.</text>
   <circle cx="695" cy="589.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="591.8">6</text><text class="step" x="708" y="592.0">With 2 active players, re-split the map into 2 pieces.</text>
-  <circle cx="695" cy="603.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="605.8">7</text><text class="step" x="708" y="606.0">Remember the route; teams have separate entries.</text>
+  <circle cx="695" cy="603.0" r="5.6" fill="#fff" stroke="#a79ab9"/><text class="stepnum" x="695" y="605.8">7</text><text class="step" x="708" y="606.0">Remember the route for your team's maze entrance.</text>
 </g>
 
 <!-- Stage 5: top-down cave maze -->
@@ -97,13 +97,13 @@
   <rect x="346.3" y="544" width="270" height="160" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
   <circle cx="365" cy="567" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="365" y="570">5</text>
   <text class="stageTitle" x="382" y="571" style="font-size:8.4px">STAGE 5 · CAVE MAZE</text><path d="M358 582 H602" stroke="#b49e5e" stroke-width="1"/>
-  <circle cx="365" cy="598.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="600.8">1</text><text class="step" x="378" y="601.0">Enter through your team's separate entrance.</text>
-  <circle cx="365" cy="612.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="614.8">2</text><text class="step" x="378" y="615.0">Explore a top-down cave; you see only nearby tiles.</text>
-  <circle cx="365" cy="626.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="628.8">3</text><text class="step" x="378" y="629.0">Avoid lava and dead ends; follow the map clues.</text>
-  <circle cx="365" cy="640.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="642.8">4</text><text class="step" x="378" y="643.0">With 2: one holds switch while the other moves.</text>
+  <circle cx="365" cy="598.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="600.8">1</text><text class="step" x="378" y="601.0">Enter from your team's own start; one shared exit.</text>
+  <circle cx="365" cy="612.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="614.8">2</text><text class="step" x="378" y="615.0">Hexagon cave maze with doors; you see only nearby.</text>
+  <circle cx="365" cy="626.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="628.8">3</text><text class="step" x="378" y="629.0">Open doors, avoid dead ends, follow the map clues.</text>
+  <circle cx="365" cy="640.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="642.8">4</text><text class="step" x="378" y="643.0">A teammate on a green pad holds a linked door open.</text>
   <circle cx="365" cy="654.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="656.8">5</text><text class="step" x="378" y="657.0">Rivals show up only inside your vision range.</text>
-  <circle cx="365" cy="668.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="670.8">6</text><text class="step" x="378" y="671.0">Pick up shield or web in the cave; abilities work.</text>
-  <circle cx="365" cy="682.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="684.8">7</text><text class="step" x="378" y="685.0">Find the exit and regroup with your team.</text>
+  <circle cx="365" cy="668.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="670.8">6</text><text class="step" x="378" y="671.0">Pick up web, shield or trap here; powers work.</text>
+  <circle cx="365" cy="682.0" r="5.6" fill="#fff" stroke="#b49e5e"/><text class="stepnum" x="365" y="684.8">7</text><text class="step" x="378" y="685.0">Reach the shared exit and regroup with your team.</text>
 </g>
 
 <!-- Stage 6: river stones and recovery -->
@@ -112,14 +112,14 @@
   <rect x="11.3" y="459" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
   <circle cx="30" cy="482" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="30" y="485">6</text>
   <text class="stageTitle" x="47" y="486">STAGE 6 · FLOATING STONES</text><path d="M23 497 H272" stroke="#8ba7b1" stroke-width="1"/>
-  <circle cx="30" cy="513.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="515.8">1</text><text class="step" x="43" y="516.0">Leave the cave; cross the river on floating stones.</text>
-  <circle cx="30" cy="527.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="529.8">2</text><text class="step" x="43" y="530.0">Both teams cross the stone field; with 2 active, no change.</text>
-  <circle cx="30" cy="541.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="543.8">3</text><text class="step" x="43" y="544.0">All stones look the same; a cracking stone will sink.</text>
-  <circle cx="30" cy="555.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="557.8">4</text><text class="step" x="43" y="558.0">Don't wait on a cracked stone; time your jumps together.</text>
-  <circle cx="30" cy="569.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="571.8">5</text><text class="step" x="43" y="572.0">Web, sticky trap and shield still work mid-crossing.</text>
-  <circle cx="30" cy="583.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="585.8">6</text><text class="step" x="43" y="586.0">If a player falls, a teammate swims to help.</text>
-  <circle cx="30" cy="597.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="599.8">7</text><text class="step" x="43" y="600.0">Use a rope to pull the fallen player to safety.</text>
-  <circle cx="30" cy="611.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="613.8">8</text><text class="step" x="43" y="614.0">Regroup on the far bank, then head for the boats.</text>
+  <circle cx="30" cy="513.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="515.8">1</text><text class="step" x="43" y="516.0">Leave the cave at ENTRY; cross the river to the dock.</text>
+  <circle cx="30" cy="527.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="529.8">2</text><text class="step" x="43" y="530.0">Stones keep sinking; one with a player stays up.</text>
+  <circle cx="30" cy="541.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="543.8">3</text><text class="step" x="43" y="544.0">Some stones crack and break when jumped on.</text>
+  <circle cx="30" cy="555.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="557.8">4</text><text class="step" x="43" y="558.0">Don't wait on a cracking stone; time your jumps.</text>
+  <circle cx="30" cy="569.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="571.8">5</text><text class="step" x="43" y="572.0">Web, trap and shield still work mid-crossing.</text>
+  <circle cx="30" cy="583.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="585.8">6</text><text class="step" x="43" y="586.0">Fell in? Swim to the nearest stone and climb up.</text>
+  <circle cx="30" cy="597.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="599.8">7</text><text class="step" x="43" y="600.0">A rope ring pulls you back to a stone, not the exit.</text>
+  <circle cx="30" cy="611.0" r="5.6" fill="#fff" stroke="#8ba7b1"/><text class="stepnum" x="30" y="613.8">8</text><text class="step" x="43" y="614.0">No swimming to the exit; regroup at the dock.</text>
 </g>
 
 <!-- Stage 7: repair boats and unlock together -->
@@ -128,14 +128,14 @@
   <rect x="11.3" y="99" width="275" height="165" rx="12" fill="none" stroke="#766d5e" stroke-width=".75" opacity=".40"/>
   <circle cx="30" cy="122" r="10.5" fill="#fff" stroke="#302d28" stroke-width="1.2"/><text class="stepnum" x="30" y="125">7</text>
   <text class="stageTitle" x="47" y="126">STAGE 7 · BOAT + TREASURE</text><path d="M23 137 H272" stroke="#bd8c76" stroke-width="1"/>
-  <circle cx="30" cy="153.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="155.8">1</text><text class="step" x="43" y="156.0">The treasure is surrounded by water.</text>
-  <circle cx="30" cy="167.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="169.8">2</text><text class="step" x="43" y="170.0">Screen shows one boat ready; the other is 60% repaired.</text>
-  <circle cx="30" cy="181.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="183.8">3</text><text class="step" x="43" y="184.0">Collect a repair kit and repair your boat together.</text>
-  <circle cx="30" cy="195.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="197.8">4</text><text class="step" x="43" y="198.0">Sail to the treasure island; more powers wait there.</text>
-  <circle cx="30" cy="209.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="211.8">5</text><text class="step" x="43" y="212.0">Every active teammate must reach the treasure.</text>
-  <circle cx="30" cy="223.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="225.8">6</text><text class="step" x="43" y="226.0">HANDS 3/3 normally; with 2 active, use HANDS 2/2.</text>
-  <circle cx="30" cy="237.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="239.8">7</text><text class="step" x="43" y="240.0">Unlock takes 5 s normally, or 7 s with 2 active players.</text>
-  <circle cx="30" cy="251.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="253.8">8</text><text class="step" x="43" y="254.0">Treasure shows 1,250 coins and 12 diamonds; first team wins.</text>
+  <circle cx="30" cy="153.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="155.8">1</text><text class="step" x="43" y="156.0">Each team's damaged boat needs parts hidden nearby.</text>
+  <circle cx="30" cy="167.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="169.8">2</text><text class="step" x="43" y="170.0">Parts panel shows what to fix; vision is small.</text>
+  <circle cx="30" cy="181.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="183.8">3</text><text class="step" x="43" y="184.0">Click each hidden part to fix it automatically.</text>
+  <circle cx="30" cy="195.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="197.8">4</text><text class="step" x="43" y="198.0">Boat fixed: walk into its boarding zone to board.</text>
+  <circle cx="30" cy="209.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="211.8">5</text><text class="step" x="43" y="212.0">The boat sails itself; web, trap, shield still work.</text>
+  <circle cx="30" cy="223.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="225.8">6</text><text class="step" x="43" y="226.0">The first boat to dock reaches the treasure first.</text>
+  <circle cx="30" cy="237.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="239.8">7</text><text class="step" x="43" y="240.0">All hands on it: HANDS 3/3, or 2/2 with 2 active.</text>
+  <circle cx="30" cy="251.0" r="5.6" fill="#fff" stroke="#bd8c76"/><text class="stepnum" x="30" y="253.8">8</text><text class="step" x="43" y="254.0">Unlock 5 s (7 s with 2) → 1,250 coins + 12 diamonds.</text>
 </g>
 
 <!-- Central shared arena hub -->

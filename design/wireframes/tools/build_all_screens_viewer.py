@@ -54,7 +54,12 @@ body{{margin:0;background:#14110d;color:#f1e6cf;font-family:"DejaVu Sans",Arial,
 nav{{position:sticky;top:0;align-self:flex-start;height:100vh;width:290px;flex:none;overflow:auto;
   background:#1e1a15;border-right:1px solid #ffd84a55;padding:18px 14px}}
 nav h1{{font-size:15px;color:#ffd84a;margin:0 0 4px}}
-nav p{{font-size:11px;color:#cfc0a0;margin:0 0 14px}}
+nav p{{font-size:11px;color:#cfc0a0;margin:0}}
+.nav-heading{{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:14px}}
+.sidebar-toggle{{flex:none;width:30px;height:28px;border:1px solid #ffd84a88;border-radius:7px;background:#2d261d;
+  color:#ffd84a;font:700 18px/1 Arial,sans-serif;cursor:pointer}}
+.sidebar-toggle:hover{{background:#3a2f1c}}
+.sidebar-toggle:focus-visible{{outline:2px solid #ffd84a;outline-offset:2px}}
 nav ol{{list-style:none;margin:0;padding:0}}
 nav a{{display:flex;gap:10px;align-items:center;padding:8px 10px;margin-bottom:3px;border-radius:8px;
   color:#f1e6cf;text-decoration:none;font-size:13px;border:1px solid transparent}}
@@ -72,13 +77,24 @@ h2{{margin:0;font-size:19px}}
 .file{{margin-left:auto;font-size:11px;color:#8f8470}}
 section img{{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #ffd84a55;
   box-shadow:0 8px 30px #0008;background:#000}}
+body.nav-collapsed nav{{width:68px;padding:14px 8px}}
+body.nav-collapsed .nav-heading{{justify-content:center}}
+body.nav-collapsed .nav-heading>div{{display:none}}
+body.nav-collapsed nav a{{justify-content:center;padding-left:4px;padding-right:4px}}
+body.nav-collapsed nav .t{{display:none}}
 .top{{position:fixed;right:22px;bottom:22px;background:#c8861a;color:#fff;text-decoration:none;
   font-weight:700;font-size:13px;border-radius:20px;padding:9px 16px;box-shadow:0 4px 14px #0008}}
-@media(max-width:820px){{body{{display:block}}nav{{position:static;height:auto;width:auto}}main{{padding:18px}}}}
+@media(max-width:820px){{body{{display:block}}nav{{position:static;height:auto;width:auto}}main{{padding:18px}}
+  body.nav-collapsed nav{{width:auto;padding:10px 14px}}
+  body.nav-collapsed .nav-heading{{justify-content:flex-end;margin:0}}
+  body.nav-collapsed nav ol{{display:none}}}}
 @media print{{nav,.top{{display:none}}body{{background:#fff;color:#000}}section{{break-inside:avoid}}}}
 </style></head><body>
-<nav id="top"><h1>ABS Treasure Hunt</h1><p>Final game flow - {len(screens)} screens</p>
-<ol>
+<nav id="top">
+<div class="nav-heading"><div><h1>ABS Treasure Hunt</h1><p>Final game flow - {len(screens)} screens</p></div>
+  <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-controls="screenNav" aria-expanded="true" aria-label="Collapse sidebar" title="Collapse sidebar">&laquo;</button>
+</div>
+<ol id="screenNav">
 {toc}
 </ol></nav>
 <main>
@@ -89,11 +105,24 @@ section img{{display:block;width:100%;height:auto;border-radius:10px;border:1px 
 <a class="top" href="#top">&uarr; Contents</a>
 <script>
 const links=[...document.querySelectorAll('nav a')];
+const screens=[...document.querySelectorAll('main section')];
+const sidebarToggle=document.querySelector('#sidebarToggle');
+links.forEach(link=>{{
+  const label=link.querySelector('.t')?.textContent.trim();
+  if(label){{link.setAttribute('aria-label',label);link.title=label;}}
+}});
+sidebarToggle.addEventListener('click',()=>{{
+  const collapsed=document.body.classList.toggle('nav-collapsed');
+  sidebarToggle.setAttribute('aria-expanded',String(!collapsed));
+  sidebarToggle.setAttribute('aria-label',collapsed?'Expand sidebar':'Collapse sidebar');
+  sidebarToggle.title=collapsed?'Expand sidebar':'Collapse sidebar';
+  sidebarToggle.innerHTML=collapsed?'&raquo;':'&laquo;';
+}});
 const io=new IntersectionObserver(es=>{{es.forEach(e=>{{if(e.isIntersecting){{
   links.forEach(l=>l.classList.toggle('on',l.dataset.t===e.target.id));
   const a=document.querySelector('nav a.on');if(a)a.scrollIntoView({{block:'nearest'}});}}}})}},
   {{rootMargin:'-20% 0px -70% 0px'}});
-document.querySelectorAll('main section').forEach(s=>io.observe(s));
+screens.forEach(s=>io.observe(s));
 </script></body></html>'''
 OUT.write_text(page, encoding="utf-8")
 print(f"wrote {OUT} ({len(screens)} screens, {OUT.stat().st_size//1024} KB)")
